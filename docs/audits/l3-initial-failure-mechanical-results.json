@@ -1,0 +1,27 @@
+{
+  "activation_id": "research-activation-1-11",
+  "classification": "synthetic infrastructure only; not scientific evidence",
+  "host": "mycelium",
+  "recorded_at": "2026-09-26T01:56:41.394482+00:00",
+  "command": [
+    "/path/to/mycelium/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 3.2533812718465924,
+  "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+  "source_sha256": {
+    "eval/l3_initial_failure.py": "cd5b37f584fe9eaaa62ebcdea77c16505f1362f3544f2dc4e67bece1d59c4210",
+    "tests/test_l3_initial_failure.py": "acc45552da59a03ed2cba4ef54b208189ddb1c76f35a18cbcfdad564ccad6004",
+    "docs/audits/l3-initial-failure-interface.md": "9af9293966bb07eb2ed5418798292d383e182b75b6140a5bb7c2e035449239a5",
+    "docs/audits/l3-initial-failure-mechanical-activation-1-11.log": "868c04af941798e6861dfac391337c17647d31eaa317739fee734d04cf07d992"
+  },
+  "frozen_core_invocations": 0,
+  "scientific_run_launched": false,
+  "prior_filing_receipt_verified": "2413101cd5882a556346c8e1"
+}

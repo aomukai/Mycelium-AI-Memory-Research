@@ -1,0 +1,92 @@
+{
+  "schema_version": "mycelium_sol_campaign_planning_checklist_v2",
+  "planner_role": "sol_research_director",
+  "completion_rule": "every step receives one allowed disposition; proposing no campaign is a valid result",
+  "step_dispositions": [
+    "completed_with_evidence",
+    "not_applicable",
+    "insufficient_evidence",
+    "blocked"
+  ],
+  "anti_confabulation_rules": [
+    "A disposition is required; a positive answer is not.",
+    "Do not create evidence to satisfy a checklist field.",
+    "Use not_applicable when the item does not bear on this transition.",
+    "Use insufficient_evidence when the item is relevant but cannot be established.",
+    "Use blocked when safe planning cannot continue.",
+    "Only completed_with_evidence permits factual conclusions in the step output.",
+    "Every cited artifact identity must resolve in Mission Hub.",
+    "A planning job may conclude with no_campaign, prerequisite_work, or campaign_proposal."
+  ],
+  "steps": [
+    {
+      "id": "closure_complete",
+      "required_for_campaign_proposal": true,
+      "instruction": "Verify that the previous campaign is closed or explicitly interrupted and that Luna produced its findings index.",
+      "evidence": ["campaign_id", "campaign_contract_hash", "closure_or_interruption_record", "findings_page"]
+    },
+    {
+      "id": "wiki_valid",
+      "required_for_campaign_proposal": true,
+      "instruction": "Verify that the wiki is valid through the campaign findings handoff.",
+      "evidence": ["last_librarian_transition", "lint_receipt"]
+    },
+    {
+      "id": "dispose_prior_questions",
+      "required_for_campaign_proposal": true,
+      "instruction": "Give every prior campaign question exactly one epistemic answer and one lifecycle disposition using the registered choices.",
+      "evidence": ["question_dispositions"]
+    },
+    {
+      "id": "classify_research",
+      "required_for_campaign_proposal": true,
+      "instruction": "Classify proposed work separately by research purpose and execution design.",
+      "evidence": ["research_purpose", "execution_design", "classification_rationale"]
+    },
+    {
+      "id": "audit_generalization",
+      "required_for_campaign_proposal": false,
+      "instruction": "Apply the evaluation-methodology catalogue: identify applicable tested and untested boundaries, strict-consistency units, controlled ladder axes, matched-support contrasts, atomic prerequisites for composition claims, and contamination risks. Use not_applicable where a layer does not bear on the campaign.",
+      "evidence": [
+        "evaluation_ids",
+        "known_boundaries",
+        "missing_boundaries",
+        "strict_consistency_unit",
+        "controlled_ladder_axes",
+        "matched_support_controls",
+        "atomic_prerequisite_checks",
+        "contamination_checks"
+      ]
+    },
+    {
+      "id": "audit_resources",
+      "required_for_campaign_proposal": true,
+      "instruction": "Inspect applicable material collections, image-bank coverage, tools, models, compute, providers, and budget.",
+      "evidence": ["material_inventory_ids", "tool_capability_ids", "resource_constraints"]
+    },
+    {
+      "id": "form_competing_explanations",
+      "required_for_campaign_proposal": false,
+      "instruction": "When the proposed work resolves an ambiguous observation, state competing explanations and discriminating evidence. Otherwise choose not_applicable.",
+      "evidence": ["hypotheses", "discriminating_observations"]
+    },
+    {
+      "id": "design_candidates",
+      "required_for_campaign_proposal": true,
+      "instruction": "Design bounded candidates. A single candidate is acceptable when alternatives are genuinely inapplicable; record that disposition rather than inventing one.",
+      "evidence": ["candidate_designs", "controls", "seeds", "expected_observations", "falsifiers", "stopping_rules", "retained_capability_checks"]
+    },
+    {
+      "id": "compare_candidates",
+      "required_for_campaign_proposal": false,
+      "instruction": "When multiple real candidates exist, compare information gain, cost, dependencies, reversibility, and risk. Otherwise choose not_applicable.",
+      "evidence": ["comparison"]
+    },
+    {
+      "id": "planning_outcome",
+      "required_for_campaign_proposal": true,
+      "instruction": "Choose no_campaign, prerequisite_work, or campaign_proposal. A prerequisite outcome must emit schema-valid preparation requests; a campaign proposal must emit the exact Luna goals handoff. Commission neither.",
+      "evidence": ["outcome", "rationale", "draft_campaign_contract_or_prerequisite_request_ids", "librarian_transition_handoff"]
+    }
+  ]
+}

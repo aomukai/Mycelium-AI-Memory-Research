@@ -1,0 +1,21 @@
+[Unit]
+Description=Mycelium Mission Hub API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/mycelium/releases/mission-hub/current
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=%h/.config/mycelium/mission-hub.env
+EnvironmentFile=-%h/Mycelium/.env
+ExecStart=/usr/bin/python3 -m mission_hub --config config/mission_hub serve
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/.local/share/mycelium/mission-hub %h/.codex
+
+[Install]
+WantedBy=default.target

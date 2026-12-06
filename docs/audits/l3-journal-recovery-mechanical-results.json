@@ -1,0 +1,29 @@
+{
+  "activation_id": "research-activation-1-14",
+  "classification": "synthetic infrastructure only; not scientific evidence",
+  "host": "mycelium",
+  "recorded_at": "2026-09-26T05:10:28.872164+00:00",
+  "command": [
+    "/path/to/mycelium/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 4.2994878478348255,
+  "source_sha256": {
+    "eval/l3_journal.py": "ff2337733fe8b838f5538fd1a36e622d8634a3c8376e5acafb9efd0aedf307b3",
+    "eval/l3_journal_score.py": "8199a90169adefb55ecc2208870b657811534deadd9bf40d66b4213528c6382b",
+    "tests/test_l3_journal_recovery.py": "edf36ece1ed8b37c98bb5e9ab93793b1a6c93e0028b2ed7d02e8a8d0680ab927",
+    "docs/audits/l3-journal-recovery-interface.md": "7230961ed8d8ab597addc68cce68627ad9c3297c216366bd9dfddf9dbcfc386a",
+    "docs/audits/l3-journal-recovery-mechanical-activation-1-14.log": "433f6e0047446a28b34ff7b07e218610d305fd9d7cbf45129e1c153126f31ce4",
+    "eval/l3_session.py": "4d41c7c4b971b5dbf924f6c451727b1992da5019081bf0e34b878987660e2fa4",
+    "eval/l3_initial_failure.py": "cd5b37f584fe9eaaa62ebcdea77c16505f1362f3544f2dc4e67bece1d59c4210"
+  },
+  "frozen_core_invocations": 0,
+  "scientific_run_launched": false,
+  "prior_filing_receipt_verified": "64c2dd893ad32aa4ad63ef07"
+}

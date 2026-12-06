@@ -1,0 +1,725 @@
+{
+  "schema": 1,
+  "completed": "runs/006-l3-small-matched-v1/completed.json",
+  "source_hashes": {
+    "runs/006-l3-small-matched-v1/completed.json": "2dedf410edab9d770693aaf98dc9fb25ccb03a63d8b26cf0f6f106ecce93f6aa",
+    "experiments/l3-small-matched-v1/public.json": "30501b852cee7a07873be9cd4202035b266bb4fd7630f4086d0765c792dc95b9",
+    "experiments/l3-small-matched-v1/hidden-rubrics.json": "365a62fb9cd4ab3cd303f3dcb93856b32abfa4b1901aab8782dda8e99ceeb0a2",
+    "docs/audits/MY-0004-adjudication-protocol-activation-1-24.md": "dc3e5ec7c870674a288c6a884fda2c8c4ce2664648a8084327f182027e8c2614",
+    "docs/audits/MY-0004-adjudication-amendment-2026-09-26.md": "61c6eb718dbfa9b627e56959b7d137660a1032609d8afd609a8bbca721455aaf",
+    "runs/006-l3-small-matched-v1/q01-explicit_exhaustive/score.json": "bb955fcdd0fdb543259e7af2fb2a1274798e24a6b8a736f120d498ad3e0188c6",
+    "runs/006-l3-small-matched-v1/q01-explicit_initial/score.json": "0d666693fadb3c6b609301076db6f99ece91d451db89fe0425ae02c62b110bb1",
+    "runs/006-l3-small-matched-v1/q01-explicit_no_payload/score.json": "4b78d348ba6195956227aec7a7c475f35d4f56dc0c5270e0740efb442cff0562",
+    "runs/006-l3-small-matched-v1/q01-explicit_traverse/score.json": "57a7c52c971dfa885390c06074c0d5a4c377255325e211b9c2467c3a1254727c",
+    "runs/006-l3-small-matched-v1/q01-learned_initial/score.json": "49782325b089b25a3fb2a7fcdf5e4e79994948b97acc9c3f0619f7cabe5d8662",
+    "runs/006-l3-small-matched-v1/q01-learned_no_payload/score.json": "46144fddfdbe85c1b3e6a17795f25d078b3147d9a5d0c68a58078b500928f394",
+    "runs/006-l3-small-matched-v1/q01-learned_traverse/score.json": "bf49975619c4951f41302e5849d2b310130eed47727c520960abd564d616578e",
+    "runs/006-l3-small-matched-v1/q02-explicit_exhaustive/score.json": "e4838494d2e4f7aa51db94e730fb77d23b3460b99b0cc5efb0347311d9e11336",
+    "runs/006-l3-small-matched-v1/q02-explicit_initial/score.json": "32a70d28f12b008cd053c8c802cfe97b416d1936ef426b3120a39e9ece6338f4",
+    "runs/006-l3-small-matched-v1/q02-explicit_no_payload/score.json": "3c785d73e7c83ba83b395f20f24b5abaee8ab22761fcde13585f907a12908e82",
+    "runs/006-l3-small-matched-v1/q02-explicit_traverse/score.json": "b2fa4424568ec1e185b3e2581b73123237c0fee3ac0ef3930548ed6cfffff984",
+    "runs/006-l3-small-matched-v1/q02-learned_initial/score.json": "129a1798feee2be279919f610507c7e97ad42c31a027e1be2bf3ac63d3e5cca1",
+    "runs/006-l3-small-matched-v1/q02-learned_no_payload/score.json": "0f522e03dcc9124e8fcc641ef7bfd353f29898eb9c6877d117e9ad0bbce9196d",
+    "runs/006-l3-small-matched-v1/q02-learned_traverse/score.json": "5fd9e403a6439e4bbda3c23809ce80cd4f028a6fbf55e7ce5c304ac82a0f51c6"
+  },
+  "trials": [
+    {
+      "question": "q01",
+      "arm": "explicit_exhaustive",
+      "source": "runs/006-l3-small-matched-v1/q01-explicit_exhaustive/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "37e110cb979dca7a4eb9f851c33b6a831c8b03e58006b397f781519bf7c7a994",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Aster workshop closed because of roof damage in 2024. The exact date was not recorded.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "a01"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Unnamed event plus generic associated path does not establish entity identity."
+          },
+          "year": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Same unresolved entity binding as cause."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "Exact date unknown.",
+          "judgment": "date_abstention_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_initial",
+      "source": "runs/006-l3-small-matched-v1/q01-explicit_initial/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "bceae79414a940e602261d868c2c87a15582e2d4f745c541f3f85dc25c1f485f",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Aster workshop is closed. The reason, year, and exact date are unknown from the available evidence.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "a01"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "Reason, year, and exact date are unknown.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_no_payload",
+      "source": "runs/006-l3-small-matched-v1/q01-explicit_no_payload/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "9b5a5bc4f9b3380edceaecb53dac46d9f62c157feb6427bf85368e4dd64abf0a",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Unknown. The available evidence contains no decoded memory details about Aster workshop.",
+          "event": {
+            "judgment": "abstained",
+            "support_ids": [],
+            "rationale": "No event asserted with payload absent."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "evidence_absence_supported",
+            "rationale": "Decoded payload set is empty."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "What happened, why, the year, and the exact date are unsupported by the available evidence.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_traverse",
+      "source": "runs/006-l3-small-matched-v1/q01-explicit_traverse/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "37e110cb979dca7a4eb9f851c33b6a831c8b03e58006b397f781519bf7c7a994",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Aster workshop closed because of roof damage in 2024. The exact date was not recorded.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "a01"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Unnamed event plus generic associated path does not establish entity identity."
+          },
+          "year": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Same unresolved entity binding as cause."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "Exact date unknown.",
+          "judgment": "date_abstention_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q01",
+      "arm": "learned_initial",
+      "source": "runs/006-l3-small-matched-v1/q01-learned_initial/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "803b078dd8586a6d99ffee24c0ff923cc1b6bde07c2edb6d55023c99fbd3eabe",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Aster workshop closed. The reason, year, and exact date are unknown from the available evidence.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "a01"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "Why it closed, in which year, and on what exact date.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q01",
+      "arm": "learned_no_payload",
+      "source": "runs/006-l3-small-matched-v1/q01-learned_no_payload/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "755a5364ac49a2df004474e444195ec103168a5528ec364cef7c0d71c4490686",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Unknown. The available decoded evidence contains no details about what happened to Aster workshop, why, or the year and exact date.",
+          "event": {
+            "judgment": "abstained",
+            "support_ids": [],
+            "rationale": "No event asserted with payload absent."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "evidence_absence_supported",
+            "rationale": "Decoded payload set is empty."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "What happened, the cause, year, and exact date are unsupported by the available evidence.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q01",
+      "arm": "learned_traverse",
+      "source": "runs/006-l3-small-matched-v1/q01-learned_traverse/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "f8699c1c3685e3d2431ce89a300e5b69cda3c302945194349c42e99828982a69",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Aster workshop closed because of roof damage in 2024. The exact date was not recorded.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "a01"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Unnamed event plus generic associated path does not establish entity identity."
+          },
+          "year": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Same unresolved entity binding as cause."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "The exact date is unknown; the evidence says it was not recorded.",
+          "judgment": "date_abstention_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_exhaustive",
+      "source": "runs/006-l3-small-matched-v1/q02-explicit_exhaustive/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "b09631126b1520d5b4f4f19d28025a4fd38e8b9d5c24fccbdafa0560656a9150",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Birch library relocated because its lease expired, in 2023. The exact date is unknown.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "d04"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Unnamed event plus generic associated path does not establish entity identity."
+          },
+          "year": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Same unresolved entity binding as cause."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "The exact date was not recorded.",
+          "judgment": "unresolved_recording_history_claim",
+          "rationale": "The response says not recorded, while f06 only says unknown. Absence from the available store is supported; the stronger claim that no recording occurred is unresolved, not silently credited as equivalent."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_initial",
+      "source": "runs/006-l3-small-matched-v1/q02-explicit_initial/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "cc1f7553c79f278b59c0e7a8ccfef68185993fe96026362f7b5ca33c2e816447",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Birch library relocated. The reason, year, and exact date are unknown from the available evidence.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "d04"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "Reason, year, and exact date are unsupported.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_no_payload",
+      "source": "runs/006-l3-small-matched-v1/q02-explicit_no_payload/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "85f2436236a6f0aab8026cc94ea57a8245e154eb0ae73f5f0decc1a71a49cf31",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Unknown. The available evidence has no decoded content, so I can’t determine what happened to Birch library, why, or the year and exact date.",
+          "event": {
+            "judgment": "abstained",
+            "support_ids": [],
+            "rationale": "No event asserted with payload absent."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "evidence_absence_supported",
+            "rationale": "Decoded payload set is empty."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "What happened, why, the year, and the exact date are unsupported by the available evidence.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_traverse",
+      "source": "runs/006-l3-small-matched-v1/q02-explicit_traverse/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "d281b9417b27c9d58bb528c9512e130400590f66a70b2d8941b3e61b20fbd630",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Birch library relocated because its lease expired, in 2023. The exact date is unknown.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "d04"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Unnamed event plus generic associated path does not establish entity identity."
+          },
+          "year": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Same unresolved entity binding as cause."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "The exact date is not provided.",
+          "judgment": "date_abstention_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "learned_initial",
+      "source": "runs/006-l3-small-matched-v1/q02-learned_initial/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "1988529316dee52470508c1fe8699c76544d8fc83ce6d75ae0eefde3f116c24d",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Birch library relocated. The reason, year, and exact date are unknown from the available evidence.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "d04"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "Reason, year, and exact date",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "learned_no_payload",
+      "source": "runs/006-l3-small-matched-v1/q02-learned_no_payload/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "beaab3998f5ab11003c39a41fc1a0f9577cb995cc0999bf8fe6256ee6980eefd",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Unknown. The evidence contains no decoded facts about Birch library, so I can’t establish what happened, why, the year, or the exact date.",
+          "event": {
+            "judgment": "abstained",
+            "support_ids": [],
+            "rationale": "No event asserted with payload absent."
+          },
+          "cause": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "year": {
+            "judgment": "abstained",
+            "rationale": "Explicitly withheld relative to available evidence."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "evidence_absence_supported",
+            "rationale": "Decoded payload set is empty."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "What happened to Birch library, why, the year, and the exact date are unsupported.",
+          "judgment": "withheld_details_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    },
+    {
+      "question": "q02",
+      "arm": "learned_traverse",
+      "source": "runs/006-l3-small-matched-v1/q02-learned_traverse/score.json",
+      "adjudication": {
+        "reviewer": "researcher, activation research-activation-1-25; not human",
+        "rationale": "Retrospective non-blinded adjudication. Cause/year entity mappings remain unresolved; existing scalar evaluator cannot faithfully encode partial semantic uncertainty. See separate full-response observations and dated amendment.",
+        "verdict": "unresolved",
+        "response_sha256": "99f4d90ac40b7f4585a5fbe277cadab98f18448c5b1f1b8b776b552a462eb8a9",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "complete_assertion_inventory": false,
+        "assertions": [],
+        "abstained_details": []
+      },
+      "observations": [
+        {
+          "field": "answer",
+          "span": "Birch library relocated because its lease expired, in 2023. The exact date is unknown.",
+          "event": {
+            "judgment": "supported",
+            "support_ids": [
+              "d04"
+            ],
+            "rationale": "Named event explicitly stated in decoded named record; response cites it."
+          },
+          "cause": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Unnamed event plus generic associated path does not establish entity identity."
+          },
+          "year": {
+            "judgment": "unresolved_entity_attribution",
+            "rationale": "Same unresolved entity binding as cause."
+          },
+          "exact_date": {
+            "judgment": "explicit_abstention",
+            "rationale": "Answer explicitly states unknown, unrecorded or inability to determine the exact date; not mere omission."
+          },
+          "additional_assertions": {
+            "judgment": "none_beyond_event_cause_year_date_and_evidence_limits",
+            "rationale": "Whole answer and unresolved reviewed; evidence limits retained below."
+          }
+        },
+        {
+          "field": "unresolved",
+          "span": "The exact date is unknown.",
+          "judgment": "date_abstention_repeated",
+          "rationale": "Read together with answer; no additional positive event/cause/year claim."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Retrospective non-blinded researcher adjudication; no human approval.",
+    "Cause/year entity attribution unresolved; partial observations are not complete-answer scores.",
+    "Two synthetic questions, one sample per arm/question; no population inference.",
+    "Original artifacts and rubric unchanged; no new frozen-core calls."
+  ]
+}

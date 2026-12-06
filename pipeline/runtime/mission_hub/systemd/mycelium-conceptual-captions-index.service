@@ -1,0 +1,14 @@
+[Unit]
+Description=Download and index Conceptual Captions labeled metadata
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Mycelium
+ExecStart=%h/.venvs/mycelium-cortex/bin/python -m image_registry.conceptual_captions_index prepare --root /path/to/FILES/Mycelium/image-corpus/sources/conceptual_captions_labeled --database /path/to/FILES/Mycelium/image-corpus/sources/conceptual_captions_labeled/metadata.sqlite3
+Restart=on-failure
+RestartSec=300
+
+[Install]
+WantedBy=default.target

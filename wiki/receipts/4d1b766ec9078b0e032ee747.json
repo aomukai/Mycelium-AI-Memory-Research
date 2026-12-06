@@ -1,0 +1,59 @@
+{
+  "agent_id": "mycelium-luna-63663c1316fe472b912fef15bef7f376",
+  "filed_at": "2026-09-26T08:04:38.801526+00:00",
+  "id": "4d1b766ec9078b0e032ee747",
+  "inputs": [
+    {
+      "path": "wiki/inbox/campaign-1-successor-attribution-activation-1-45.md",
+      "sha256": "13226617f09f5e877a69ef2b5c7a9653f95de749a4da83f4ecd6b7489e847567"
+    },
+    {
+      "path": "wiki/inbox/campaign-1-successor-attribution-activation-1-45.metadata.json",
+      "sha256": "3c89e29f76534771eb0b24400867a5774f150b96e5d71c85275858f1ce022993"
+    }
+  ],
+  "librarian": "gpt-6-luna",
+  "pages": [
+    {
+      "campaign_alignment": {
+        "actual_test": "Across four synthetic situations, compare generic association, source-supported binding to the queried event, and source-supported binding to the other event while supplying records through exhaustive explicit retrieval. Score supported attribution, wrong-event attachment, abstention, citations, and invalid/unresolved outputs separately, with deterministic source-ID lookup as a positive control.",
+        "blocker": "MY-0006 could not resolve event attribution because generic association links do not establish that an unnamed cause or year belongs to the named event; this leaves answer quality and future cell provenance requirements unresolved.",
+        "claimed_target": "Determine whether explicit source-supported event bindings let the frozen core attribute retrieved facts and abstain on ambiguous bindings, informing provenance requirements before learned-memory expansion.",
+        "evidence": {
+          ".lab/research-review/proposals/mycelium-event-attribution-v1.md": "6c652cabbb2820e2f7993bd219c32d897908de392960c6c33a3e08635dab9d18",
+          "experiments/l3-small-matched-v1/public.json": "30501b852cee7a07873be9cd4202035b266bb4fd7630f4086d0765c792dc95b9",
+          "reports/campaign-1-review-2026-09-26.md": "6290e6bd9be5439786106ba5afe7ab38cc01758b7c351b207ad3daf5cdb1b2f8",
+          "runs/008-l3-adjudication-v2/result.json": "d1a62cd9677500eaa3c507aa5cb8c69fcff6b57c45b724ebeaeab4d0f76c15b5",
+          "wiki/campaigns/MY-0004.md": "7caebe0818a7b120dadbe7e05a6946f814d3bb96f22b503b9471f6bb0ba8f5f9",
+          "wiki/campaigns/MY-0005.md": "00b2b4f6fa8940af54233e73a452472a612dfa85cb94e69215925ba6103a90dc",
+          "wiki/campaigns/MY-0006.md": "7a1ffde84d41a01713d611b3763d775019d255dea904afac08239d94797834bf",
+          "wiki/findings/MY-N0010.md": "676f22a6ddee272055a951c79a72543913233b16f38d031f0393be54e73a0dcb"
+        },
+        "feature_ids": [
+          "D03",
+          "D12"
+        ],
+        "next_campaign_goal": "Mycelium: determine whether explicit source-supported event bindings let the frozen Luna core attribute retrieved facts and abstain on ambiguous bindings, using a bounded explicit-record diagnostic to define provenance requirements for future learned cells.",
+        "next_campaign_title": "Mycelium: source-bound event attribution before learned-memory expansion",
+        "reason": "The intervention varies source text that either establishes the queried event binding, establishes a different event binding, or leaves the binding generic, while exhaustive retrieval fixes evidence availability. This directly tests the attribution failure exposed by MY-0006 and can inform whether the later reader interface should use explicit source checks or abstain on ambiguity. The limits are explicit and the proposal makes no learned-memory or population claim, so it addresses the named L3 blocker within its stated scope.",
+        "reviewer_model": "gpt-6-luna",
+        "reviewer_run_id": "mycelium-luna-63663c1316fe472b912fef15bef7f376",
+        "roadmap_hashes": {
+          "docs/ARCHITECTURE_TECH_TREE.md": "5b64425f158cdd0f3b4c12c5136b8f84984699ad0ff598cd8971d39e8d06eccc",
+          "docs/CELL_LIFECYCLE_ROADMAP.md": "c19b217a1ef5f90381faffeb218136fc92832954958ee3a9f80eb6dc6232294c",
+          "docs/DESIGN_FEATURE_REGISTER.md": "2a78e8bd5ea47ac091169fb5ae6aaaffc3069cb1dddfe0dfb6f94f73fc25568c",
+          "docs/RESEARCH_OBJECTIVE.md": "4e1ee1ddda7007d582313bd2a6ff3070a307754237f00e01ad4be03c2ad82628"
+        },
+        "scope_limits": "At most twelve calls and four synthetic situations cannot estimate population reliability. This does not test natural intake, learned-cell encoding, automatic association generation, general multi-hop retrieval, semantic-learning advantage, or learned-storage superiority. It defines at most a provisional fixture/interface contract. Any executable run requires a separate exact aligned plan and Astra research review.",
+        "source_campaign_id": "campaign-1-which-memory-learning-step-should-we-validate-ne-v1",
+        "stage": "L3",
+        "verdict": "aligned"
+      },
+      "id": "MY-N0011",
+      "path": "wiki/findings/MY-N0011.md",
+      "sha256": "5cf0742d55926230d28a39017bdb787c63251e1412c9210ba50a5bbd4a3d648b"
+    }
+  ],
+  "revision": 30,
+  "schema": 1
+}

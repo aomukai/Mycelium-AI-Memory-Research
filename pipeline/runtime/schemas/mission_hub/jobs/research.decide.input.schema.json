@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mycelium://mission-hub/jobs/research-decide-input/v1",
+  "type": "object",
+  "required": ["lab_id", "campaign_id", "campaign_number", "activation_id", "goal", "todo", "observation", "recent_reports", "available_datasets", "available_control_experiments", "allowed_actions", "campaign_journal"],
+  "properties": {
+    "lab_id": {"type": "string", "minLength": 1},
+    "campaign_id": {"type": "string", "minLength": 1},
+    "campaign_number": {"type": "integer", "minimum": 1},
+    "activation_id": {"type": "string", "minLength": 1},
+    "goal": {"type": "string", "minLength": 1, "maxLength": 16384},
+    "todo": {"type": "object", "additionalProperties": true},
+    "observation": {"type": "object", "additionalProperties": true},
+    "operator_messages": {"type": "array", "maxItems": 16, "items": {"type": "object", "required": ["id", "body", "created_at", "thread_id", "delivered_at"], "properties": {"id": {"type": "string"}, "body": {"type": "string", "maxLength": 65536}, "created_at": {"type": "string"}, "thread_id": {"type": "string"}, "delivered_at": {"type": ["string", "null"]}}, "additionalProperties": false}},
+    "recent_reports": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["sender", "body", "created_at"],
+        "properties": {
+          "sender": {"type": "string"},
+          "body": {"type": "string", "maxLength": 65536},
+          "created_at": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "available_datasets": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "modality", "format", "byte_size", "sha256", "constraints"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "name": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["builtin_bootstrap", "research_dataset", "corpus"]},
+          "modality": {"enum": ["multimodal", "text", "image_text"]},
+          "format": {"type": "string", "minLength": 1},
+          "byte_size": {"type": ["integer", "null"], "minimum": 0},
+          "sha256": {"type": "string", "minLength": 1},
+          "constraints": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "available_control_experiments": {
+      "type": "array",
+      "maxItems": 128,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "campaign_number", "intervention_type", "dataset_id", "order_seed"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "title": {"type": "string", "minLength": 1},
+          "campaign_number": {"type": "integer", "minimum": 1},
+          "intervention_type": {"type": ["string", "null"], "minLength": 1},
+          "dataset_id": {"type": ["string", "null"], "minLength": 1},
+          "order_seed": {"type": ["integer", "null"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "allowed_actions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"enum": ["wait", "inspect_state", "research", "request_operator", "ask_for_advice", "acquire_dataset", "launch_experiment", "modify_code", "conclude_campaign"]}
+    },
+    "campaign_journal": {
+      "type": "object",
+      "required": ["schema_version", "uri", "sha256", "byte_size", "experiment_count"],
+      "properties": {
+        "schema_version": {"const": "mycelium_research_campaign_journal_v1"},
+        "uri": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "byte_size": {"type": "integer", "minimum": 1, "maximum": 16777216},
+        "experiment_count": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "context_compaction": {
+      "type": "object",
+      "required": [
+        "schema_version", "reason", "instruction", "compaction_attempt",
+        "max_compaction_attempts", "original_input_bytes", "compacted_input_bytes",
+        "input_budget_bytes", "max_envelope_bytes", "omitted_paths", "full_context"
+      ],
+      "properties": {
+        "schema_version": {"const": "mycelium_research_context_compaction_v1"},
+        "reason": {"type": "string", "minLength": 1, "maxLength": 1024},
+        "instruction": {"type": "string", "minLength": 1, "maxLength": 2048},
+        "compaction_attempt": {"type": "integer", "minimum": 1, "maximum": 3},
+        "max_compaction_attempts": {"const": 3},
+        "original_input_bytes": {"type": "integer", "minimum": 1},
+        "compacted_input_bytes": {"type": "integer", "minimum": 1},
+        "input_budget_bytes": {"type": "integer", "minimum": 1},
+        "max_envelope_bytes": {"type": "integer", "minimum": 1},
+        "omitted_paths": {
+          "type": "array",
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1, "maxLength": 512}
+        },
+        "full_context": {
+          "type": "object",
+          "required": ["schema_version", "uri", "sha256", "byte_size"],
+          "properties": {
+            "schema_version": {"const": "mycelium_research_decision_context_v1"},
+            "uri": {"type": "string", "minLength": 1},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "byte_size": {"type": "integer", "minimum": 1}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,386 @@
+schema_version = 1
+
+[[artifact_types]]
+id = "failed_output_evidence"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "corpus"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "operator_only"
+
+[[artifact_types]]
+id = "checkpoint"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "protected_until_decision"
+
+[[artifact_types]]
+id = "corpus_manifest"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "training_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "initialization_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "merge_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "gate_credit_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "chat_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "evaluation_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "crossmodal_evaluation_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "campaign_review"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "evaluation_suite"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "validation_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "probe_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "checkpoint_manifest"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "generated_material"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "campaign"
+
+[[artifact_types]]
+id = "provider_transcript"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "strategic_decision"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "operational_response"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "research_decision"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "research_journal_enrichment"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "research_dataset"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "campaign"
+
+[[artifact_types]]
+id = "research_code_patch"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "research_code_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "research_code_transcript"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "research_code_test_log"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "research_code_release"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "campaign"
+
+[[artifact_types]]
+id = "retention_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "log"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "commissioning_input"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "commissioning_receipt"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "gpu_probe_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "campaign36c_latent_task"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "campaign"
+
+[[artifact_types]]
+id = "cell_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "wave_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "learning_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "development_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "persistence_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "structural_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "hygiene_lab_report"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "organism_bootstrap_receipt"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "organism_archive"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "organism_archive_manifest"
+owner = "trainbox"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "image_review_probe_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "visual_plan"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "visual_candidate"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "campaign"
+
+[[artifact_types]]
+id = "visual_generation_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "audit"
+
+[[artifact_types]]
+id = "visual_inspection_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "visual_caption_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "visual_decision_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "visual_review_report"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"
+
+[[artifact_types]]
+id = "visual_pack"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "operator_only"
+
+[[artifact_types]]
+id = "visual_features"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "campaign"
+
+[[artifact_types]]
+id = "visual_experience"
+owner = "mission_hub"
+immutable = true
+content_hash_required = true
+retention_policy = "permanent"

@@ -1,0 +1,19 @@
+[Unit]
+Description=Mycelium dual-GPU Gemma image review API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/mycelium/releases/trainbox/current
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/.venvs/mycelium-cortex/bin/python -m meta.scripts.image_review_api --state-root %h/.local/share/mycelium/trainbox-agent
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/.local/share/mycelium/trainbox-agent
+
+[Install]
+WantedBy=default.target

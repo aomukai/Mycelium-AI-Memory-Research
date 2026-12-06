@@ -1,0 +1,142 @@
+{
+  "agent_id": "mycelium-luna-e8c093ca0c7c45cfaa2b5d0efee0e599",
+  "filed_at": "2026-09-26T06:40:15.273744+00:00",
+  "id": "910b104437e05f75ccd81817",
+  "inputs": [
+    {
+      "path": "wiki/inbox/l3-small-matched-plan-activation-1-17.md",
+      "sha256": "227de8f742720e4b70e35a11d3756f3fc8abf7205d9c2b0cbfb6bff8142a70f9"
+    },
+    {
+      "path": "wiki/inbox/l3-small-matched-plan-activation-1-17.metadata.json",
+      "sha256": "97f98fe43fbd2c672cf2a845ad6ebccef9b32cf20f3214eeac8df1e0fef4fe45"
+    }
+  ],
+  "librarian": "gpt-6-luna",
+  "pages": [
+    {
+      "authorization": {
+        "command": [
+          "-m",
+          "eval.l3_comparison",
+          "--inputs",
+          "experiments/l3-small-matched-v1/public.json",
+          "--rubrics",
+          "experiments/l3-small-matched-v1/hidden-rubrics.json",
+          "--output",
+          "runs/006-l3-small-matched-v1"
+        ],
+        "configuration": {
+          "arms": [
+            "learned_traverse",
+            "explicit_traverse",
+            "learned_initial",
+            "explicit_initial",
+            "learned_no_payload",
+            "explicit_no_payload",
+            "explicit_exhaustive"
+          ],
+          "comparison_note": "Graph-disabled policy jointly disables initial expansion and later edges. Exhaustive explicit retrieval is a separately costed availability diagnostic, excluded from matched winner comparisons.",
+          "episodes": 6,
+          "interface": "luna-core-v1",
+          "max_attempts_per_trial": 3,
+          "max_cells": 8,
+          "max_provider_reservations": 42,
+          "model": "gpt-6-luna",
+          "planned_trials": 14,
+          "provider_timeout_seconds": 180,
+          "questions": 2,
+          "retries": 0,
+          "scoring": "Relevant decoded coverage and answer-evidence sufficiency are primary descriptive metrics; semantic correctness, citation support, and abstention remain unadjudicated.",
+          "service_runtime_seconds": 3600
+        },
+        "controls": [
+          "explicit_traverse: same bounded graph policy and shared metadata with explicit UTF-8 payloads",
+          "learned_initial: learned payload with lexical-only initial selection and no graph edges",
+          "explicit_initial: matched explicit-record lexical-only control",
+          "learned_no_payload: graph policy with metadata-only visits and no decoded payload",
+          "explicit_no_payload: matched explicit-record payload ablation",
+          "explicit_exhaustive: separately costed complete explicit-record availability diagnostic, excluded from budget-matched winner comparisons"
+        ],
+        "id": "MY-0004",
+        "implementation_hashes": {
+          "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "eval/l3_comparison.py": "b3c3471884fe0e798ff7a40c2e87cb0db7777b73aafe7e58ba7f305c3dd4f372",
+          "eval/l3_counted_trace.py": "871e9d29c41f818843e3848e044aecb9b511368f09dc4d146b69a70eb5fcf62b",
+          "eval/l3_coverage.py": "567f7ba0d2077976d7cdcc40811b8e4f3b4e74b26cbc2071236bdf1b9829eb8a",
+          "eval/l3_dispatch.py": "5e96d4dabdbd98b3d9cb6f8c4662107543da7283fe7f2f92806830eb45299321",
+          "eval/l3_initial_failure.py": "cd5b37f584fe9eaaa62ebcdea77c16505f1362f3544f2dc4e67bece1d59c4210",
+          "eval/l3_journal.py": "237fe785c0006efcf9abac29a2c9adb14ba0364948b4548c068b7f0302f94e68",
+          "eval/l3_journal_score.py": "1d072b2c2973270a054670f03f47527e95502da4053214be5d86d4e4944acc17",
+          "eval/l3_runner.py": "049e8fe6a7f418fa10a14048a182be1d3ce868c754351918ad0821013e3ef9f6",
+          "eval/l3_session.py": "4d41c7c4b971b5dbf924f6c451727b1992da5019081bf0e34b878987660e2fa4",
+          "eval/l3_trace.py": "a1576301c975dca27c9e7cdd906f115277dfc9291b9e44adb3a279e99c097385",
+          "mycelium/__init__.py": "0eeac223016743bcff95f92f5f0d62f6e01be4cab9ca0451d44bfaa100d64dea",
+          "mycelium/__main__.py": "37839cb3a45e135bda3efb8ee2e9924dfc4b7d0351239e8268938266609d6f42",
+          "mycelium/core.py": "ee5837b6282c8d98bf04075bac4be79e5caa7d9925348836ff678dc98ccab510",
+          "mycelium/demo.py": "0fd3109d101e14e21ddafc58a5ee3fd97fc102680f4276af48f8f1c72fbc9ed9",
+          "mycelium/dog_trial.py": "ca63aa1e7856963854b2834d7cb280473c3522884bef51df30176cb052e0fbd5",
+          "mycelium/local_core.py": "e04e583282677ad7429fc3b2b721f8d5ddaab34bdf2ef4294d3523925cbd69aa",
+          "mycelium/luna_core.py": "2d2850e848803457b4fbdef6a53d13451abb7fd75c1808399f973995880400c2",
+          "mycelium/memory.py": "1eea441fba4a3ab2f439f6805bd183d7dad27c95fb81c68b2a1d57b39651e76c",
+          "mycelium/recall_session.py": "1044e8d776a742f44f9c55b7fc0ab1eb3e3f3f09b304a6611c132b193c0739bb",
+          "mycelium/retrieval.py": "54684c228f061458a042840234369e060ded56f671afeece6ef437bc606f05d1",
+          "mycelium/store.py": "fe10b2bed08ac7a0fca1030b3ada39bf7d4673507da7d6a230a74c105684823c",
+          "training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "training/campaign_alignment.py": "37e4584c890427fc625816530300e1223c38a88a7296662dffb03c68c68cfbb2",
+          "training/experiment_service.py": "75d544a3dcd0ee003a92d11e8740a1be31ca31b3a1ae5cee69da739c29f81b12",
+          "training/lab_librarian.py": "6cb71dcae754ee932df1f8a06f0d46437a085385e46d958e5c2def9eb9a7c2ec",
+          "training/pipeline_control.py": "62f1e160dd1f5c02b1658c7862fc5dbd884cfeabd6b175a691994d3b764d3865",
+          "training/research_review.py": "76173d7f048407fcf2b230c586c5717c19b444048dd4c9d2614f8c68304fe33d",
+          "training/wiki_gate.py": "b896a836b24d63f4f3532c24beacd091187362e8e3d151989e94b17fc8786a06"
+        },
+        "input_hashes": {
+          "experiments/l3-small-matched-v1/hidden-rubrics.json": "365a62fb9cd4ab3cd303f3dcb93856b32abfa4b1901aab8782dda8e99ceeb0a2",
+          "experiments/l3-small-matched-v1/manifest.json": "6a62392ec1a3e1bd75343dc519fa68f70969ede9c7b13956f12089a686846773",
+          "experiments/l3-small-matched-v1/public.json": "30501b852cee7a07873be9cd4202035b266bb4fd7630f4086d0765c792dc95b9"
+        },
+        "inputs": [
+          "experiments/l3-small-matched-v1/public.json",
+          "experiments/l3-small-matched-v1/hidden-rubrics.json",
+          "experiments/l3-small-matched-v1/manifest.json"
+        ],
+        "page": "wiki/campaigns/MY-0004.md",
+        "page_sha256": "3f06cbdefc312b1a9e4d48c4c0a3e26706628e60e630a26e8f897974fd399a9c",
+        "target_alignment": {
+          "actual_test": "Fourteen trials across two synthetic questions compare learned and explicit payloads under graph-enabled and lexical-only policies, include payload ablations, and add a separately costed exhaustive explicit availability arm. Primary outputs are relevant decoded coverage and evidence sufficiency.",
+          "blocker": "The prior linked-recall pilot showed one useful added hop but lacked a matched explicit-record comparator and could not separate retrieval omission from unavailable exact-date evidence.",
+          "claimed_target": "Measure bounded graph-policy retrieval coverage and evidence sufficiency, compare positional learned bytes with explicit UTF-8 storage under matched conditions, and scope partial-year handling for D13.",
+          "evidence": {
+            ".lab/research-review/proposals/l3-small-matched-v1-spec.json": "bf863e0e1051aaa3600b2211e5dce782200ae633a5fc9adddaeadf5b85dd7af2",
+            ".lab/research-review/proposals/l3-small-matched-v1.md": "ff9e90cd0715498c19ff24f5d17188fff349775bcdde16f534b2f5302fa2ba4c",
+            "eval/l3_comparison.py": "b3c3471884fe0e798ff7a40c2e87cb0db7777b73aafe7e58ba7f305c3dd4f372",
+            "experiments/l3-small-matched-v1/manifest.json": "6a62392ec1a3e1bd75343dc519fa68f70969ede9c7b13956f12089a686846773",
+            "runs/005-linked-recall/report.json": "eb1fced5dcea142212b7812fdf0091c91044bf124cb8f2149578778fbb06a081"
+          },
+          "feature_ids": [
+            "D10",
+            "D12",
+            "D13"
+          ],
+          "reason": "The intervention directly measures the stated bounded retrieval coverage blocker and provides an explicit-record alternative with shared metadata, questions, core interface, and caps. The exhaustive arm diagnoses availability separately. The declared metrics and interpretation are appropriately limited, and the proposal explicitly records the joint graph-policy intervention and unresolved semantic adjudication.",
+          "reviewer_model": "gpt-6-luna",
+          "reviewer_run_id": "mycelium-luna-e8c093ca0c7c45cfaa2b5d0efee0e599",
+          "roadmap_hashes": {
+            "docs/ARCHITECTURE_TECH_TREE.md": "5b64425f158cdd0f3b4c12c5136b8f84984699ad0ff598cd8971d39e8d06eccc",
+            "docs/CELL_LIFECYCLE_ROADMAP.md": "c19b217a1ef5f90381faffeb218136fc92832954958ee3a9f80eb6dc6232294c",
+            "docs/DESIGN_FEATURE_REGISTER.md": "2a78e8bd5ea47ac091169fb5ae6aaaffc3069cb1dddfe0dfb6f94f73fc25568c",
+            "docs/RESEARCH_OBJECTIVE.md": "4e1ee1ddda7007d582313bd2a6ff3070a307754237f00e01ad4be03c2ad82628"
+          },
+          "scope_limits": "Two researcher-authored synthetic questions are not a population benchmark. The graph contrast jointly changes initial expansion and later frontier reads; only two stochastic trials per arm do not establish significance or superiority. No semantic-learning, generalization, broad temporal competence, automatic association/intake, D11 equivalence, or human-adjudicated correctness claim follows. Hidden rubric is not provided to the core.",
+          "stage": "L3",
+          "verdict": "aligned"
+        }
+      },
+      "id": "MY-0004",
+      "path": "wiki/campaigns/MY-0004.md",
+      "sha256": "3f06cbdefc312b1a9e4d48c4c0a3e26706628e60e630a26e8f897974fd399a9c"
+    }
+  ],
+  "revision": 12,
+  "schema": 1
+}

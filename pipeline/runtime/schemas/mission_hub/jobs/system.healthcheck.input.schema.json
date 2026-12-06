@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mycelium://mission-hub/jobs/system-healthcheck-input/v1",
+  "type": "object",
+  "properties": {
+    "include_disk": {"type": "boolean"},
+    "include_gpu": {"type": "boolean"},
+    "include_release": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}

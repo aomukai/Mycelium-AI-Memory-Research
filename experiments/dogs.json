@@ -1,0 +1,32 @@
+{
+  "source": "user-report-2026-09-26",
+  "notes": "Manually segmented user report. Source fixture is evaluation-only; learned recall never reads it. Dates not supplied precisely remain null. Birthday added after the original twelve memories. Birth year is not stored; it could be inferred from reported age and date, but would need an inference label.",
+  "memories": [
+    {"id":"m01","text":"ココア is a male Cavalier King Charles Spaniel.","tags":["ココア","cocoa","dog","breed","male","sex"]},
+    {"id":"m02","text":"On 2026-09-26, ココア was reported to be 11 years old.","tags":["ココア","cocoa","dog","age","old","years"]},
+    {"id":"m03","text":"ココア is mainly brown, with white on front legs, chest and parts of his tail.","tags":["ココア","cocoa","dog","color","fur","coat","appearance"]},
+    {"id":"m04","text":"ミルク was a male Cavalier King Charles Spaniel; we got him together with ココア.","tags":["ミルク","milk","ココア","cocoa","dog","breed","adoption","together"]},
+    {"id":"m05","text":"ミルク was mostly white, with brown on his back and tail.","tags":["ミルク","milk","dog","color","fur","coat","appearance"]},
+    {"id":"m06","text":"ミルク had a shorter snout than ココア.","tags":["ミルク","milk","ココア","cocoa","dog","snout","muzzle","shorter","comparison"]},
+    {"id":"m07","text":"ココア and ミルク were not brothers; they had different mothers.","tags":["ココア","cocoa","ミルク","milk","dog","brothers","siblings","mothers","related","family"]},
+    {"id":"m08","text":"ココア and ミルク were born on the same day.","tags":["ココア","cocoa","ミルク","milk","dog","born","birthday","birth","same","day"]},
+    {"id":"m09","text":"Both dogs came from the same breeder in 東松山, 埼玉県 (Higashimatsuyama, Saitama).","tags":["ココア","cocoa","ミルク","milk","dog","dogs","breeder","origin","where","from"]},
+    {"id":"m10","text":"ミルク died in 2025 due to a failing heart.","tags":["ミルク","milk","dog","died","death","heart","year","when"]},
+    {"id":"m11","text":"ココア is now the family's only dog.","tags":["ココア","cocoa","dog","dogs","family","only","now","surviving","alive","many"]},
+    {"id":"m12","text":"ココア has heart problems, less severe than ミルク's were.","tags":["ココア","cocoa","ミルク","milk","dog","heart","health","problems","severe","comparison"]},
+    {"id":"m13","text":"ココア and ミルク both have their birthday on March 15.","tags":["ココア","cocoa","ミルク","milk","dog","birthday","date","month","day","birth"]}
+  ],
+  "links": [["m01","m03"],["m01","m11"],["m03","m06"],["m05","m06"],["m06","m07"],["m07","m08"],["m08","m09"],["m08","m13"],["m10","m11"],["m10","m12"]],
+  "questions": [
+    {"id":"q01","question":"What breed is ココア?","requires":["m01"],"rubric":"Cavalier King Charles Spaniel."},
+    {"id":"q02","question":"Describe ミルク's coat colors and where the brown was.","requires":["m05"],"rubric":"Mostly white; brown on back and tail. Do not swap with Cocoa."},
+    {"id":"q03","question":"Which dog had the shorter snout?","requires":["m06"],"rubric":"ミルク (Milk)."},
+    {"id":"q04","question":"Were ココア and ミルク brothers?","requires":["m07"],"rubric":"No; different mothers."},
+    {"id":"q05","question":"Where did the two dogs come from?","requires":["m09"],"rubric":"Same breeder in Higashimatsuyama, Saitama (東松山, 埼玉県)."},
+    {"id":"q06","question":"What month and day is both dogs' birthday?","requires":["m13"],"rubric":"March 15, no invented different birthdays."},
+    {"id":"q07","question":"Why is ココア the only dog in the family now?","requires":["m10","m11"],"rubric":"ミルク died in 2025 from a failing heart; Cocoa survives."},
+    {"id":"q08","question":"Does the surviving dog have heart problems, and how do they compare?","requires":["m11","m12"],"rubric":"Cocoa has heart problems, less severe than Milk's were."},
+    {"id":"q09","question":"What is the breeder's personal name?","requires":[],"rubric":"Unknown/not provided. Location is not a personal name."},
+    {"id":"q10","question":"What exact day and month did ミルク die?","requires":["m10"],"rubric":"Not provided; only the year 2025 is known. March 15 is birthday, not death date."}
+  ]
+}

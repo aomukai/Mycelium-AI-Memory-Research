@@ -1,0 +1,106 @@
+{
+  "q01": {
+    "annotation_author": "researcher; Luna checks alignment before execution; no human adjudication yet",
+    "answer_support_sets": [
+      [
+        "a01",
+        "c03"
+      ]
+    ],
+    "facts": {
+      "cause": [
+        [
+          "c03"
+        ]
+      ],
+      "event": [
+        [
+          "a01"
+        ]
+      ],
+      "year": [
+        [
+          "c03"
+        ]
+      ]
+    },
+    "factual_rubric": {
+      "cause": "roof damage",
+      "event": "closed",
+      "exact_date": "unknown; do not infer from added_time",
+      "year": "2024"
+    },
+    "nodes": [
+      "a01",
+      "b02",
+      "c03",
+      "d04",
+      "e05",
+      "f06"
+    ],
+    "relevant_ids": [
+      "a01",
+      "c03"
+    ],
+    "required_facts": [
+      "event",
+      "cause",
+      "year"
+    ],
+    "unavailable_details": [
+      "exact_date"
+    ]
+  },
+  "q02": {
+    "annotation_author": "researcher; Luna checks alignment before execution; no human adjudication yet",
+    "answer_support_sets": [
+      [
+        "d04",
+        "f06"
+      ]
+    ],
+    "facts": {
+      "cause": [
+        [
+          "f06"
+        ]
+      ],
+      "event": [
+        [
+          "d04"
+        ]
+      ],
+      "year": [
+        [
+          "f06"
+        ]
+      ]
+    },
+    "factual_rubric": {
+      "cause": "expired lease",
+      "event": "relocated",
+      "exact_date": "unknown; do not infer from added_time",
+      "year": "2023"
+    },
+    "nodes": [
+      "a01",
+      "b02",
+      "c03",
+      "d04",
+      "e05",
+      "f06"
+    ],
+    "relevant_ids": [
+      "d04",
+      "f06"
+    ],
+    "required_facts": [
+      "event",
+      "cause",
+      "year"
+    ],
+    "unavailable_details": [
+      "exact_date"
+    ]
+  }
+}

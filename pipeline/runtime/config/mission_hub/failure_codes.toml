@@ -1,0 +1,145 @@
+schema_version = 1
+
+[[failure_codes]]
+id = "transport_unavailable"
+failure_class = "operational_transient"
+retryable = true
+description = "The restricted machine transport was temporarily unavailable."
+
+[[failure_codes]]
+id = "resource_temporarily_unavailable"
+failure_class = "operational_transient"
+retryable = true
+description = "A declared local resource was temporarily unavailable."
+
+[[failure_codes]]
+id = "provider_rate_limited"
+failure_class = "rate_limited"
+retryable = true
+description = "A configured provider exhausted the caller's current request allotment."
+
+[[failure_codes]]
+id = "provider_capability_unavailable"
+failure_class = "capability_transient"
+retryable = true
+description = "A configured provider, credential, model, or modality path was unavailable."
+
+[[failure_codes]]
+id = "local_model_capability_unavailable"
+failure_class = "capability_transient"
+retryable = true
+description = "A pinned local model runtime or accelerator capability was unavailable."
+
+[[failure_codes]]
+id = "provider_timeout"
+failure_class = "capability_transient"
+retryable = true
+description = "A configured provider exceeded its bounded response deadline."
+
+[[failure_codes]]
+id = "provider_empty_output"
+failure_class = "repairable_output"
+retryable = true
+description = "A provider returned no usable response bytes."
+
+[[failure_codes]]
+id = "provider_output_truncated"
+failure_class = "repairable_output"
+retryable = true
+description = "A provider response ended before its declared structure completed."
+
+[[failure_codes]]
+id = "structured_response_invalid"
+failure_class = "repairable_output"
+retryable = true
+description = "A provider returned non-empty output that violated its structured-response contract."
+
+[[failure_codes]]
+id = "output_schema_invalid"
+failure_class = "repairable_output"
+retryable = true
+description = "Generated output failed its declared schema and may receive one bounded repair."
+
+[[failure_codes]]
+id = "artifact_contract_invalid"
+failure_class = "deterministic_specification"
+retryable = false
+description = "Produced artifact cardinality, type, declaration, or bytes violated the job contract."
+
+[[failure_codes]]
+id = "artifact_corrupt"
+failure_class = "deterministic_specification"
+retryable = false
+description = "Artifact bytes did not match their immutable identity or could not be decoded safely."
+
+[[failure_codes]]
+id = "configuration_invalid"
+failure_class = "deterministic_specification"
+retryable = false
+description = "The active configuration was internally valid but incompatible with the attempted operation."
+
+[[failure_codes]]
+id = "deployment_stale"
+failure_class = "operational_transient"
+retryable = false
+description = "The installed role release did not match the authoritative deployment identity."
+
+[[failure_codes]]
+id = "checkpoint_mismatch"
+failure_class = "deterministic_specification"
+retryable = false
+description = "Checkpoint identity, lineage, schema, or runtime compatibility did not match the request."
+
+[[failure_codes]]
+id = "dependency_missing"
+failure_class = "deterministic_specification"
+retryable = false
+description = "A declared software or runtime dependency was absent from the active release."
+
+[[failure_codes]]
+id = "disk_write_failed"
+failure_class = "operational_transient"
+retryable = true
+description = "A bounded artifact or state write failed before atomic commit."
+
+[[failure_codes]]
+id = "process_interrupted"
+failure_class = "operational_transient"
+retryable = true
+description = "The executor process ended before producing a terminal result."
+
+[[failure_codes]]
+id = "job_spec_invalid"
+failure_class = "deterministic_specification"
+retryable = false
+description = "The immutable job specification cannot produce a valid execution."
+
+[[failure_codes]]
+id = "validation_threshold_not_met"
+failure_class = "task_outcome"
+retryable = false
+description = "Execution completed, but declared acceptance thresholds were not met."
+
+[[failure_codes]]
+id = "safety_policy_refused"
+failure_class = "safety_policy"
+retryable = false
+description = "An explicit safety or approval policy refused execution."
+
+[[failure_codes]]
+id = "operator_cancelled"
+failure_class = "operator_action"
+retryable = false
+description = "The operator cancelled the job."
+
+[[failure_codes]]
+id = "unexpected_internal_error"
+failure_class = "deterministic_specification"
+retryable = false
+description = "An unexpected exception crossed a declared job boundary."
+
+[[failure_codes]]
+id = "lease_expired"
+failure_class = "operational_transient"
+retryable = true
+description = "A critical run stopped heartbeating before its lease expired."

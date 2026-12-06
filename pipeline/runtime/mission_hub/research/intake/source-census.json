@@ -1,0 +1,721 @@
+{
+  "schema_version": "mycelium_source_census_v1",
+  "generated_from": [
+    "docs/",
+    "handoff/",
+    "archive/**/{docs,handoff,handoffs}/",
+    "archive/**/training/{harness,teacher_skills}/",
+    "archive/training_harness_design_pre_2026-05-23.md"
+  ],
+  "candidate_count": 76,
+  "unique_byte_count": 73,
+  "duplicate_groups": [
+    {
+      "sha256": "aa136a11b35fd0638380f8b4953016cae44227efc58a66b58f14688af9b302b2",
+      "paths": [
+        "archive/trainingbox/cleanup-2026-08-06/handoff/2026-07-25_mycelium_language_cortex_design.md",
+        "docs/2026-07-25_mycelium_language_cortex_design.md"
+      ]
+    },
+    {
+      "sha256": "e910c16f1f8bfd8d9450deca5b684d36b9460c68be6df563fad4ad5bb47ffd26",
+      "paths": [
+        "archive/trainingbox/cleanup-2026-08-06/handoff/2026-07-25_mycelium_bonsai_executor_decision.md",
+        "docs/2026-07-25_mycelium_bonsai_executor_decision.md"
+      ]
+    },
+    {
+      "sha256": "ed1d9e24cd436f774157be83a7cc462783e2f75f7ebba45666d068707e8f928f",
+      "paths": [
+        "archive/trainingbox/cleanup-2026-08-06/handoff/2026-07-25_skewadam_mycelium_research_note.md",
+        "docs/2026-07-25_skewadam_mycelium_research_note.md"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "candidate-ee15cd936788af9f",
+      "path": "archive/docs/CK_Sequence2023_GK8_W3.pdf",
+      "sha256": "c1c1788776b4e7ee064b7e26002945fa9ba13f111e324dc48ff6147886a530e5",
+      "bytes": 64023188,
+      "format": "pdf",
+      "title": "CK_Sequence2023_GK8_W3.pdf",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-1cdab57709ef6180",
+      "path": "archive/docs/CK_Sequence2023_PreSchool_W2.pdf",
+      "sha256": "fa114a29d5317ecc96edce6b8d14d219060427898cd2f67e632d30c1370f7643",
+      "bytes": 27037369,
+      "format": "pdf",
+      "title": "CK_Sequence2023_PreSchool_W2.pdf",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-f3d09cf38f9a9557",
+      "path": "archive/docs/dragon_vocab_gap_categories.md",
+      "sha256": "90460bfccef0ca778927f7749b04561047c64694b025db4a7b691d88fd03b39a",
+      "bytes": 32052,
+      "format": "md",
+      "title": "Dragon Vocabulary Gap List by Category",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-d95edf43fb20d3f6",
+      "path": "archive/docs/mycelium_cks_curriculum.md",
+      "sha256": "1164190d8215e7ceae8ead2813df1f13431da75513e6ab656e4baa764fc2ed8f",
+      "bytes": 34844,
+      "format": "md",
+      "title": "Mycelium CKS Corpus Curriculum Specification",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c11af1e1bed9df86",
+      "path": "archive/training_harness_design_pre_2026-05-23.md",
+      "sha256": "ef390db9b3078a381c89383b699097dbe83171b4a2cc65d4ad17b975bf7f31e0",
+      "bytes": 15535,
+      "format": "md",
+      "title": "BDH Training Harness Design",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-6955d9c354e5bb3f",
+      "path": "archive/trainingbox/cleanup-2026-08-06/docs/experience_ledger.md",
+      "sha256": "af6fc6297d57b7d36b18b409d34d936c4258bd5457f6a9195a931ea820f43a55",
+      "bytes": 4313,
+      "format": "md",
+      "title": "Operational Experience Ledger",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-d1f3f0c22e25b0c3",
+      "path": "archive/trainingbox/cleanup-2026-08-06/docs/visual_experience_pipeline_design.md",
+      "sha256": "5e10b6e26f5cf912768dbdfe43b76f8fa1131081607aaeb6e45865457cdefe16",
+      "bytes": 23961,
+      "format": "md",
+      "title": "Visual Experience Pipeline Integration Design",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-7ed3156b5733a0c4",
+      "path": "archive/trainingbox/cleanup-2026-08-06/handoff/2026-07-25_mycelium_bonsai_executor_decision.md",
+      "sha256": "e910c16f1f8bfd8d9450deca5b684d36b9460c68be6df563fad4ad5bb47ffd26",
+      "bytes": 13369,
+      "format": "md",
+      "title": "Mycelium Laboratory Executor: Ternary Bonsai 27B",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-2c38c59f7fc59102",
+      "path": "archive/trainingbox/cleanup-2026-08-06/handoff/2026-07-25_mycelium_language_cortex_design.md",
+      "sha256": "aa136a11b35fd0638380f8b4953016cae44227efc58a66b58f14688af9b302b2",
+      "bytes": 20716,
+      "format": "md",
+      "title": "Mycelium Language Cortex Design",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-731021b07d563a95",
+      "path": "archive/trainingbox/cleanup-2026-08-06/handoff/2026-07-25_skewadam_mycelium_research_note.md",
+      "sha256": "ed1d9e24cd436f774157be83a7cc462783e2f75f7ebba45666d068707e8f928f",
+      "bytes": 15800,
+      "format": "md",
+      "title": "SkewAdam and Mycelium: Optimizer-State Allocation and the 1.2B Training Path",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-843e6b691c8300e0",
+      "path": "archive/trainingbox/cleanup-2026-08-06/handoff/README.md",
+      "sha256": "09f894efa8b18dec1ccf04b099ca7c96411889ad41ff20fad9fd789f64e7c426",
+      "bytes": 9589,
+      "format": "md",
+      "title": "Handoff Reconciliation",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-15f17a9116d52bb7",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/allowlist_wave_handoff_2026-08-01.md",
+      "sha256": "14547dc7eed9dcace4d2906de9bdbd0579ac8432d78db71c6fa2498b305dac3a",
+      "bytes": 3661,
+      "format": "md",
+      "title": "Allowlist wave handoff — 2026-08-01",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-68e9c0d975cc284e",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/bridge_expansion_design.md",
+      "sha256": "48d063d7136d28691cb5f5a3af0156a47a32ee77effe2eea5a65df9750065442",
+      "bytes": 9224,
+      "format": "md",
+      "title": "Grammar Bridge Expansion — Design Document",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-d41db862249488b2",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/campaign_30_optimizer_resume_diagnosis_2026-08-01.md",
+      "sha256": "2039d9658c042dc6fd4e27a3a0add16b182148322390fa27f774b4dbbd4fab88",
+      "bytes": 2543,
+      "format": "md",
+      "title": "Campaign 30 optimizer-resume diagnosis — 2026-08-01",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-b52bec948f10048e",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/experience_ledger.md",
+      "sha256": "36e42daac2bf07f2c2a150b1861b8ced1e16440dccb2e8926d5bafa2ab604df5",
+      "bytes": 5404,
+      "format": "md",
+      "title": "Operational Experience Ledger",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e2bcfb7f8d3897cc",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/flux_commissioning_2026-07-31.md",
+      "sha256": "1696da7833ccb06922f80657cc52cd2be680e0bf7315bec675173962a443f6d8",
+      "bytes": 5278,
+      "format": "md",
+      "title": "FLUX curriculum-image commissioning probe",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e0f650ac2704c9fc",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/foundational_visual_bootstrap_2026-08-01.md",
+      "sha256": "a12091fe74c9e39dfce8601bd723efd7c041aa9ca11282b4de20d8fa16735933",
+      "bytes": 3739,
+      "format": "md",
+      "title": "First foundational visual bootstrap",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-b58968b95a90bdfc",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/grammar_plan.md",
+      "sha256": "2a77576666395eb6ca1a305313b35ada6531eaddd58cc5246a74e28e4013a82d",
+      "bytes": 13138,
+      "format": "md",
+      "title": "Grammar Corpus Plan",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-f13f803de8b9ee30",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/grounded_story_picturebooks.md",
+      "sha256": "c4dc06fce183dff4ddb8de6238a34965a4829b3466082204b81cbf6b93750010",
+      "bytes": 7012,
+      "format": "md",
+      "title": "Grounded-story picture books",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-20f47b2cba66b85d",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/play_word_training_regime.md",
+      "sha256": "4137a05528a1d0a453b16bc2d21d2392bf5e18035f69ffe6f4456d03305f9d81",
+      "bytes": 4951,
+      "format": "md",
+      "title": "Play: word-training research regime",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-bf60e39564e70581",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/spec_arithmetic_commutativity_corpus.md",
+      "sha256": "b0344c4d945abdefe53afad6970f3007c7befc1f1275718c16e13de136f37395",
+      "bytes": 12540,
+      "format": "md",
+      "title": "Corpus Spec: Arithmetic Commutativity & Non-Commutativity",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-5fad5b1cb3b0d3eb",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/visual_experience_pipeline_design.md",
+      "sha256": "134d9c86e343d64ad59d4ffa542f430624683bf6bb824f89225bc1e4f988b5fc",
+      "bytes": 26811,
+      "format": "md",
+      "title": "Visual Experience Pipeline Integration Design",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c6aca4305e212a2d",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/visual_toolchain_bootstrap.md",
+      "sha256": "6421e4d18a8751be8f6e1c10b686e4ef07ae1a3fbad89be5451a29f1a13f247e",
+      "bytes": 4847,
+      "format": "md",
+      "title": "Visual Toolchain Bootstrap",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-96d71027aff00f3a",
+      "path": "archive/workstation/cleanup-2026-08-06/docs/visual_toolchain_trainbox_2026-07-29.md",
+      "sha256": "5a3c1389d470219c38411bc74e693554bb0b1a78041eaf0e302b21e7d2267c27",
+      "bytes": 2917,
+      "format": "md",
+      "title": "Visual Toolchain Trainbox Deployment — 2026-07-29",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-635478dcee08509d",
+      "path": "archive/workstation/cleanup-2026-08-06/meta/docs/RTK.md",
+      "sha256": "b12876950515900509b208118a2eca8d0a212764fa79b630843d4d1ad486bf23",
+      "bytes": 913,
+      "format": "md",
+      "title": "RTK — Rust Token Killer",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-18c7a7cba0df6a31",
+      "path": "archive/workstation/cleanup-2026-08-06/meta/docs/opencode_deepseek.md",
+      "sha256": "e590fa5dea0dcb0c3df99746c737c5482c7d904c92fd72aea8d477335b40a9a2",
+      "bytes": 3241,
+      "format": "md",
+      "title": "DeepSeek via opencode",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-9be9955332245c9e",
+      "path": "archive/workstation/cleanup-2026-08-06/meta/docs/use_worker.md",
+      "sha256": "6555618657246d3a1384a470688189eb4a2d2a49dbab4307e2fe0b5c3ece63cf",
+      "bytes": 796,
+      "format": "md",
+      "title": "Skill: Use Worker",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-5540f45891e30af4",
+      "path": "archive/workstation/cleanup-2026-08-06/meta/docs/worker_codex.md",
+      "sha256": "777ea09960a7e36a5f89b572db199b0a9da9c1ab4dcf6e86c13716975d7477bc",
+      "bytes": 1673,
+      "format": "md",
+      "title": "Worker: gpt-5.4-mini (via codex)",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-d4f77298be3dabfb",
+      "path": "archive/workstation/cleanup-2026-08-06/meta/docs/worker_deepseek.md",
+      "sha256": "d43e8cee8d1b957c7496ac9a39ec5f3819c7d186141ca3cfd9649f5845bd02ce",
+      "bytes": 1906,
+      "format": "md",
+      "title": "Worker: DeepSeek v4 flash (via opencode)",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-ada75a1f53f45c8e",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/README_artifact_templates.md",
+      "sha256": "81cd118dcecaccc2a920277b5b8b1e98a35457f09173075ddd0dd46efbee2796",
+      "bytes": 441,
+      "format": "md",
+      "title": "Artifact Templates",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-9c900c50e004bd07",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/artifact_schemas.md",
+      "sha256": "fb94d83a323b210cd61d7ff22316100a313c608a819bd049ede9333a8d11b306",
+      "bytes": 4335,
+      "format": "md",
+      "title": "Round Artifact Schemas",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-8efff9f9d440186c",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/cron_round_worker_prompt.md",
+      "sha256": "1edf15facca4b5485faee81a801d56125cb4b1d902dee88b0752bcf0158faa25",
+      "bytes": 1894,
+      "format": "md",
+      "title": "Cron Round Worker Prompt (Template)",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-1e6410beb655df97",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/decision_policy.md",
+      "sha256": "9fada709fa34389e3231913487a94b89286e9f9ddbd957f07ef82d5dd357d132",
+      "bytes": 3886,
+      "format": "md",
+      "title": "Decision Policy",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-57a9f4a4f54ac941",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/emergency_exit_policy.md",
+      "sha256": "54639cd07d27a7e55d9295a2dccd2ef32bc0d67b7a9e1817539a276457e22ac2",
+      "bytes": 1695,
+      "format": "md",
+      "title": "Emergency Exit Policy",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c43dcbd0a58d6423",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/gemini_worker_contract.md",
+      "sha256": "8462c4c15df1bfcf000873f02898f13629069cd9dc7700ac83745254c331af91",
+      "bytes": 2458,
+      "format": "md",
+      "title": "Gemini Worker Contract",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-4fa62293b68967c0",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/intervention_registry.md",
+      "sha256": "0842ad57d172b0b4cdd49d8272ea8084de43069b6571be613158249fbd60aeb1",
+      "bytes": 2570,
+      "format": "md",
+      "title": "Intervention Registry",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-8b26045cd0fb11f4",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/verifier_policy.md",
+      "sha256": "d6465acd08035bf9e3d33d06879d5a8f379cd0ca5f50cb559921b42aca10d365",
+      "bytes": 2233,
+      "format": "md",
+      "title": "Verifier Policy",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-b0dd467a6641dd83",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/README.md",
+      "sha256": "4b49973e39205d60f1ee90c07e1b7bd6979b941a318b42f332486a1445bb7b26",
+      "bytes": 604,
+      "format": "md",
+      "title": "Teacher Skills",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-87290a42eac0e1d1",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/add_contrastive_pairs.md",
+      "sha256": "b8d272d48954af3c13ce7423ceddd8768b0f66aef448848cc91d8640983ebc9e",
+      "bytes": 1069,
+      "format": "md",
+      "title": "Skill: add_contrastive_pairs",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-13de5277c063093f",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/oversample_cluster.md",
+      "sha256": "9fde5e150891c6dc12cc5d598c7e10e1e468261eb52764ce82e21636b855b09f",
+      "bytes": 1058,
+      "format": "md",
+      "title": "Skill: oversample_cluster",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-1890748385b35afc",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/reorder_curriculum.md",
+      "sha256": "c81fe0901e625874fe80ab8f7511f41ffdbb83051b25dda1818715ee824d1dd0",
+      "bytes": 1001,
+      "format": "md",
+      "title": "Skill: reorder_curriculum",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-6ae7fa8e96066aef",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/request_more_data.md",
+      "sha256": "f6be46cca9c020cc4be69ba2f2f271c4bc445750f74452c4283801748f7f2a07",
+      "bytes": 1195,
+      "format": "md",
+      "title": "Skill: request_more_data",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e2425d22c7783f26",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/simplify_wording.md",
+      "sha256": "7473e45f77448d3f2a0df3698cdc12a11916a8fa122d8c44974fbe8bbd10a08d",
+      "bytes": 1014,
+      "format": "md",
+      "title": "Skill: simplify_wording",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e2df9a333febdcb4",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/teacher_student_drill.md",
+      "sha256": "36aec107891ded6f8476bc3de5ba78f36eb29516263c3a774ad61550ae4b7f38",
+      "bytes": 1390,
+      "format": "md",
+      "title": "Skill: teacher_student_drill",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-cc371c33b5bc0f74",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/train_longer.md",
+      "sha256": "9224819bc158dddef67aeec2705f6f3768d9d95884b997f76865dc1dd5ab5dcd",
+      "bytes": 1225,
+      "format": "md",
+      "title": "Skill: train_longer",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-05aa3f38ad2a7bc0",
+      "path": "archive/workstation/cleanup-2026-08-06/training/teacher_skills/verify_teacher_output.md",
+      "sha256": "fa6ba7bdc4506a6e4ae7cdd4eaf3b1295dd64d189ff6bbd39cf0ebf90c2003f1",
+      "bytes": 781,
+      "format": "md",
+      "title": "Skill: verify_teacher_output",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-0cb47a560a534fa1",
+      "path": "docs/2026-07-25_bdh_recurrence_hebbian_ablation.md",
+      "sha256": "e2ec93c24e224761f45aa4360c4b5932031ce16e33524f69ec8a05e21f3bfa67",
+      "bytes": 12477,
+      "format": "md",
+      "title": "Mycelium Research Note: Recurrence, Hebbian State, and the CoT Scaling-Trap Discussion",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c977c51320e96db3",
+      "path": "docs/2026-07-25_dendritron_notes_for_mycelium.md",
+      "sha256": "7489fddcce28fd2c2af255cd882eb7017b08d68950af2723f4b92c5f9b14eab2",
+      "bytes": 16644,
+      "format": "md",
+      "title": "Dendritron: Notes for Mycelium",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-d074fe5e17d621fd",
+      "path": "docs/2026-07-25_mycelium_bonsai_executor_decision.md",
+      "sha256": "e910c16f1f8bfd8d9450deca5b684d36b9460c68be6df563fad4ad5bb47ffd26",
+      "bytes": 13369,
+      "format": "md",
+      "title": "Mycelium Laboratory Executor: Ternary Bonsai 27B",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c94fa8c3f638ef23",
+      "path": "docs/2026-07-25_mycelium_introspection_identity_scratchpad.md",
+      "sha256": "3fecada454223aaade438ef350a11c00ab18c8a96d64d58b02fb795cfae8520e",
+      "bytes": 18727,
+      "format": "md",
+      "title": "Mycelium Research Scratchpad: Introspection, Identity, and Internal-State Provenance",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-39625e15aa1af413",
+      "path": "docs/2026-07-25_mycelium_language_cortex_design.md",
+      "sha256": "aa136a11b35fd0638380f8b4953016cae44227efc58a66b58f14688af9b302b2",
+      "bytes": 20716,
+      "format": "md",
+      "title": "Mycelium Language Cortex Design",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-cf754cdf43b6529f",
+      "path": "docs/2026-07-25_mycelium_sakana_error_diffusion_scratchpad.md",
+      "sha256": "ee81dcae7a84ec93748bf247d31c3f92147bc59a9b8802e1f2ee9837e5398d8e",
+      "bytes": 19917,
+      "format": "md",
+      "title": "Mycelium × Sakana Error Diffusion — Research Scratchpad",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-1d2d3988aaeb568a",
+      "path": "docs/2026-07-25_skewadam_mycelium_research_note.md",
+      "sha256": "ed1d9e24cd436f774157be83a7cc462783e2f75f7ebba45666d068707e8f928f",
+      "bytes": 15800,
+      "format": "md",
+      "title": "SkewAdam and Mycelium: Optimizer-State Allocation and the 1.2B Training Path",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-0b39e42cd2c7121b",
+      "path": "docs/2026_08_26_ Mycelial Mycelium - Distributed Latent Cognition.md",
+      "sha256": "ef18b91dbcffa86599192171d66a17b55fc33f49c2fdeaffc148459c4f8f8303",
+      "bytes": 73637,
+      "format": "md",
+      "title": "Scratchpad: Mycelial Mycelium / Distributed Latent Cognition",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-7fa2cfb585ef1a7d",
+      "path": "docs/2026_08_29_S Amorphous_Latent-State_Network_Cell_Architecture.md",
+      "sha256": "69a5dfce79972236497bd046e72504ca4d5e1e89ff9798a88d3d74a7463b6b7e",
+      "bytes": 13767,
+      "format": "md",
+      "title": "Scratchpad: Amorphous Latent-State Network / Cell Architecture",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-7b8e38157380a36a",
+      "path": "docs/2026_08_29_campaign36b_embryo_spec.md",
+      "sha256": "db566362aba25415a374b5bd4a582464812f0feb4ac6b0db3366f52b54cea8ad",
+      "bytes": 8666,
+      "format": "md",
+      "title": "Campaign 36B embryo: code-grounded starting specification",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-a26174b6b855c39c",
+      "path": "docs/2026_08_29_campaign36b_selective_followthrough.md",
+      "sha256": "316b8792bfc3e652ee3a8f563390554a19aadcc1abcec2cd64f2f9012b46dd40",
+      "bytes": 4063,
+      "format": "md",
+      "title": "Campaign 36B selective follow-through contract",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-6f11f4dc45b3cee2",
+      "path": "docs/2026_08_29_campaign_36_parallel_lineages_agenda.md",
+      "sha256": "876726dc05d31f1c063720fbe43671f8773e10190dba19dd999d7d9c17a55671",
+      "bytes": 13171,
+      "format": "md",
+      "title": "Campaign 36 agenda: parallel fixed and amorphous Mycelium lineages",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e9f22b8135d42722",
+      "path": "docs/2026_08_30_36c_checkpoint04_repository_evidence.md",
+      "sha256": "d04e5e31ccab48732a46aa1df33c1a0f7f82bff16b3851af107cb82c36a3cbc0",
+      "bytes": 5804,
+      "format": "md",
+      "title": "Campaign 36C Checkpoint 04: repository evidence handoff",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-85411b1c5d1696ed",
+      "path": "docs/2026_08_30_Amorphous Sparse Wave-Propagation Mycelium.md",
+      "sha256": "1f133f730b32fa14f7cfbc98f72f564e7c358c3f3a9d6b2165d0108d39101b32",
+      "bytes": 27696,
+      "format": "md",
+      "title": "Campaign 36C Scratchpad — Amorphous Sparse Wave-Propagation Mycelium",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-6f2ace7df2e1e957",
+      "path": "docs/2026_08_30_campaign36b_retrospective.md",
+      "sha256": "82e3beeb6a8f088cd83c135cd016951beae9818757a77f7a10cc93886609d7ab",
+      "bytes": 17320,
+      "format": "md",
+      "title": "Campaign 36B retrospective: dense amorphous growth control",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-f075e40ae2fdc21f",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_01_cell_and_thought_lifecycle.md",
+      "sha256": "2bfbb72771ea7351d85e9f028b7315c9e14ccc906bf056b107fca72c785dd389",
+      "bytes": 21915,
+      "format": "md",
+      "title": "Campaign 36C Checkpoint 01: Cell and Thought Lifecycle",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-8405ff6ba39dabd3",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_02_patch_algebra_and_delayed_credit.md",
+      "sha256": "9669533ee82264af930cfbb64e4096ee456cd73afba51087196870d57c46e9d9",
+      "bytes": 27434,
+      "format": "md",
+      "title": "Campaign 36C Checkpoint 02: Patch Algebra and Delayed Credit",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-17adcfe0a7e25b5f",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_03_structural_lifecycle.md",
+      "sha256": "48ca5deafc00016be6a7e4ed0d7d6a3479dd7c189e37c50c138e08be9187c9a5",
+      "bytes": 39764,
+      "format": "md",
+      "title": "Campaign 36C Checkpoint 03: Structural Lifecycle",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-90e636727c9b240c",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_04_bdh_execution_persistence_and_validation.md",
+      "sha256": "8c0c97035a3a62beea1c4504a49582e5716f736a790928e031effa53462a128d",
+      "bytes": 62658,
+      "format": "md",
+      "title": "Campaign 36C Checkpoint 04: BDH Execution Mapping, Persistence, and Validation",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-4facda3a5914da9c",
+      "path": "docs/2026_08_30_campaign36c_local_propagation_contract.md",
+      "sha256": "111f837e6b7aec3ed8ea0a08f4a89df9d435cda861c9c015105238c5de8ea9d5",
+      "bytes": 29368,
+      "format": "md",
+      "title": "Campaign 36C local-propagation contract",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-f724a985a8326a58",
+      "path": "docs/BDH-CQ_IN-CONTEXT_ LEARNING_WITH_RECURRENT_LATENT_REASONING.pdf",
+      "sha256": "9033d8de6c728a0c236e894b1958da5399bef9c8a25a6fa686acfa503c408a33",
+      "bytes": 959907,
+      "format": "pdf",
+      "title": "BDH-CQ_IN-CONTEXT_ LEARNING_WITH_RECURRENT_LATENT_REASONING.pdf",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-8b71c00bc08a704b",
+      "path": "docs/bdh_experimental_variants.md",
+      "sha256": "f5509a8d779578f7fa440a357e0055427d70e51561f2da7672b21096fb427d88",
+      "bytes": 4823,
+      "format": "md",
+      "title": "BDH Experimental Variants",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c46b6d0e968d83a5",
+      "path": "docs/campaign35_multimodal_foundation_mission.md",
+      "sha256": "6eebe6ba316fe3ed318f76fd8bfb22c58b62f094901d2ce9f631d46277e07637",
+      "bytes": 7298,
+      "format": "md",
+      "title": "Campaign 35: language, vision, merge, and healing",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-9d211227e508d347",
+      "path": "docs/image_registry.md",
+      "sha256": "1be896988c49c7b4781c068d731991d12ed2bf1e1a043e57d07caeff0d758013",
+      "bytes": 5133,
+      "format": "md",
+      "title": "Mycelium image registry",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-d80ad217821f8502",
+      "path": "docs/mission_hub_architecture.md",
+      "sha256": "65dbb2efdc6c58582f0bfdfd9315cd50f76a2c5d9812bc1a9ffe61be29bf53eb",
+      "bytes": 36208,
+      "format": "md",
+      "title": "Mission Hub backend architecture",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e339d712d1b0a0fe",
+      "path": "docs/mission_hub_operator_runbook.md",
+      "sha256": "89c43bfd72731fcad9a60fce9738c156a7776b0199094287d98f5394bb9951ed",
+      "bytes": 25237,
+      "format": "md",
+      "title": "Mission Hub operator runbook",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-b2a6eb762b6e5b40",
+      "path": "docs/mycelium_architecture_knowledge.md",
+      "sha256": "8b98f2c3a5af7aba4405803e7e275175b5b7bc0de88b66191b0c9a9a0bcca6ba",
+      "bytes": 18511,
+      "format": "md",
+      "title": "What we know about Mycelium",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-e8f77b985e9328cd",
+      "path": "docs/mycelium_identity_and_lesson_policy.md",
+      "sha256": "82a7934222bb33d6d63ae903ef53c4df8a3dedf6e7cd9644dbd17c6bb7fd443f",
+      "bytes": 5049,
+      "format": "md",
+      "title": "Mycelium identity, integrity, and lesson policy",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-c211edab5d90f03e",
+      "path": "docs/mycelium_training_modes.md",
+      "sha256": "c50d3bcce73143892bebf1bcc995f2870c636b143a49c2b47d719c0a54008f7d",
+      "bytes": 3835,
+      "format": "md",
+      "title": "Mycelium training-purpose contracts",
+      "intake_disposition": "needs_identity_or_scope_review"
+    },
+    {
+      "candidate_id": "candidate-406602553e8f7a27",
+      "path": "docs/training_library.md",
+      "sha256": "d343221ae3833da4d96c2dc1fa038a4d3ed9526a8496c22280049dc65a4f64b6",
+      "bytes": 2679,
+      "format": "md",
+      "title": "Training library contract",
+      "intake_disposition": "needs_identity_or_scope_review"
+    }
+  ]
+}

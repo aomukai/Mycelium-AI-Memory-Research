@@ -1,0 +1,32 @@
+{
+  "profile_selected": false,
+  "new_state": {
+    "pipeline": [
+      "paused",
+      "paused"
+    ],
+    "live_jobs": 0
+  },
+  "existing_state": {
+    "pipeline": [
+      "running",
+      "running"
+    ],
+    "live_jobs": 0
+  },
+  "new_lab": [
+    [
+      1,
+      0,
+      3600
+    ]
+  ],
+  "new_jobs": 0,
+  "runtime_files_verified": 317,
+  "mechanical_tests_passed": 61,
+  "disposable_settings_transfer": "passed",
+  "model_calls_started": 0,
+  "services_started": 0,
+  "wiki_records": 0,
+  "bootstrap_filing": "pending actual Luna after activation"
+}

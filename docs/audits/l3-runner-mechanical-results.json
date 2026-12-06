@@ -1,0 +1,32 @@
+{
+  "activation": "research-activation-1-17",
+  "kind": "synthetic mechanical infrastructure",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "seconds": 10.263491328805685,
+  "log": "docs/audits/l3-runner-mechanical-activation-1-17.log",
+  "sha256": {
+    "eval/l3_runner.py": "049e8fe6a7f418fa10a14048a182be1d3ce868c754351918ad0821013e3ef9f6",
+    "eval/l3_comparison.py": "b3c3471884fe0e798ff7a40c2e87cb0db7777b73aafe7e58ba7f305c3dd4f372",
+    "eval/l3_dispatch.py": "5e96d4dabdbd98b3d9cb6f8c4662107543da7283fe7f2f92806830eb45299321",
+    "eval/l3_journal.py": "237fe785c0006efcf9abac29a2c9adb14ba0364948b4548c068b7f0302f94e68",
+    "mycelium/luna_core.py": "2d2850e848803457b4fbdef6a53d13451abb7fd75c1808399f973995880400c2",
+    "mycelium/recall_session.py": "1044e8d776a742f44f9c55b7fc0ab1eb3e3f3f09b304a6611c132b193c0739bb",
+    "tests/test_l3_runner.py": "88c3bf081f11933865778a4fcdeb876f52b1f0aa84da3fc3ed6548c715140aa8",
+    "tests/test_l3_comparison.py": "5750e4a633540815d26f7ec5ca1637ecd65b3f5348feacdbda614c5eed2b1bed",
+    "docs/audits/l3-runner-mechanical-activation-1-17.log": "b093cead75957ebfe02113c42f9d5c9cbf5177e94678aa48d312315f373e23c6"
+  },
+  "frozen_core_invocations": 0,
+  "development_failures": [
+    "Test fixture omitted output directory; corrected fixture.",
+    "End-to-end synthetic command caught shared evidence alias during request byte-counter removal; deepcopy fixed request/state isolation."
+  ]
+}

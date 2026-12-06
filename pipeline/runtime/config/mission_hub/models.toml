@@ -1,0 +1,241 @@
+schema_version = 1
+
+[[models]]
+id = "codex-gpt-5.6-sol"
+provider = "codex-headless"
+exact_name = "gpt-5.6-sol"
+enabled = true
+local = false
+context_tokens = 272000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.6-luna"
+provider = "codex-headless"
+exact_name = "gpt-5.6-luna"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.6-terra"
+provider = "codex-advisors-headless"
+exact_name = "gpt-5.6-terra"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.6-luna-advisor"
+provider = "codex-advisors-headless"
+exact_name = "gpt-5.6-luna"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.6-luna-librarian"
+provider = "codex-librarian-headless"
+exact_name = "gpt-5.6-luna"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 4096
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "text"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.5"
+provider = "codex-advisors-headless"
+exact_name = "gpt-5.5"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.4"
+provider = "codex-advisors-headless"
+exact_name = "gpt-5.4"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.4-mini"
+provider = "codex-advisors-headless"
+exact_name = "gpt-5.4-mini"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "codex-gpt-5.3-codex-spark"
+provider = "codex-advisors-headless"
+exact_name = "gpt-5.3-codex-spark"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "codex exec"
+weights = ""
+device = "remote"
+modality = "vision_language"
+revision = ""
+
+[[models]]
+id = "deepseek-v4-flash-official"
+provider = "deepseek-official"
+exact_name = "deepseek-v4-flash"
+enabled = true
+local = false
+context_tokens = 128000
+output_tokens = 8192
+structured_output = true
+runtime = "api"
+weights = ""
+device = "remote"
+modality = "text"
+revision = ""
+
+[[models]]
+id = "deepseek-v4-flash-0731-openrouter"
+provider = "openrouter"
+exact_name = "deepseek/deepseek-v4-flash-0731"
+enabled = false
+local = false
+context_tokens = 1048576
+output_tokens = 8192
+structured_output = true
+runtime = "api"
+weights = ""
+device = "remote"
+modality = "text"
+revision = ""
+
+[[models]]
+id = "qwen3.6-35b-a3b-turboquant"
+provider = "trainbox-local"
+exact_name = "Qwen_Qwen3.6-35B-A3B-Q4_K_M.gguf"
+enabled = false
+local = true
+context_tokens = 256000
+output_tokens = 32768
+structured_output = true
+runtime = "/path/to/executor/runtimes/llama-cpp-turboquant-8a891f4b/build/bin/llama-server"
+weights = "/path/to/executor/models/qwen3.6-35b-a3b/Qwen_Qwen3.6-35B-A3B-Q4_K_M.gguf"
+device = "cuda:0"
+modality = "text"
+revision = ""
+
+[[models]]
+id = "flux2-klein-4b"
+provider = "trainbox-vision"
+exact_name = "black-forest-labs/FLUX.2-klein-4B"
+enabled = true
+local = true
+context_tokens = 1
+output_tokens = 1
+structured_output = false
+runtime = "/path/to/.venvs/mycelium-vision/bin/python"
+weights = "/path/to/.cache/huggingface/models--black-forest-labs--FLUX.2-klein-4B/snapshots/e7b7dc27f91deacad38e78976d1f2b499d76a294"
+device = "cuda:0"
+modality = "image_generation"
+revision = "e7b7dc27f91deacad38e78976d1f2b499d76a294"
+
+[[models]]
+id = "flux2-klein-9b"
+provider = "trainbox-vision"
+exact_name = "black-forest-labs/FLUX.2-klein-9B"
+enabled = false
+local = true
+context_tokens = 1
+output_tokens = 1
+structured_output = false
+runtime = "/path/to/.venvs/mycelium-vision/bin/python"
+weights = "/path/to/.cache/huggingface/models--black-forest-labs--FLUX.2-klein-9B/snapshots/92196c8e11f7b6cf2b7493e037d8c5345c559216"
+device = "cuda:0"
+modality = "image_generation"
+revision = "92196c8e11f7b6cf2b7493e037d8c5345c559216"
+
+[[models]]
+id = "gemma-4-26b-a4b-visual"
+provider = "trainbox-gemma"
+exact_name = "gemma-4-26b-a4b-it-q4km"
+enabled = true
+local = true
+context_tokens = 4096
+output_tokens = 1024
+structured_output = true
+runtime = "/path/to/executor/runtimes/llama-cpp-turboquant-8a891f4b/build/bin/llama-server"
+weights = "/path/to/.local/share/mycelium/trainbox-agent/models/gemma-4-26b-a4b-it-q4km-c099eb48/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf"
+device = "cuda:0"
+modality = "vision_language"
+revision = "f2c28b3dc4776931ac6f879e11f203dec637ea0f14267a86ec8f6165f63f293f"
+
+[[models]]
+id = "siglip2-naflex"
+provider = "trainbox-vision"
+exact_name = "google/siglip2-base-patch16-naflex"
+enabled = true
+local = true
+context_tokens = 1
+output_tokens = 1
+structured_output = false
+runtime = "/path/to/.venvs/mycelium-vision/bin/python"
+weights = "/path/to/.cache/huggingface/models--google--siglip2-base-patch16-naflex/snapshots/b53b807d3a2d5e2b3911292f2d69e5341cdc064c"
+device = "cuda:0"
+modality = "vision_encoder"
+revision = "b53b807d3a2d5e2b3911292f2d69e5341cdc064c"

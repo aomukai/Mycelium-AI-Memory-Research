@@ -1,0 +1,231 @@
+# Mycelium
+
+Research code for a personal AI whose accumulated memory outlives the model that
+reasons over it: an **interchangeable, frozen transformer core** paired with a
+growing network of **learned episodic memory cells**. The design is in
+[docs/PERSONAL_AI_MYCELIUM_DESIGN.md](docs/PERSONAL_AI_MYCELIUM_DESIGN.md).
+
+The question is whether learned weights — not just records — can hold experience
+usefully: what was said, observed, believed or inferred, by whom, and when, with
+corrections added rather than overwriting. Event time and recording time stay
+separate; uncertainty stays uncertain.
+
+## What's in this repository
+
+| Path | What it is |
+| --- | --- |
+| `mycelium/` | The standalone cell core — a fixed positional reader plus per-episode fitted weights in one SQLite store. Offline, CPU-only, NumPy. |
+| `pipeline/` | The research **Lab**: mission-hub runtime, job handlers, schemas, and the lab + trainbox machine configs. |
+| `training/` | Trainbox-side experiment services, wiki gate and librarian. |
+| `wiki/` | The experiment ledger — campaigns, findings, receipts — with its workflow and contract. |
+| `docs/`, `reports/`, `eval/`, `tests/`, `experiments/` | Design notes, results, evaluation harnesses and tests. |
+
+This is the **research project**, not the product: the experiments, research
+history and code behind the idea, published for other researchers. If you want
+to run a Mycelium of your own, use
+[Control Room](https://github.com/aomukai/Control-Room) — that is the usable
+application. This repository is where the memory research itself lives.
+
+## Getting started
+
+The `mycelium` package runs on NumPy alone — offline, foreground, CPU only:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m mycelium demo --output runs/my-first-demo
+.venv/bin/python -m mycelium recall --store runs/my-first-demo/memories.sqlite3 --cluster santa
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+The already completed first experiment is `runs/001-sealed-episodes/report.json`:
+three **synthetic** Santa episodes with invented example dates — not assertions
+about anyone's history. Use a fresh output directory each time.
+
+> **Configuring the Lab.** The pipeline and machine configs under
+> `pipeline/runtime/config/` ship with placeholder paths (`/path/to/mycelium`)
+> and generic host names (`mycelium-trainbox`). Point them at your own checkout
+> and hosts before running the Lab. No scheduler, timer, or model download is
+> started by this project.
+>
+> **Host guard.** `training/wiki_gate.py` refuses to run unless the machine is
+> named `mycelium` (`socket.gethostname()`), as a safety check so research
+> execution stays on the intended host. On a differently-named machine, edit the
+> expected name there (search for `gethostname`, around line 296) or remove the
+> check.
+
+## What is built
+
+- A fixed, versioned reader and independent fitted weight matrix per episode.
+- Acquisition checked before committing an episode; recalled bytes verified by hash.
+- Sealed weights protected against ordinary SQL updates; editable date/cluster metadata.
+- Transactional metadata and links. Event date ranks ahead of recording date;
+  adding an older event inserts it into the existing chronological chain.
+- Explicit clusters/entry points, bounded graph traversal, cycle detection.
+- Payload-disabled and link-disabled diagnostic conditions.
+- A read-only interface to an **already running local** chat-completions server.
+
+Weights are separate blobs in one SQLite database for a small transactional store.
+This is not a benchmark of optimised packing, prefetching, or large-scale graph search.
+Recall decodes selected blobs one at a time and retains their short text outputs;
+the frozen core can receive several recollections in one interaction.
+
+## What the learned cells currently mean
+
+`mycelium/memory.py` fits a ridge-regression readout from fixed random position keys
+to byte targets. No episode plaintext is kept in the recall store. The reader
+reconstructs byte strings from the fitted weights, using explicit length metadata.
+This is a **positional associative-memory baseline**, not a semantic memory model:
+it has no understanding of paraphrases or episodes, and doesn't compress them.
+It is intentionally an inexpensive way to exercise growth/isolation and interfaces.
+
+Current limits: 96 UTF-8 bytes per episode, 128 fixed features, 256 byte outputs,
+131,200 serialized weight bytes per episode. UTF-8 bytes are not character counts.
+The first three payloads total 158 bytes; text storage is vastly smaller.
+Source examples remain in the demo fixture for scoring, never as recall fallback.
+Exact payload hashes detect mismatches but don't establish semantic truth.
+
+The first result established exact taught recall after reopening, unchanged prior
+weights after append, chronological insertion and read-only decoding. It did not
+establish paraphrase recall, reasoning, automatic associations, compression,
+large-scale retention, or superiority over ordinary retrieval.
+
+## Add and connect your own short episodes
+
+Create a UTF-8 file containing at most 96 bytes (including a trailing newline):
+
+```bash
+.venv/bin/python -m mycelium teach --store runs/my-first-demo/memories.sqlite3 \
+  --id example-4 --text-file /absolute/path/to/episode.txt --cluster santa \
+  --event-time '2010-12-24T00:00:00+09:00' --source manual-example
+```
+
+Omit `--event-time` when unknown. Known times must include a timezone. Approximate
+intervals such as “childhood” are a pending schema extension; don't invent an exact
+date for real memories. `added_time` defaults to now. Source is provenance metadata,
+not an alternative payload. IDs must be new; teaching never rewrites an old cell.
+
+Edit metadata without changing learned weights, or add a directed association:
+
+```bash
+.venv/bin/python -m mycelium metadata --store runs/my-first-demo/memories.sqlite3 \
+  --id example-4 --cluster santa --event-time '2011-12-24T00:00:00+09:00'
+.venv/bin/python -m mycelium connect --store runs/my-first-demo/memories.sqlite3 \
+  --src example-4 --dst first --relation reminds-of
+```
+
+`older` links are maintained automatically from event dates. Unknown dates come
+last; added time breaks ties. Chronology orders candidates, not factual authority.
+Explicit `--start first` selects an older entry point; `--limit 2` bounds traversal.
+`--no-payload` disables learned decoding; `--no-links` returns just the entry point.
+
+## Attach a frozen local core
+
+No core was downloaded or launched for this first experiment. LFM2.5-1.2B-Instruct
+is the proposed first candidate. The adapter accepts an OpenAI-compatible local
+`/v1/chat/completions` server, independent of model internals.
+
+With your chosen server already running, explicitly invoke:
+
+```bash
+.venv/bin/python -m mycelium ask --store runs/my-first-demo/memories.sqlite3 \
+  --cluster santa --question 'Who first told me about Santa?' \
+  --endpoint http://127.0.0.1:8080/v1 --model LFM2.5-1.2B-Instruct
+```
+
+The harness retrieves; the core synthesizes supplied recollections and cites IDs.
+The core cannot train or modify the store through this interface. Loopback endpoints
+only, no redirects, 60-second request timeout, 384 requested output tokens. No retry
+loop. A server remains responsible for its own runtime/resource configuration.
+This HTTP adapter has a mocked protocol test. The separate foreground Transformers
+adapter has now been tested with cached LFM2.5-230M; see the dog pilot below.
+Core-directed iterative traversal is future work, not implemented tool autonomy.
+
+## Next manual experiments
+
+1. Run a frozen small core with direct supplied evidence, no memory, ordinary
+   retrieval, and this learned-store condition, with the same questions.
+2. Replace positional storage with a candidate semantic cell/reader; test novel
+   phrasings and abstention independently of the core's reasoning ability.
+3. Test five linked cells, then distractors and uncertain/approximate event dates.
+4. Test core replacement while the memory reader and sealed weights remain fixed.
+5. Study allocation/sealing, association assignment, storage packing and pruning
+   only as the preceding results make those questions useful.
+
+See [docs/PROTOTYPE_NOTES.md](docs/PROTOTYPE_NOTES.md) for provenance and decisions.
+
+## Fresh environment
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+The package sets BLAS thread counts to one before importing NumPy. All commands
+are foreground CPU work. Reports and personal experiment stores are git-ignored.
+
+## Dog memory pilot
+
+Thirteen episodes about ココア and ミルク, including the appended March 15 birthday,
+were fitted and recalled exactly. The frozen cached LFM2.5-230M was run manually
+on CPU; no server or model download was required. Retrieval missed two required
+records, and the core made errors even with direct evidence. See
+[runs/003-dogs-plain-interface/SUMMARY.md](runs/003-dogs-plain-interface/SUMMARY.md)
+and [the protocol](docs/DOG_TRIAL_PROTOCOL.md). Run 002 preserves the original
+interface's failures; run 003 is a single documented interface revision.
+
+```bash
+.venv/bin/python -m mycelium search --store runs/003-dogs-plain-interface/memories.sqlite3 \
+  --question "What month and day is both dogs' birthday?" --limit 2
+```
+
+Optional foreground core dependencies (separate from the NumPy-only baseline):
+
+```bash
+.venv/bin/python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+.venv/bin/python -m pip install -r requirements-core.txt
+.venv/bin/python -m mycelium.dog_trial --output runs/new-dog-trial \
+  --model-path /absolute/path/to/cached/LFM2.5-230M/snapshot
+```
+
+The core loader is offline and requires an existing complete cache. Each output
+directory must be new. Human topic tags and association links drive retrieval;
+there is no learned semantic search or autonomous core traversal yet.
+
+## Resumable linked recall
+
+`mycelium.recall_session` persists the question, decoded evidence, traversal
+requests and budgets between fresh core invocations. It reads the existing store
+in SQLite read-only mode and checks its fingerprint on every resume. The host
+supplies each fresh core's structured response; this module does not start a
+server, timer, or autonomous background agent.
+
+```bash
+.venv/bin/python -m mycelium.recall_session start \
+  --session runs/new-recall \
+  --store runs/003-dogs-plain-interface/memories.sqlite3 \
+  --question 'Why is ココア the only dog in the family now?'
+# Pass only request-00.json to a fresh core and save its JSON response.
+.venv/bin/python -m mycelium.recall_session advance \
+  --session runs/new-recall --response /absolute/path/to/core-response.json
+```
+
+Each `advance` either saves the next numbered request or stops. Repeat while
+`state.json` says `running`. Responses request one unread adjacent cell or finish
+with an answer and citations to decoded evidence. Eight total cells and six core
+invocations bound the default session. `--no-payload` disables decoded content;
+`--no-follow-links` disables further descent while keeping initial selection fixed.
+The current test uses Codex-hosted fresh Luna subagents as the invocation adapter,
+not a standalone unattended Luna API runner. See `runs/005-linked-recall/SUMMARY.md`.
+
+## Prepared research pipeline
+
+The [selectable Lab profile](pipeline/README.md) is staged and **stopped**.
+The experimental frozen core is now gpt-6-luna through headless Codex; the earlier
+LFM sections above describe historical pilots. Astra remains the researcher,
+and separate Luna invocations own wiki filing/alignment. No scheduler or research
+activation was started. See [Lab handoff](docs/LAB_HANDOFF.md) before selecting it.
+
+## License
+
+Released under the [MIT License](LICENSE).

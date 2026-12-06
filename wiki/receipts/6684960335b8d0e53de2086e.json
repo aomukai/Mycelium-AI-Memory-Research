@@ -1,0 +1,178 @@
+{
+  "agent_id": "mycelium-luna-d3ce23988aa849979e25178bea4ba960",
+  "filed_at": "2026-09-26T07:22:18.987528+00:00",
+  "id": "6684960335b8d0e53de2086e",
+  "inputs": [
+    {
+      "path": "wiki/inbox/l3-adjudication-v2-plan-activation-1-29.md",
+      "sha256": "7c5af0042d625857169ad38b7ec9806391ee6d4d9043ce4ff81b767c23088653"
+    },
+    {
+      "path": "wiki/inbox/l3-adjudication-v2-plan-activation-1-29.metadata.json",
+      "sha256": "de886c0f6fadc8b98f74177271e07a28186fce0b24f65063825cb89a73331c5b"
+    }
+  ],
+  "librarian": "gpt-6-luna",
+  "pages": [
+    {
+      "authorization": {
+        "command": [
+          "-m",
+          "eval.l3_adjudicate_v2",
+          "--manifest",
+          "experiments/l3-adjudication-v1/manifest.json",
+          "--output",
+          "runs/008-l3-adjudication-v2/result.json"
+        ],
+        "configuration": {
+          "arms": 7,
+          "max_oracle_states_per_input": 100000,
+          "new_core_calls": 0,
+          "planned_trials": 14,
+          "questions": 2,
+          "retries": 0,
+          "scoring": "unresolved aggregate semantics; retain partial observations; no numeric semantic deltas for unresolved rows",
+          "service_runtime_seconds": 60
+        },
+        "controls": [
+          "learned_traverse",
+          "explicit_traverse",
+          "learned_initial",
+          "explicit_initial",
+          "learned_no_payload",
+          "explicit_no_payload",
+          "explicit_exhaustive (separately costed)"
+        ],
+        "id": "MY-0006",
+        "implementation_hashes": {
+          "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "eval/l3_adjudicate.py": "5d2f75301907f654f8cd40a91eb5275829ee83da36dbcc5a9738a64dadf3f708",
+          "eval/l3_adjudicate_v2.py": "51768e3ab3c2543d2b9328eb5987f26d2baa401ef296a01f08e564e05af773ff",
+          "eval/l3_comparison.py": "b3c3471884fe0e798ff7a40c2e87cb0db7777b73aafe7e58ba7f305c3dd4f372",
+          "eval/l3_counted_trace.py": "871e9d29c41f818843e3848e044aecb9b511368f09dc4d146b69a70eb5fcf62b",
+          "eval/l3_coverage.py": "567f7ba0d2077976d7cdcc40811b8e4f3b4e74b26cbc2071236bdf1b9829eb8a",
+          "eval/l3_dispatch.py": "5e96d4dabdbd98b3d9cb6f8c4662107543da7283fe7f2f92806830eb45299321",
+          "eval/l3_initial_failure.py": "cd5b37f584fe9eaaa62ebcdea77c16505f1362f3544f2dc4e67bece1d59c4210",
+          "eval/l3_journal.py": "237fe785c0006efcf9abac29a2c9adb14ba0364948b4548c068b7f0302f94e68",
+          "eval/l3_journal_score.py": "1d072b2c2973270a054670f03f47527e95502da4053214be5d86d4e4944acc17",
+          "eval/l3_runner.py": "049e8fe6a7f418fa10a14048a182be1d3ce868c754351918ad0821013e3ef9f6",
+          "eval/l3_session.py": "4d41c7c4b971b5dbf924f6c451727b1992da5019081bf0e34b878987660e2fa4",
+          "eval/l3_trace.py": "a1576301c975dca27c9e7cdd906f115277dfc9291b9e44adb3a279e99c097385",
+          "mycelium/__init__.py": "0eeac223016743bcff95f92f5f0d62f6e01be4cab9ca0451d44bfaa100d64dea",
+          "mycelium/__main__.py": "37839cb3a45e135bda3efb8ee2e9924dfc4b7d0351239e8268938266609d6f42",
+          "mycelium/core.py": "ee5837b6282c8d98bf04075bac4be79e5caa7d9925348836ff678dc98ccab510",
+          "mycelium/demo.py": "0fd3109d101e14e21ddafc58a5ee3fd97fc102680f4276af48f8f1c72fbc9ed9",
+          "mycelium/dog_trial.py": "ca63aa1e7856963854b2834d7cb280473c3522884bef51df30176cb052e0fbd5",
+          "mycelium/local_core.py": "e04e583282677ad7429fc3b2b721f8d5ddaab34bdf2ef4294d3523925cbd69aa",
+          "mycelium/luna_core.py": "2d2850e848803457b4fbdef6a53d13451abb7fd75c1808399f973995880400c2",
+          "mycelium/memory.py": "1eea441fba4a3ab2f439f6805bd183d7dad27c95fb81c68b2a1d57b39651e76c",
+          "mycelium/recall_session.py": "1044e8d776a742f44f9c55b7fc0ab1eb3e3f3f09b304a6611c132b193c0739bb",
+          "mycelium/retrieval.py": "54684c228f061458a042840234369e060ded56f671afeece6ef437bc606f05d1",
+          "mycelium/store.py": "fe10b2bed08ac7a0fca1030b3ada39bf7d4673507da7d6a230a74c105684823c",
+          "training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "training/campaign_alignment.py": "37e4584c890427fc625816530300e1223c38a88a7296662dffb03c68c68cfbb2",
+          "training/experiment_service.py": "75d544a3dcd0ee003a92d11e8740a1be31ca31b3a1ae5cee69da739c29f81b12",
+          "training/lab_librarian.py": "6cb71dcae754ee932df1f8a06f0d46437a085385e46d958e5c2def9eb9a7c2ec",
+          "training/pipeline_control.py": "62f1e160dd1f5c02b1658c7862fc5dbd884cfeabd6b175a691994d3b764d3865",
+          "training/research_review.py": "76173d7f048407fcf2b230c586c5717c19b444048dd4c9d2614f8c68304fe33d",
+          "training/wiki_gate.py": "b896a836b24d63f4f3532c24beacd091187362e8e3d151989e94b17fc8786a06"
+        },
+        "input_hashes": {
+          "docs/audits/MY-0004-adjudication-amendment-2026-09-26.md": "61c6eb718dbfa9b627e56959b7d137660a1032609d8afd609a8bbca721455aaf",
+          "docs/audits/MY-0004-adjudication-protocol-activation-1-24.md": "dc3e5ec7c870674a288c6a884fda2c8c4ce2664648a8084327f182027e8c2614",
+          "docs/audits/MY-0005-envelope-diagnosis-activation-1-29.json": "236c61819e4357a5701514fa9358d2d81e2b16d9f9ce35066bfb6dfe500b2710",
+          "docs/audits/l3-adjudication-v2-mechanical-activation-1-29.log": "63c977b012fec7178118971c75a6b2e2717b00bb3326e5f3d5f081307e1ff458",
+          "eval/l3_adjudicate_v2.py": "51768e3ab3c2543d2b9328eb5987f26d2baa401ef296a01f08e564e05af773ff",
+          "experiments/l3-adjudication-v1/manifest.json": "7e37221c333c1c4923dae3051881068a4563be1a139af808c391cde7e7aaaba0",
+          "experiments/l3-small-matched-v1/hidden-rubrics.json": "365a62fb9cd4ab3cd303f3dcb93856b32abfa4b1901aab8782dda8e99ceeb0a2",
+          "experiments/l3-small-matched-v1/public.json": "30501b852cee7a07873be9cd4202035b266bb4fd7630f4086d0765c792dc95b9",
+          "runs/006-l3-small-matched-v1/completed.json": "2dedf410edab9d770693aaf98dc9fb25ccb03a63d8b26cf0f6f106ecce93f6aa",
+          "runs/006-l3-small-matched-v1/q01-explicit_exhaustive/score.json": "bb955fcdd0fdb543259e7af2fb2a1274798e24a6b8a736f120d498ad3e0188c6",
+          "runs/006-l3-small-matched-v1/q01-explicit_initial/score.json": "0d666693fadb3c6b609301076db6f99ece91d451db89fe0425ae02c62b110bb1",
+          "runs/006-l3-small-matched-v1/q01-explicit_no_payload/score.json": "4b78d348ba6195956227aec7a7c475f35d4f56dc0c5270e0740efb442cff0562",
+          "runs/006-l3-small-matched-v1/q01-explicit_traverse/score.json": "57a7c52c971dfa885390c06074c0d5a4c377255325e211b9c2467c3a1254727c",
+          "runs/006-l3-small-matched-v1/q01-learned_initial/score.json": "49782325b089b25a3fb2a7fcdf5e4e79994948b97acc9c3f0619f7cabe5d8662",
+          "runs/006-l3-small-matched-v1/q01-learned_no_payload/score.json": "46144fddfdbe85c1b3e6a17795f25d078b3147d9a5d0c68a58078b500928f394",
+          "runs/006-l3-small-matched-v1/q01-learned_traverse/score.json": "bf49975619c4951f41302e5849d2b310130eed47727c520960abd564d616578e",
+          "runs/006-l3-small-matched-v1/q02-explicit_exhaustive/score.json": "e4838494d2e4f7aa51db94e730fb77d23b3460b99b0cc5efb0347311d9e11336",
+          "runs/006-l3-small-matched-v1/q02-explicit_initial/score.json": "32a70d28f12b008cd053c8c802cfe97b416d1936ef426b3120a39e9ece6338f4",
+          "runs/006-l3-small-matched-v1/q02-explicit_no_payload/score.json": "3c785d73e7c83ba83b395f20f24b5abaee8ab22761fcde13585f907a12908e82",
+          "runs/006-l3-small-matched-v1/q02-explicit_traverse/score.json": "b2fa4424568ec1e185b3e2581b73123237c0fee3ac0ef3930548ed6cfffff984",
+          "runs/006-l3-small-matched-v1/q02-learned_initial/score.json": "129a1798feee2be279919f610507c7e97ad42c31a027e1be2bf3ac63d3e5cca1",
+          "runs/006-l3-small-matched-v1/q02-learned_no_payload/score.json": "0f522e03dcc9124e8fcc641ef7bfd353f29898eb9c6877d117e9ad0bbce9196d",
+          "runs/006-l3-small-matched-v1/q02-learned_traverse/score.json": "5fd9e403a6439e4bbda3c23809ce80cd4f028a6fbf55e7ce5c304ac82a0f51c6",
+          "tests/test_l3_adjudicate_v2.py": "4451144b08240abecadede209f727ceac9ca702837df8d8264acd601891f288d"
+        },
+        "inputs": [
+          "experiments/l3-adjudication-v1/manifest.json",
+          "runs/006-l3-small-matched-v1/completed.json",
+          "experiments/l3-small-matched-v1/public.json",
+          "experiments/l3-small-matched-v1/hidden-rubrics.json",
+          "docs/audits/MY-0004-adjudication-protocol-activation-1-24.md",
+          "docs/audits/MY-0004-adjudication-amendment-2026-09-26.md",
+          "runs/006-l3-small-matched-v1/q01-explicit_exhaustive/score.json",
+          "runs/006-l3-small-matched-v1/q01-explicit_initial/score.json",
+          "runs/006-l3-small-matched-v1/q01-explicit_no_payload/score.json",
+          "runs/006-l3-small-matched-v1/q01-explicit_traverse/score.json",
+          "runs/006-l3-small-matched-v1/q01-learned_initial/score.json",
+          "runs/006-l3-small-matched-v1/q01-learned_no_payload/score.json",
+          "runs/006-l3-small-matched-v1/q01-learned_traverse/score.json",
+          "runs/006-l3-small-matched-v1/q02-explicit_exhaustive/score.json",
+          "runs/006-l3-small-matched-v1/q02-explicit_initial/score.json",
+          "runs/006-l3-small-matched-v1/q02-explicit_no_payload/score.json",
+          "runs/006-l3-small-matched-v1/q02-explicit_traverse/score.json",
+          "runs/006-l3-small-matched-v1/q02-learned_initial/score.json",
+          "runs/006-l3-small-matched-v1/q02-learned_no_payload/score.json",
+          "runs/006-l3-small-matched-v1/q02-learned_traverse/score.json",
+          "docs/audits/MY-0005-envelope-diagnosis-activation-1-29.json",
+          "eval/l3_adjudicate_v2.py",
+          "tests/test_l3_adjudicate_v2.py",
+          "docs/audits/l3-adjudication-v2-mechanical-activation-1-29.log"
+        ],
+        "page": "wiki/campaigns/MY-0006.md",
+        "page_sha256": "f32a9e4084dec4250086cc925eaa97524e8e196f2bcade8d75c370ee3a21243d",
+        "target_alignment": {
+          "actual_test": "Run a bounded offline verifier/scorer over the same fourteen outputs and frozen retrospective observations, checking the producer envelope contract, index identities, source hashes, response/rubric bindings, and observation spans while preserving unresolved outcomes.",
+          "blocker": "MY-0004's retrieval evidence does not establish semantic answer quality; MY-0005 produced no adjudication because v1's verifier used a serialization contract inconsistent with the journal producer.",
+          "claimed_target": "Determine whether the fourteen existing MY-0004 outputs support any semantic answer-quality conclusions while preserving uncertain entity attribution.",
+          "evidence": {
+            ".lab/research-review/proposals/l3-adjudication-v2-spec.json": "1beb9fb0d9744bd9b9a8e6a8d0e6fa17b1272f940c1d02085c31e8b5b7308659",
+            ".lab/research-review/proposals/l3-adjudication-v2.md": "58b1ca1b1f4a2578679aac24fba1fa6098664d5df038d126faba07954b105a15",
+            "docs/audits/MY-0005-envelope-diagnosis-activation-1-29.json": "236c61819e4357a5701514fa9358d2d81e2b16d9f9ce35066bfb6dfe500b2710",
+            "docs/audits/l3-adjudication-v2-mechanical-activation-1-29.log": "63c977b012fec7178118971c75a6b2e2717b00bb3326e5f3d5f081307e1ff458",
+            "eval/l3_adjudicate_v2.py": "51768e3ab3c2543d2b9328eb5987f26d2baa401ef296a01f08e564e05af773ff",
+            "eval/l3_journal.py": "237fe785c0006efcf9abac29a2c9adb14ba0364948b4548c068b7f0302f94e68",
+            "experiments/l3-adjudication-v1/manifest.json": "7e37221c333c1c4923dae3051881068a4563be1a139af808c391cde7e7aaaba0",
+            "experiments/l3-small-matched-v1/hidden-rubrics.json": "365a62fb9cd4ab3cd303f3dcb93856b32abfa4b1901aab8782dda8e99ceeb0a2",
+            "experiments/l3-small-matched-v1/public.json": "30501b852cee7a07873be9cd4202035b266bb4fd7630f4086d0765c792dc95b9",
+            "runs/006-l3-small-matched-v1/completed.json": "2dedf410edab9d770693aaf98dc9fb25ccb03a63d8b26cf0f6f106ecce93f6aa",
+            "tests/test_l3_adjudicate_v2.py": "4451144b08240abecadede209f727ceac9ca702837df8d8264acd601891f288d",
+            "wiki/campaigns/MY-0004.md": "7caebe0818a7b120dadbe7e05a6946f814d3bb96f22b503b9471f6bb0ba8f5f9",
+            "wiki/campaigns/MY-0005.md": "00b2b4f6fa8940af54233e73a452472a612dfa85cb94e69215925ba6103a90dc"
+          },
+          "feature_ids": [
+            "D12",
+            "D13"
+          ],
+          "reason": "The proposed v2 correction addresses the diagnosed mechanical envelope mismatch by using the producer verifier and a separate completed-index identity check, with no fallback digest and no changed rubric or judgments. This directly enables an integrity-preserving audit of the L3 D12 answer-quality gap and scoped D13 abstention observations; ambiguous links remain unresolved. The design is bounded to the filed synthetic evidence and does not overclaim what it measures.",
+          "reviewer_model": "gpt-6-luna",
+          "reviewer_run_id": "mycelium-luna-d3ce23988aa849979e25178bea4ba960",
+          "roadmap_hashes": {
+            "docs/ARCHITECTURE_TECH_TREE.md": "5b64425f158cdd0f3b4c12c5136b8f84984699ad0ff598cd8971d39e8d06eccc",
+            "docs/CELL_LIFECYCLE_ROADMAP.md": "c19b217a1ef5f90381faffeb218136fc92832954958ee3a9f80eb6dc6232294c",
+            "docs/DESIGN_FEATURE_REGISTER.md": "2a78e8bd5ea47ac091169fb5ae6aaaffc3069cb1dddfe0dfb6f94f73fc25568c",
+            "docs/RESEARCH_OBJECTIVE.md": "4e1ee1ddda7007d582313bd2a6ff3070a307754237f00e01ad4be03c2ad82628"
+          },
+          "scope_limits": "No new core calls or retrieval behavior; no independent semantic judgment or correctness finding for unresolved entity mappings; two synthetic questions; retrospective non-blinded judgments; no population inference, learned-storage superiority, or isolated continuation effect. D10 remains a bundled initial expansion and continuation contrast.",
+          "stage": "L3",
+          "verdict": "aligned"
+        }
+      },
+      "id": "MY-0006",
+      "path": "wiki/campaigns/MY-0006.md",
+      "sha256": "f32a9e4084dec4250086cc925eaa97524e8e196f2bcade8d75c370ee3a21243d"
+    }
+  ],
+  "revision": 25,
+  "schema": 1
+}
