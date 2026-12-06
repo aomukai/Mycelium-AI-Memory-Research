@@ -1,0 +1,17 @@
+# MY-0004 synthetic review amendment — 2026-09-26
+
+Authority: operator message message-c3f3bf72-ecb0-4ad0-88a4-41ffd0d9e67e and AGENTS.md amendment dated 2026-09-26. For this bounded synthetic diagnostic only, actual human annotation review is no longer a prerequisite. No human accepted or corrected the mappings. This supersedes the human-review prerequisite in the original preparation protocol and evaluator interface, without changing either historical document, original hidden rubric, generated response or original score.
+
+Adjudication is by the researcher, separate from the gpt-6-luna experimental invocations, but retrospective and non-blinded. It is not independent replication: the researcher sees arm labels, rubrics and earlier findings. No new experimental core or librarian adjudicator call is requested. Luna independently checks alignment and files this amendment and the exact plan; Astra must subsequently review the actual filed plan before gated execution.
+
+## Semantic policy
+
+The named event in a01 directly supports Aster being closed, and d04 directly supports Birch having relocated. The c03 closure and f06 relocation referents are unnamed. Their event types and the tiny fixture make the intended entity mappings plausible, but generic `associated` edges via a shared ledger do not assert semantic identity. Cause/year attribution remains unresolved; it is not declared false. The original rubric remains preserved and its retrieval metrics remain conditional on researcher annotations. The known absence of a full date from the store is distinguishable from proving which unnamed event a partial date describes.
+
+Each of the fourteen responses has been read together with its unresolved field. Separate prepared observations retain exact spans, named-event support or abstention, cause/year assertions or abstentions, exact-date abstention, and remaining assertions. The old scalar evaluator cannot faithfully express partial semantic uncertainty. Therefore all overall semantic scores remain unresolved in this conservative audit; partial judgments are retained as observations, not coerced to false or promoted to full success. This is a deliberate anticipated limit, not a runtime failure. No conditional positive semantic score will be substituted for the unresolved primary score.
+
+## What this can learn and inform
+
+The deterministic audit binds and retains the separately prepared judgments for every matched arm, checks them against original response/rubric/envelope identities and compares the raw per-question observations. It distinguishes directly supported event answers, retrieval-relative caution, and cause/year claims requiring uncertain entity binding. It closes the methodological question of whether the current answer-quality contrast is identifiable from these artifacts. An unresolved contrast is informative: it limits the earlier coverage result and identifies explicit entity provenance as a prerequisite for a future semantic comparison. It does not warrant another core run on this fixture, claim semantic learning, or establish learned storage superiority. Broad infrastructure work remains deferred.
+
+Original protocol: docs/audits/MY-0004-adjudication-protocol-activation-1-24.md. Its exact-date and extra-assertion requirements remain in force; no omitted date is automatically credited. Original costs remain 28 calls, 396052 input tokens and 2633 output tokens; monetary cost unknown. Offline runtime is separate. Researcher preparation overhead is not measured and stays unknown.

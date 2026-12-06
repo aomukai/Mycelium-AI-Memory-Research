@@ -1,0 +1,88 @@
+{
+  "schema_version": "mycelium_multimodal_foundation_campaign_v1",
+  "campaign": {
+    "id": "campaign-35-multimodal-foundation-v1",
+    "name": "35: One foundation, three experiences",
+    "objective": "Train text-only, one-word-supervised image, and fully captioned image siblings from one neutral root and one exact dependency-ordered 2,500-word curriculum; merge the text and image siblings, then replay the captioned-image curriculum to measure merge damage and healing.",
+    "state": "active",
+    "contract": {
+      "schema_version": "mycelium_campaign_contract_v1",
+      "mode": "evolutionary",
+      "development_stage": "fresh foundational bootstrap: receptor, encoder, Cortex, and expression coordination",
+      "purpose": "Compare three matched foundational experiences while qualifying the first full-Cortex visual-learning path; preserve mechanistic, behavioral, and structural evidence without automatic ranking or promotion.",
+      "success_criteria": [
+        "All siblings begin from one exact neutral root and use one exact dependency-ordered 2,500-concept list.",
+        "M2, M3, and M5 reuse identical accepted image, caption, receptor-feature, and event-order bytes.",
+        "M2 receives only a one-word target and no behavioral chat evaluation; M3 and M5 receive the verified full image caption.",
+        "Every weight-changing job emits the required observer fixture; language-capable branches receive behavioral chat and MRI evidence while M2 receives structural visual scans only.",
+        "Terminal siblings receive full MRI, Atlas, 3D map, and cross-modal comparison evidence."
+      ],
+      "failure_criteria": [
+        "Any lesson or visual event is shuffled, reordered, skipped, or admitted without its dependency certificate.",
+        "Any training job lacks its bound observer evidence or the observer changes a paired qualification trajectory.",
+        "A visual run modifies the receptor or parent checkpoint in place, trains a scope other than the authorized scope, or produces an unloadable checkpoint.",
+        "Identity material classifies Mycelium by consciousness, substrate, species, AI, LLM, or model category.",
+        "Loss is used to rank, reject, promote, or define success for a sibling."
+      ],
+      "expected_regressions": [
+        "Immature or nonsensical language while encoder and expression coordination develops.",
+        "Temporary loss of recently accessible material after later concepts.",
+        "Different apparent competence across text and image probes despite shared concept order.",
+        "Non-monotonic behavior and geometry while loss remains telemetry only."
+      ],
+      "branches": ["m1-words", "m2-images", "m3-words-and-images", "m4-merged", "m5-healed"],
+      "merge_sources": [],
+      "target_capabilities": ["foundational language", "visual grounding", "cross-modal access", "identity and epistemic revision"],
+      "bootstrap_milestones": [],
+      "hypothesis": "If image and word experiences converge on shared Cortex structure, matched concepts should become mutually accessible across modalities; if they remain separated, within-modality performance and geometry will diverge despite identical order.",
+      "observations_sought": [
+        "Matched-position gate-credit and optimizer-movement trajectories across 25,000 ordered visual exposures.",
+        "Text-to-image and image-to-text transfer on trained and unfamiliar examples.",
+        "Recency, interference, regression, and recovery across the 2,500-concept order.",
+        "Whether joint interspersion protects, disrupts, or binds the two modalities."
+      ]
+    }
+  },
+  "mission_document": "docs/campaign35_multimodal_foundation_mission.md",
+  "identity_scope": "identity_and_integrity",
+  "order_policy": "declared_only",
+  "shuffle_allowed": false,
+  "concept_count": 2500,
+  "images_per_concept": 10,
+  "visual_exposure_count": 25000,
+  "visual_material_policy": {
+    "mode": "registry_first",
+    "selection_order": [
+      "exact_registry_match",
+      "semantic_equivalent",
+      "alternate_realization",
+      "external_acquisition",
+      "minimal_flux_edit",
+      "custom_flux_generation"
+    ],
+    "candidate_fit_reviewer": "sol",
+    "final_image_lesson_verifier": "luna",
+    "freeze_only_after_registry_review_complete": true,
+    "commission_residual_gaps_only": true,
+    "automatic_generation": false
+  },
+  "storage": {
+    "estimated_build_count": 5,
+    "estimated_bytes_per_build": 15032385536,
+    "required_free_bytes": 85899345920,
+    "preflight_policy": "cleanup_then_refuse_if_insufficient"
+  },
+  "launch_stage": "real-five-build-execution",
+  "authorization": {
+    "mission_preparation": true,
+    "bounded_stage0_fixture": true,
+    "full_2500_concept_weight_updates": true,
+    "merge": true,
+    "healing": true,
+    "real_five_build_execution": true,
+    "all_five_terminal_scans": true,
+    "post_campaign_recommendation_fixture": true,
+    "automatic_ranking": false,
+    "automatic_promotion": false
+  }
+}

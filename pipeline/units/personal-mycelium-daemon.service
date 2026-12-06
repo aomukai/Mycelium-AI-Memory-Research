@@ -1,0 +1,13 @@
+[Unit]
+Description=Personal Mycelium daemon on trainbox
+After=network-online.target
+[Service]
+Type=simple
+WorkingDirectory=/path/to/mycelium/pipeline/runtime
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=/path/to/.config/mycelium/personal-mycelium.env
+ExecStart=/path/to/mycelium/.venv/bin/python -m mission_hub --config config/mission_hub daemon
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=default.target

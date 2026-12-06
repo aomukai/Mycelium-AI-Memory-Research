@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mycelium://mission-hub/jobs/model-visual-train-input/v1",
+  "type": "object",
+  "required": ["input_artifact_ids", "training_session", "specification", "limits"],
+  "properties": {
+    "input_artifact_ids": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "training_session": {
+      "type": "object",
+      "required": ["id", "campaign_contract_sha256", "training_mode", "branch_id", "identity_scope", "ordered_concepts"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,127}$"},
+        "campaign_contract_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "training_mode": {"enum": ["bootstrap", "advancement", "experimental", "evolutionary", "merge"]},
+        "branch_id": {"type": ["string", "null"], "minLength": 1, "maxLength": 512},
+        "identity_scope": {"enum": ["excluded", "identity_and_integrity"]},
+        "ordered_concepts": {
+          "type": "array", "minItems": 1, "maxItems": 10000,
+          "items": {
+            "type": "object", "required": ["concept", "depends_on"],
+            "properties": {
+              "concept": {"type": "string", "minLength": 1, "maxLength": 512},
+              "depends_on": {"type": "array", "maxItems": 256, "items": {"type": "string", "minLength": 1, "maxLength": 512}, "uniqueItems": true}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "specification": {
+      "type": "object",
+      "required": ["training_scope", "pairs", "epochs", "batch_size", "learning_rate", "weight_decay", "seed"],
+      "properties": {
+        "training_scope": {"const": "projector_only"},
+        "pairs": {"type": "array", "minItems": 2, "maxItems": 512, "items": {
+          "type": "object", "required": ["asset_sha256", "text", "split"],
+          "properties": {
+            "asset_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+            "text": {"type": "string", "minLength": 1, "maxLength": 4096},
+            "split": {"enum": ["train", "validation"]}
+          }, "additionalProperties": false
+        }},
+        "epochs": {"type": "integer", "minimum": 1, "maximum": 100},
+        "batch_size": {"type": "integer", "minimum": 1, "maximum": 64},
+        "learning_rate": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.1},
+        "weight_decay": {"type": "number", "minimum": 0, "maximum": 1},
+        "seed": {"type": "integer", "minimum": 0, "maximum": 2147483647}
+      },
+      "additionalProperties": false
+    },
+    "limits": {
+      "type": "object", "required": ["max_exposures"],
+      "properties": {"max_exposures": {"type": "integer", "minimum": 1, "maximum": 10000}},
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

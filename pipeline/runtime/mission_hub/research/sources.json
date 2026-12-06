@@ -1,0 +1,363 @@
+{
+  "schema_version": "mycelium_research_source_registry_v1",
+  "sources": [
+    {
+      "id": "src-training-modes-v1",
+      "kind": "current_policy",
+      "path": "docs/mycelium_training_modes.md",
+      "sha256": "c50d3bcce73143892bebf1bcc995f2870c636b143a49c2b47d719c0a54008f7d",
+      "title": "Mycelium training-purpose contracts"
+    },
+    {
+      "id": "src-legacy-msm-runbook-20260806",
+      "kind": "historical_procedure",
+      "path": "archive/workstation/cleanup-2026-08-06/training/pipeline/runbook.md",
+      "sha256": "da3809bd98dcee9020eb43d67748cb161548fee2e2c06dd078dbee0dcc160df7",
+      "title": "Legacy single-machine MSM runbook"
+    },
+    {
+      "id": "src-curriculum-topology-20260701",
+      "kind": "historical_synthesis",
+      "path": "archive/training_pipeline/curriculum_topology.md",
+      "sha256": "78e54d36506bf199c143b8e2611befcc9a0399f2be529de68d2bbe50fc36f20c",
+      "title": "Historical curriculum topology"
+    },
+    {
+      "id": "src-bdh-cq-paper",
+      "kind": "research_paper",
+      "path": "docs/BDH-CQ_IN-CONTEXT_ LEARNING_WITH_RECURRENT_LATENT_REASONING.pdf",
+      "sha256": "9033d8de6c728a0c236e894b1958da5399bef9c8a25a6fa686acfa503c408a33",
+      "title": "BDH-CQ: In-Context Learning with Recurrent Latent Reasoning"
+    },
+    {
+      "id": "src-current-evaluation-methodology-v1",
+      "kind": "current_policy",
+      "path": "mission_hub/research/evaluation-methodology.json",
+      "sha256": "fe3c54a4217e9523315fed3e558aec19733f2040d56e4b57001d5ba7315ef0f4",
+      "title": "Current controlled-boundary evaluation methodology"
+    },
+    {
+      "id": "src-campaign35-contract-v1",
+      "kind": "campaign_contract",
+      "path": "config/mission_hub/campaigns/campaign35-multimodal-foundation-v1.json",
+      "sha256": "1ebe6d731bf535962d18e35d8b2366e33e042873e984fa26c01818e5faeb3b34",
+      "title": "Campaign 35 multimodal foundation contract"
+    },
+    {
+      "id": "src-historical-intervention-registry-20260806",
+      "kind": "historical_procedure",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/intervention_registry.md",
+      "sha256": "0842ad57d172b0b4cdd49d8272ea8084de43069b6571be613158249fbd60aeb1",
+      "title": "Historical intervention registry"
+    },
+    {
+      "id": "src-historical-decision-policy-20260806",
+      "kind": "historical_policy",
+      "path": "archive/workstation/cleanup-2026-08-06/training/harness/decision_policy.md",
+      "sha256": "9fada709fa34389e3231913487a94b89286e9f9ddbd957f07ef82d5dd357d132",
+      "title": "Historical intervention decision policy"
+    },
+    {
+      "id": "src-historical-training-harness-design-20260515",
+      "kind": "historical_design",
+      "path": "archive/training_harness_design_pre_2026-05-23.md",
+      "sha256": "ef390db9b3078a381c89383b699097dbe83171b4a2cc65d4ad17b975bf7f31e0",
+      "title": "Historical BDH training harness design"
+    },
+    {
+      "id": "src-current-intervention-catalogue-v1",
+      "kind": "current_policy",
+      "path": "mission_hub/research/intervention-catalogue.json",
+      "sha256": "72f73f8887b730ddbca4a098d1d10756a17d4c96ce1c193a16c7dbc0d4f11366",
+      "title": "Current Mycelium intervention catalogue"
+    },
+    {
+      "id": "src-current-teaching-methodology-v1",
+      "kind": "current_policy",
+      "path": "mission_hub/research/teaching-methodology.json",
+      "sha256": "0ce1571cbc3f51fb860e9cf33f7072d47da48bcdb59837922eb8c48636707865",
+      "title": "Current Mycelium teaching methodology"
+    },
+    {
+      "id": "src-grounded-story-world-v1",
+      "kind": "current_curriculum_world_contract",
+      "path": "training_data/02_thinking/grounded_stories/world_bible.md",
+      "sha256": "3eab79e40e5c459b871af76d751df351a72243809d937b0698ab3fa3fa7cf4fd",
+      "availability": "operator_local",
+      "title": "Canonical grounded-story world and developmental teaching use"
+    },
+    {
+      "id": "src-visual-material-tool-v1",
+      "kind": "current_tool_contract",
+      "path": "mission_hub/research/visual-material-tool.json",
+      "sha256": "954b1173c35f253215c05e860d389379bdb96eabeeec68076b04569650e05bde",
+      "title": "Sol visual material retrieval and request tool"
+    },
+    {
+      "id": "src-sol-planning-procedure-v1",
+      "kind": "current_policy",
+      "path": "mission_hub/research/sol-planning-procedure.json",
+      "sha256": "2b5af6760632701ef450f6a9a7f974fc6448e895e85c87a97fdbf6d512b9e525",
+      "title": "Sol ordered research planning procedure"
+    },
+    {
+      "id": "src-campaign35-m5-longitudinal-20260818",
+      "kind": "campaign_evidence_analysis",
+      "path": "archive/campaign35/2026-08-18-m5-healing-analysis/m5-healing-longitudinal.json",
+      "sha256": "e787a3ae724f70dc1aa3dad31287d813a6941cdd3802894dac77282a07687edb",
+      "title": "Campaign 35 M5 complete 51-session healing trajectory"
+    },
+    {
+      "id": "src-campaign35-session20-reconstruction-20260819",
+      "kind": "campaign_evidence_analysis",
+      "path": "archive/campaign35/2026-08-19-session20-reconstruction/session20-reconstruction-analysis.json",
+      "sha256": "1f5777e1befeff0eeebd66c35f4faf6bbd973d4fd5c37cfa0b4af03d8a8faa3e",
+      "title": "Campaign 35 session 20 reconstruction and downstream divergence analysis"
+    },
+    {
+      "id": "src-campaign35-post-reconstruction-planning-20260819",
+      "kind": "operator_directed_planning_input",
+      "path": "archive/campaign35/2026-08-19-session20-reconstruction/post-campaign-planning-inputs.json",
+      "sha256": "bcaf0669c4bd8b6740ecff9adce1f8a8c65ab6034832f518dd244edc4bd5d432",
+      "title": "Post-Campaign 35 planning requirements and candidate successor directions"
+    },
+    {
+      "id": "src-c36c-checkpoint-01",
+      "kind": "architecture_design",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_01_cell_and_thought_lifecycle.md",
+      "sha256": "2bfbb72771ea7351d85e9f028b7315c9e14ccc906bf056b107fca72c785dd389",
+      "title": "Campaign 36C Checkpoint 01: cell and thought lifecycle"
+    },
+    {
+      "id": "src-c36c-checkpoint-02",
+      "kind": "architecture_design",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_02_patch_algebra_and_delayed_credit.md",
+      "sha256": "9669533ee82264af930cfbb64e4096ee456cd73afba51087196870d57c46e9d9",
+      "title": "Campaign 36C Checkpoint 02: patch algebra and delayed credit"
+    },
+    {
+      "id": "src-c36c-checkpoint-03",
+      "kind": "architecture_design",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_03_structural_lifecycle.md",
+      "sha256": "48ca5deafc00016be6a7e4ed0d7d6a3479dd7c189e37c50c138e08be9187c9a5",
+      "title": "Campaign 36C Checkpoint 03: structural lifecycle"
+    },
+    {
+      "id": "src-c36c-checkpoint-04",
+      "kind": "architecture_design",
+      "path": "docs/2026_08_30_campaign36c_checkpoint_04_bdh_execution_persistence_and_validation.md",
+      "sha256": "8c0c97035a3a62beea1c4504a49582e5716f736a790928e031effa53462a128d",
+      "title": "Campaign 36C Checkpoint 04: BDH execution, persistence, and validation"
+    },
+    {
+      "id": "src-c36c-local-propagation-v1",
+      "kind": "architecture_contract",
+      "path": "docs/2026_08_30_campaign36c_local_propagation_contract.md",
+      "sha256": "111f837e6b7aec3ed8ea0a08f4a89df9d435cda861c9c015105238c5de8ea9d5",
+      "title": "Campaign 36C local propagation contract"
+    },
+    {
+      "id": "src-c36c-repository-evidence-20260830",
+      "kind": "implementation_evidence_map",
+      "path": "docs/2026_08_30_36c_checkpoint04_repository_evidence.md",
+      "sha256": "d04e5e31ccab48732a46aa1df33c1a0f7f82bff16b3851af107cb82c36a3cbc0",
+      "title": "Campaign 36C repository evidence handoff"
+    },
+    {
+      "id": "src-c36c-package-readme-v1",
+      "kind": "implementation_description",
+      "path": "campaign36c/README.md",
+      "sha256": "6bf229a3568e8b531747857b41622a669a0c0a812fecf6391c2b223afe0cabac",
+      "title": "Campaign 36C implemented laboratory stages"
+    },
+    {
+      "id": "src-c36c-config-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/config.py",
+      "sha256": "e38a5a1dfc5bc3b5d157814c0f72dbad3c8aee9f872994ebee81919efe40b7db",
+      "title": "Campaign 36C cell, receptor, optimizer, and wave configuration"
+    },
+    {
+      "id": "src-c36c-cell-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/cell.py",
+      "sha256": "6b2c27c1fe48d340aeccac14a21c435c66ee620c68b5fa957ffc291171a44f45",
+      "title": "Campaign 36C standalone BDH cell implementation"
+    },
+    {
+      "id": "src-c36c-wave-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/wave.py",
+      "sha256": "2635744f621cec023d5715a22a5973d88a6882f95bb4432764a48c47c56d6bcf",
+      "title": "Campaign 36C sparse wave implementation"
+    },
+    {
+      "id": "src-c36c-epistemics-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/epistemics.py",
+      "sha256": "33bfc2c661ba465418fe04e0aa75d6b5e5898bc8a42962637baf414caf179a21",
+      "title": "Campaign 36C patch reduction and epistemic records"
+    },
+    {
+      "id": "src-c36c-learning-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/learning.py",
+      "sha256": "ea0a0049b3620dc6dd3b3ed434cccba43a1a2108142e64bb92457139e9a17e92",
+      "title": "Campaign 36C executed-subgraph learning implementation"
+    },
+    {
+      "id": "src-c36c-development-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/development.py",
+      "sha256": "67dd0f740004d7bc2f0b99a692b8df0e48b79f686123629bdae8f38718725dc8",
+      "title": "Campaign 36C evidence-gated development and birth"
+    },
+    {
+      "id": "src-c36c-persistence-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/persistence.py",
+      "sha256": "c52052d1da300fa9ef88fa2dd5883c7ab2a08be6414eff4632cb146a2c00722b",
+      "title": "Campaign 36C packed persistence and structural transactions"
+    },
+    {
+      "id": "src-c36c-residency-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/residency.py",
+      "sha256": "a420ff6104119f8ebec850cda8bf408eda02070972fe273a088e9eb3e1e42041",
+      "title": "Campaign 36C graph residency implementation"
+    },
+    {
+      "id": "src-c36c-structural-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/structural.py",
+      "sha256": "650dfb4481e2c3083c0bcd86142e25bf02b47e602a0b74bbece62980f9b3e466",
+      "title": "Campaign 36C packing, fusion, rigidity, and fission"
+    },
+    {
+      "id": "src-c36c-hygiene-v0",
+      "kind": "implementation_source",
+      "path": "campaign36c/hygiene.py",
+      "sha256": "c5cf895809dfebc3081440c0de402475f87d0edb086a9fcdf527ed47e5cc70d3",
+      "title": "Campaign 36C senescence, quarantine, revival, and purge"
+    },
+    {
+      "id": "src-c36c-organism-v1",
+      "kind": "implementation_source",
+      "path": "campaign36c/organism.py",
+      "sha256": "5ea217d2fe7b5e15b341520989d1ced048324baad7304582917dcff56e57e64d",
+      "title": "Campaign 36C continuity core and sparse organism"
+    },
+    {
+      "id": "src-c36c-visual-bootstrap-v1",
+      "kind": "implementation_source",
+      "path": "campaign36c/bootstrap.py",
+      "sha256": "52b780c31b0aaffa3bc2047fcdd132147fc1940e51545bc38022981fc0bad143",
+      "title": "Campaign 36C integrated multimodal student and snapshot store"
+    },
+    {
+      "id": "src-cortex-lfm-config-v1",
+      "kind": "current_architecture_contract",
+      "path": "cortex/config.py",
+      "sha256": "36e8de89961a27dacf1b74990a44e76e067e823807b1b10b1def56236d8c2f49",
+      "title": "Mycelium LFM encoder and expression configuration"
+    },
+    {
+      "id": "src-cortex-lfm-ingress-v1",
+      "kind": "implementation_source",
+      "path": "cortex/lfm_encoder.py",
+      "sha256": "c0af905026a5c12dff5fec0050edea54d1ad9f3af8d138df3ba5c50aca514d15",
+      "title": "Frozen LFM2.5 Encoder text ingress implementation"
+    },
+    {
+      "id": "src-cortex-student-v2",
+      "kind": "implementation_source",
+      "path": "cortex/student.py",
+      "sha256": "94ae3bc3ee50f9e1c47a8764d8449fa71c49b764936e7abc328e706fbc41de21",
+      "title": "Mycelium Cortex student with LFM text ingress"
+    },
+    {
+      "id": "src-c36c-bootstrap-runner-v1",
+      "kind": "training_implementation",
+      "path": "meta/scripts/train_campaign36c_bootstrap.py",
+      "sha256": "c1ca2b8fce1ba1806800740357b23802f5422979722ea008a78890a4c57437a5",
+      "title": "Campaign 36C complete-organ multimodal bootstrap runner"
+    },
+    {
+      "id": "src-c36c-campaign-contract-v1",
+      "kind": "campaign_contract",
+      "path": "config/mission_hub/campaigns/campaign36c-sparse-cellular-organism-v1.json",
+      "sha256": "2ce50f7042e1e34e9a770fb107c851a05403a27494aed373cec2cb75daefc6c7",
+      "title": "Campaign 36C sparse cellular organism reconciliation contract"
+    },
+    {
+      "id": "src-c36c-stage1-local",
+      "kind": "campaign_evidence_analysis",
+      "path": "training_data/campaign36c/stage_reports/stage1-cell-lab-local.json",
+      "sha256": "213bcbd04fd8a0b91ddc9641c0ac6f43652e4e17f83bfeaf1e19fc96f7b0c906",
+      "title": "Campaign 36C Stage 1 standalone-cell local laboratory report"
+    },
+    {
+      "id": "src-c36c-stage2-local",
+      "kind": "campaign_evidence_analysis",
+      "path": "training_data/campaign36c/stage_reports/stage2-wave-lab-local.json",
+      "sha256": "264821c6573ded570253176b8a9ef6944cce985989a85c65fa867570c6edc1fd",
+      "title": "Campaign 36C Stage 2 sparse-wave local laboratory report"
+    },
+    {
+      "id": "src-c36c-stage3-local",
+      "kind": "campaign_evidence_analysis",
+      "path": "training_data/campaign36c/stage_reports/stage3-learning-lab-local.json",
+      "sha256": "47bad2f849f6ad73de7a7dfc2f6c13842c357f8d079cea881bd575a60162df23",
+      "title": "Campaign 36C Stage 3 executed-subgraph learning report"
+    },
+    {
+      "id": "src-c36c-stage4-local",
+      "kind": "campaign_evidence_analysis",
+      "path": "training_data/campaign36c/stage_reports/stage4-development-lab-local.json",
+      "sha256": "60d6bf0283974d1b7568c41ea4a021e1898776f0a46eda3b7cb4603d2f481ab5",
+      "title": "Campaign 36C Stage 4 development laboratory report"
+    },
+    {
+      "id": "src-c36c-stage5-local",
+      "kind": "campaign_evidence_analysis",
+      "path": "training_data/campaign36c/stage_reports/stage5-persistence-lab-local.json",
+      "sha256": "fcf93d78db98da643104a1dd30a6022cf0f1c977a30d5599b303c8abdd2bae1a",
+      "title": "Campaign 36C Stage 5 persistence laboratory report"
+    },
+    {
+      "id": "src-c36c-stage6-local",
+      "kind": "campaign_evidence_analysis",
+      "path": "training_data/campaign36c/stage_reports/stage6-structural-lab-local.json",
+      "sha256": "3c5aaf6199f6c93b8604a223d0ebab0c8a5543318e518165d05725c6b39b07ed",
+      "title": "Campaign 36C Stage 6 structural laboratory report"
+    },
+    {
+      "id": "src-cell-design-20260906-consolidated-cell-design",
+      "kind": "current_synthesis",
+      "path": "docs/2026_09_06_campaign36c_consolidated_cell_design.md",
+      "sha256": "44b1dc36cb361a51760eae4cb54f8169b270afa4c68fdec3f535423379c76657",
+      "title": "Consolidated cell design"
+    },
+    {
+      "id": "src-cell-design-20260906-cell-design-implementation-audit",
+      "kind": "current_synthesis",
+      "path": "docs/2026_09_06_campaign36c_cell_design_implementation_audit.md",
+      "sha256": "06135fc4a43e4d489fec1d9bf83f390abc6dbbc21e57f0a25a9f0ecca7507e13",
+      "title": "Cell implementation audit"
+    },
+    {
+      "id": "src-cell-design-20260906-final-handoff",
+      "kind": "current_synthesis",
+      "path": "docs/2026_09_06_campaign36c_final_handoff.md",
+      "sha256": "078d29f2c996f4ac6adaa8c6b5de2e3f3f7fc5e5601cdae57bae3db036424910",
+      "title": "Cumulative reviewed repair handoff"
+    },
+    {
+      "id": "src-cell-design-20260906-lab-integration-review",
+      "kind": "current_synthesis",
+      "path": "docs/2026_09_06_campaign36c_lab_integration_review.md",
+      "sha256": "cf1cb1f2144819aedd6271ea422072fefaa5b48d8ff33a77419fcbc4e546eb50",
+      "title": "Independent Lab integration review"
+    }
+  ]
+}

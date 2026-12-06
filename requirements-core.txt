@@ -1,0 +1,2 @@
+# Install CPU PyTorch from its official index first; see README.
+transformers==5.2.0

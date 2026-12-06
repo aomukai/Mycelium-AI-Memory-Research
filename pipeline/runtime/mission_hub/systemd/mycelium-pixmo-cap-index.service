@@ -1,0 +1,14 @@
+[Unit]
+Description=Download and index PixMo-Cap metadata for selective image acquisition
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Mycelium
+ExecStart=%h/.venvs/mycelium-cortex/bin/python -m image_registry.pixmo_cap_index prepare --root /path/to/FILES/Mycelium/image-corpus/sources/pixmo_cap --database /path/to/FILES/Mycelium/image-corpus/sources/pixmo_cap/metadata.sqlite3
+Nice=10
+IOSchedulingClass=idle
+
+[Install]
+WantedBy=default.target

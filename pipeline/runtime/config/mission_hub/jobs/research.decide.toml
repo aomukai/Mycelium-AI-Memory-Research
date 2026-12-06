@@ -1,0 +1,25 @@
+schema_version = 1
+
+[job]
+id = "research.decide"
+version = 1
+description = "Let the researcher act directly and record a research decision with advisory operating evidence."
+owner = "mission_hub"
+executor_role = "mission_hub"
+handler = "mission_hub.handlers.research_decision:ResearchDecisionHandler"
+enabled = true
+requires_live_execution = true
+critical = true
+priority = 110
+timeout_seconds = 7200
+max_attempts = 3
+retry_policy = "research_conductor"
+input_schema = "schemas/mission_hub/jobs/research.decide.input.schema.json"
+output_schema = "schemas/mission_hub/jobs/research.decide.output.schema.json"
+artifact_types = ["research_decision", "provider_transcript"]
+required_artifact_types = ["research_decision", "provider_transcript"]
+artifact_input_fields = []
+required_capabilities = ["control"]
+approval = "none"
+provider_route = "research-conductor"
+prompt_id = "research-decision-v1"

@@ -1,0 +1,24 @@
+schema_version = 1
+
+[[deployment_roles]]
+id = "mission-hub-release"
+role = "mission_hub"
+include_roots = ["mission_hub", "config/mission_hub", "schemas/mission_hub"]
+exclude_globs = ["**/__pycache__/**", "**/*.pyc"]
+required_paths = ["mission_hub/cli.py", "mission_hub/visual_workflow.py", "mission_hub/material_workflow.py", "mission_hub/cortex_workflow.py", "mission_hub/campaign_contract.py", "mission_hub/lesson_policy.py", "mission_hub/training_order.py", "config/mission_hub/base.toml", "schemas/mission_hub/protocol/job-envelope.schema.json", "schemas/mission_hub/workflows/cortex-workflow.schema.json", "schemas/mission_hub/workflows/material-workflow.schema.json"]
+python_executable = "/usr/bin/python3"
+python_site_paths = []
+auxiliary_python_executables = []
+required_model_paths = []
+
+
+[[deployment_roles]]
+id = "trainbox-agent-release"
+role = "trainbox"
+include_roots = ["mission_hub", "config/mission_hub", "schemas/mission_hub"]
+exclude_globs = ["**/__pycache__/**", "**/*.pyc"]
+required_paths = ["mission_hub/cli.py"]
+python_executable = "/usr/bin/python3"
+python_site_paths = []
+auxiliary_python_executables = []
+required_model_paths = []

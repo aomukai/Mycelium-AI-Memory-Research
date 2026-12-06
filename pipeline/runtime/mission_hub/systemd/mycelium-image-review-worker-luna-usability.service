@@ -1,0 +1,14 @@
+[Unit]
+Description=Mycelium Luna unusable-image adjudication worker
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Mycelium
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -m image_benchmark.luna_usability_worker
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,8 @@
+[Unit]
+Description=Personal Mycelium content-triggered filing check
+[Timer]
+OnBootSec=60
+OnUnitActiveSec=60
+Unit=personal-mycelium-librarian.service
+[Install]
+WantedBy=timers.target

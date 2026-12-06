@@ -1,0 +1,12 @@
+[Unit]
+Description=Campaign 35 round-three bounded metadata candidate download
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Mycelium
+ExecStart=%h/.venvs/mycelium-cortex/bin/python -m image_registry.cli download campaign35-word-acquisition-r3-v1 --store /path/to/FILES/Mycelium/image-corpus --workers 16 --retries 3
+
+[Install]
+WantedBy=default.target

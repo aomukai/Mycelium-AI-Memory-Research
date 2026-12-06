@@ -1,0 +1,103 @@
+{
+  "kind": "read-only integrity diagnosis; no adjudication or scientific replay",
+  "rows": [
+    {
+      "question": "q01",
+      "arm": "explicit_exhaustive",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_initial",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_no_payload",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_traverse",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q01",
+      "arm": "learned_initial",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q01",
+      "arm": "learned_no_payload",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q01",
+      "arm": "learned_traverse",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_exhaustive",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_initial",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_no_payload",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": false
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_traverse",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q02",
+      "arm": "learned_initial",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    },
+    {
+      "question": "q02",
+      "arm": "learned_no_payload",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": false
+    },
+    {
+      "question": "q02",
+      "arm": "learned_traverse",
+      "producer_valid": true,
+      "index_matches": true,
+      "legacy_digest_matches": true
+    }
+  ]
+}

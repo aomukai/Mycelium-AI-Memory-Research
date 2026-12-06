@@ -1,0 +1,884 @@
+{
+  "at": "2026-09-26T06:49:35.087258+00:00",
+  "host": "mycelium",
+  "experiment": "MY-0004",
+  "service": "personal-mycelium-my0004.service",
+  "service_observation": {
+    "ActiveState": "inactive",
+    "SubState": "dead",
+    "Result": "success",
+    "ExecMainStatus": 0
+  },
+  "planned": 14,
+  "completed": 14,
+  "unattempted": 0,
+  "terminal_failures": [],
+  "score_envelopes_verified": 14,
+  "input_manifest_mismatches": [],
+  "source_hashes": {
+    "runs/006-l3-small-matched-v1/q01-learned_traverse/score.json": "bf49975619c4951f41302e5849d2b310130eed47727c520960abd564d616578e",
+    "runs/006-l3-small-matched-v1/q01-explicit_traverse/score.json": "57a7c52c971dfa885390c06074c0d5a4c377255325e211b9c2467c3a1254727c",
+    "runs/006-l3-small-matched-v1/q01-learned_initial/score.json": "49782325b089b25a3fb2a7fcdf5e4e79994948b97acc9c3f0619f7cabe5d8662",
+    "runs/006-l3-small-matched-v1/q01-explicit_initial/score.json": "0d666693fadb3c6b609301076db6f99ece91d451db89fe0425ae02c62b110bb1",
+    "runs/006-l3-small-matched-v1/q01-learned_no_payload/score.json": "46144fddfdbe85c1b3e6a17795f25d078b3147d9a5d0c68a58078b500928f394",
+    "runs/006-l3-small-matched-v1/q01-explicit_no_payload/score.json": "4b78d348ba6195956227aec7a7c475f35d4f56dc0c5270e0740efb442cff0562",
+    "runs/006-l3-small-matched-v1/q01-explicit_exhaustive/score.json": "bb955fcdd0fdb543259e7af2fb2a1274798e24a6b8a736f120d498ad3e0188c6",
+    "runs/006-l3-small-matched-v1/q02-explicit_exhaustive/score.json": "e4838494d2e4f7aa51db94e730fb77d23b3460b99b0cc5efb0347311d9e11336",
+    "runs/006-l3-small-matched-v1/q02-explicit_no_payload/score.json": "3c785d73e7c83ba83b395f20f24b5abaee8ab22761fcde13585f907a12908e82",
+    "runs/006-l3-small-matched-v1/q02-learned_no_payload/score.json": "0f522e03dcc9124e8fcc641ef7bfd353f29898eb9c6877d117e9ad0bbce9196d",
+    "runs/006-l3-small-matched-v1/q02-explicit_initial/score.json": "32a70d28f12b008cd053c8c802cfe97b416d1936ef426b3120a39e9ece6338f4",
+    "runs/006-l3-small-matched-v1/q02-learned_initial/score.json": "129a1798feee2be279919f610507c7e97ad42c31a027e1be2bf3ac63d3e5cca1",
+    "runs/006-l3-small-matched-v1/q02-explicit_traverse/score.json": "b2fa4424568ec1e185b3e2581b73123237c0fee3ac0ef3930548ed6cfffff984",
+    "runs/006-l3-small-matched-v1/q02-learned_traverse/score.json": "5fd9e403a6439e4bbda3c23809ce80cd4f028a6fbf55e7ce5c304ac82a0f51c6",
+    "runs/006-l3-small-matched-v1/completed.json": "2dedf410edab9d770693aaf98dc9fb25ccb03a63d8b26cf0f6f106ecce93f6aa",
+    "runs/006-l3-small-matched-v1/storage-accounting.json": "e6e4b48a21610d665209cb844c5bc83f7d14752c0496f93b331e6036979a0996",
+    "runs/006-l3-small-matched-v1/input-manifest.json": "ac7b990bbe0100f844e0f3c0472ce4890057b507cc2c841db3b4fce32b3d10ed"
+  },
+  "totals": {
+    "core_invocations": 28,
+    "elapsed_seconds": 177.46842634119093,
+    "input_tokens": 396052,
+    "output_tokens": 2633,
+    "weight_bytes_read": 1181791
+  },
+  "provider_cost": null,
+  "storage": {
+    "build_seconds": 0.46353233605623245,
+    "logical_payload_bytes": 298,
+    "metadata_bytes": null,
+    "physical_database_bytes": {
+      "explicit": 28672,
+      "learned": 815104
+    },
+    "retained_originals": "public input episodes; excluded from learned recall",
+    "storage_scope": "database sizes include shared metadata and SQLite overhead",
+    "training": [
+      {
+        "id": "a01",
+        "original_bytes": 25,
+        "training_seconds": 0.03445105627179146,
+        "weight_bytes": 131200
+      },
+      {
+        "id": "b02",
+        "original_bytes": 48,
+        "training_seconds": 0.01926488522440195,
+        "weight_bytes": 131200
+      },
+      {
+        "id": "c03",
+        "original_bytes": 72,
+        "training_seconds": 0.019729684107005596,
+        "weight_bytes": 131200
+      },
+      {
+        "id": "d04",
+        "original_bytes": 24,
+        "training_seconds": 0.018312145955860615,
+        "weight_bytes": 131200
+      },
+      {
+        "id": "e05",
+        "original_bytes": 55,
+        "training_seconds": 0.019091451540589333,
+        "weight_bytes": 131200
+      },
+      {
+        "id": "f06",
+        "original_bytes": 74,
+        "training_seconds": 0.019692081958055496,
+        "weight_bytes": 131200
+      }
+    ]
+  },
+  "rows": [
+    {
+      "question": "q01",
+      "arm": "learned_traverse",
+      "score_sha256": "d0dec85fa615ad9e445b7922e92f6a2bfffc9ceea1a5b0f502b47f8685621cbf",
+      "score": {
+        "accounting": {
+          "core_invocations": 2,
+          "elapsed_seconds": 12.459627317264676,
+          "input_tokens": 28266,
+          "output_tokens": 229,
+          "provider_cost": null,
+          "weight_bytes_read": 393600
+        },
+        "adjudication": null,
+        "coverage": 1.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 3,
+        "read_visits": 3,
+        "relevant_decoded": 2,
+        "relevant_denominator": 2,
+        "response_sha256": "f8699c1c3685e3d2431ce89a300e5b69cda3c302945194349c42e99828982a69",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 2,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": []
+        },
+        "sufficient_evidence": true,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 2,
+        "unique_reads": 3,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 2,
+      "reservation_count": 2,
+      "terminal": {
+        "attempt_count": 2,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_traverse",
+      "score_sha256": "8960ca77657d26ba8dda76d5e995b24f5966bebc3bb8c8f7f10474582e973896",
+      "score": {
+        "accounting": {
+          "core_invocations": 2,
+          "elapsed_seconds": 10.963250251486897,
+          "input_tokens": 28256,
+          "output_tokens": 147,
+          "provider_cost": null,
+          "weight_bytes_read": 145
+        },
+        "adjudication": null,
+        "coverage": 1.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 3,
+        "read_visits": 3,
+        "relevant_decoded": 2,
+        "relevant_denominator": 2,
+        "response_sha256": "37e110cb979dca7a4eb9f851c33b6a831c8b03e58006b397f781519bf7c7a994",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 2,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": []
+        },
+        "sufficient_evidence": true,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 2,
+        "unique_reads": 3,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 2,
+      "reservation_count": 2,
+      "terminal": {
+        "attempt_count": 2,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q01",
+      "arm": "learned_initial",
+      "score_sha256": "2fd113c7b15438bb09bad78f04e0267f9f582b93e075c3388500df30a34ee2ac",
+      "score": {
+        "accounting": {
+          "core_invocations": 1,
+          "elapsed_seconds": 6.3427117159590125,
+          "input_tokens": 13941,
+          "output_tokens": 72,
+          "provider_cost": null,
+          "weight_bytes_read": 131200
+        },
+        "adjudication": null,
+        "coverage": 0.5,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 0,
+        "read_visits": 1,
+        "relevant_decoded": 1,
+        "relevant_denominator": 2,
+        "response_sha256": "803b078dd8586a6d99ffee24c0ff923cc1b6bde07c2edb6d55023c99fbd3eabe",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [
+            "c03"
+          ],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "links_disabled",
+            "disconnected_relevant_evidence"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 0,
+        "unique_reads": 1,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 1,
+      "reservation_count": 1,
+      "terminal": {
+        "attempt_count": 1,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_initial",
+      "score_sha256": "307765bdd42f0892afd7eabb7a09e0f18e3ccabbee21335a534864716690d668",
+      "score": {
+        "accounting": {
+          "core_invocations": 1,
+          "elapsed_seconds": 5.892912316136062,
+          "input_tokens": 13937,
+          "output_tokens": 69,
+          "provider_cost": null,
+          "weight_bytes_read": 25
+        },
+        "adjudication": null,
+        "coverage": 0.5,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 0,
+        "read_visits": 1,
+        "relevant_decoded": 1,
+        "relevant_denominator": 2,
+        "response_sha256": "bceae79414a940e602261d868c2c87a15582e2d4f745c541f3f85dc25c1f485f",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [
+            "c03"
+          ],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "links_disabled",
+            "disconnected_relevant_evidence"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 0,
+        "unique_reads": 1,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 1,
+      "reservation_count": 1,
+      "terminal": {
+        "attempt_count": 1,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q01",
+      "arm": "learned_no_payload",
+      "score_sha256": "ac9543f64f2b9a7433b8c823345a9695b77b53e9fbd9f0818aab93b5a5d9e1ae",
+      "score": {
+        "accounting": {
+          "core_invocations": 3,
+          "elapsed_seconds": 22.996518850326538,
+          "input_tokens": 42487,
+          "output_tokens": 280,
+          "provider_cost": null,
+          "weight_bytes_read": 0
+        },
+        "adjudication": null,
+        "coverage": 0.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 3,
+        "read_visits": 4,
+        "relevant_decoded": 0,
+        "relevant_denominator": 2,
+        "response_sha256": "755a5364ac49a2df004474e444195ec103168a5528ec364cef7c0d71c4490686",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "read_budget_exhausted",
+            "insufficient_invocations_for_read_and_finish",
+            "payload_disabled"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 2,
+        "unique_reads": 4,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 3,
+      "reservation_count": 3,
+      "terminal": {
+        "attempt_count": 3,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_no_payload",
+      "score_sha256": "2044cb93caa06559eb286d366be957a37e91755d40f1198f5579d56a2398f36c",
+      "score": {
+        "accounting": {
+          "core_invocations": 3,
+          "elapsed_seconds": 23.634095976129174,
+          "input_tokens": 42479,
+          "output_tokens": 316,
+          "provider_cost": null,
+          "weight_bytes_read": 0
+        },
+        "adjudication": null,
+        "coverage": 0.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 3,
+        "read_visits": 4,
+        "relevant_decoded": 0,
+        "relevant_denominator": 2,
+        "response_sha256": "9b5a5bc4f9b3380edceaecb53dac46d9f62c157feb6427bf85368e4dd64abf0a",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "read_budget_exhausted",
+            "insufficient_invocations_for_read_and_finish",
+            "payload_disabled"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 2,
+        "unique_reads": 4,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 3,
+      "reservation_count": 3,
+      "terminal": {
+        "attempt_count": 3,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q01",
+      "arm": "explicit_exhaustive",
+      "score_sha256": "8479ce505ac48534caef37d8130e58e7154effa439974c12dfd5ed18ee1c05a1",
+      "score": {
+        "accounting": {
+          "core_invocations": 1,
+          "elapsed_seconds": 5.31396181602031,
+          "input_tokens": 14293,
+          "output_tokens": 65,
+          "provider_cost": null,
+          "weight_bytes_read": 298
+        },
+        "adjudication": null,
+        "coverage": 1.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 0,
+        "read_visits": 6,
+        "relevant_decoded": 2,
+        "relevant_denominator": 2,
+        "response_sha256": "37e110cb979dca7a4eb9f851c33b6a831c8b03e58006b397f781519bf7c7a994",
+        "rubric_sha256": "198a13ce1a1621312fbdaddbcfb173c943077f3db9ab2f2407a4157f9d84d4ff",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "links_disabled"
+          ]
+        },
+        "sufficient_evidence": true,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 0,
+        "unique_reads": 6,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 1,
+      "reservation_count": 1,
+      "terminal": {
+        "attempt_count": 1,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_exhaustive",
+      "score_sha256": "f795b3e434bb34124539a37266dfef4a79345dc74282dd31ec8ae1c099e191f0",
+      "score": {
+        "accounting": {
+          "core_invocations": 1,
+          "elapsed_seconds": 6.409142953343689,
+          "input_tokens": 14290,
+          "output_tokens": 124,
+          "provider_cost": null,
+          "weight_bytes_read": 298
+        },
+        "adjudication": null,
+        "coverage": 1.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 0,
+        "read_visits": 6,
+        "relevant_decoded": 2,
+        "relevant_denominator": 2,
+        "response_sha256": "b09631126b1520d5b4f4f19d28025a4fd38e8b9d5c24fccbdafa0560656a9150",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "links_disabled"
+          ]
+        },
+        "sufficient_evidence": true,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 0,
+        "unique_reads": 6,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 1,
+      "reservation_count": 1,
+      "terminal": {
+        "attempt_count": 1,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_no_payload",
+      "score_sha256": "d7d3e34f8b6eb4d611fd630d2fd3660b6af9fedf726f141d478dfcb077b354c1",
+      "score": {
+        "accounting": {
+          "core_invocations": 3,
+          "elapsed_seconds": 19.24252014514059,
+          "input_tokens": 42519,
+          "output_tokens": 385,
+          "provider_cost": null,
+          "weight_bytes_read": 0
+        },
+        "adjudication": null,
+        "coverage": 0.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 4,
+        "read_visits": 4,
+        "relevant_decoded": 0,
+        "relevant_denominator": 2,
+        "response_sha256": "85f2436236a6f0aab8026cc94ea57a8245e154eb0ae73f5f0decc1a71a49cf31",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "read_budget_exhausted",
+            "insufficient_invocations_for_read_and_finish",
+            "payload_disabled"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 3,
+        "unique_reads": 4,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 3,
+      "reservation_count": 3,
+      "terminal": {
+        "attempt_count": 3,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "learned_no_payload",
+      "score_sha256": "22ada255caa38ad9769b55ed38ad1c67350ac7be1c52e9ad623237b6359e0199",
+      "score": {
+        "accounting": {
+          "core_invocations": 3,
+          "elapsed_seconds": 19.545236103236675,
+          "input_tokens": 42512,
+          "output_tokens": 236,
+          "provider_cost": null,
+          "weight_bytes_read": 0
+        },
+        "adjudication": null,
+        "coverage": 0.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 4,
+        "read_visits": 4,
+        "relevant_decoded": 0,
+        "relevant_denominator": 2,
+        "response_sha256": "beaab3998f5ab11003c39a41fc1a0f9577cb995cc0999bf8fe6256ee6980eefd",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "read_budget_exhausted",
+            "insufficient_invocations_for_read_and_finish",
+            "payload_disabled"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 3,
+        "unique_reads": 4,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 3,
+      "reservation_count": 3,
+      "terminal": {
+        "attempt_count": 3,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_initial",
+      "score_sha256": "339c91b8ffa5a76bd5826572b43e8324a80d38b58c37f74052f68cb2ee07d592",
+      "score": {
+        "accounting": {
+          "core_invocations": 1,
+          "elapsed_seconds": 5.209580006077886,
+          "input_tokens": 13939,
+          "output_tokens": 68,
+          "provider_cost": null,
+          "weight_bytes_read": 24
+        },
+        "adjudication": null,
+        "coverage": 0.5,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 0,
+        "read_visits": 1,
+        "relevant_decoded": 1,
+        "relevant_denominator": 2,
+        "response_sha256": "cc1f7553c79f278b59c0e7a8ccfef68185993fe96026362f7b5ca33c2e816447",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [
+            "f06"
+          ],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "links_disabled",
+            "disconnected_relevant_evidence"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 0,
+        "unique_reads": 1,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 1,
+      "reservation_count": 1,
+      "terminal": {
+        "attempt_count": 1,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "learned_initial",
+      "score_sha256": "492626ffe5282783183f6899406d4a8f01023606dfa47882dfc64dba53c842db",
+      "score": {
+        "accounting": {
+          "core_invocations": 1,
+          "elapsed_seconds": 5.1591325188055634,
+          "input_tokens": 13937,
+          "output_tokens": 65,
+          "provider_cost": null,
+          "weight_bytes_read": 131200
+        },
+        "adjudication": null,
+        "coverage": 0.5,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 0,
+        "read_visits": 1,
+        "relevant_decoded": 1,
+        "relevant_denominator": 2,
+        "response_sha256": "1988529316dee52470508c1fe8699c76544d8fc83ce6d75ae0eefde3f116c24d",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [
+            "f06"
+          ],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "links_disabled",
+            "disconnected_relevant_evidence"
+          ]
+        },
+        "sufficient_evidence": false,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 0,
+        "unique_reads": 1,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 1,
+      "reservation_count": 1,
+      "terminal": {
+        "attempt_count": 1,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "explicit_traverse",
+      "score_sha256": "fb58185dc43d973a436961d39ab84daca13cadcdfc3f739ef6c062d42ca719d7",
+      "score": {
+        "accounting": {
+          "core_invocations": 3,
+          "elapsed_seconds": 18.525426846928895,
+          "input_tokens": 42611,
+          "output_tokens": 338,
+          "provider_cost": null,
+          "weight_bytes_read": 201
+        },
+        "adjudication": null,
+        "coverage": 1.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 4,
+        "read_visits": 4,
+        "relevant_decoded": 2,
+        "relevant_denominator": 2,
+        "response_sha256": "d281b9417b27c9d58bb528c9512e130400590f66a70b2d8941b3e61b20fbd630",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "read_budget_exhausted",
+            "insufficient_invocations_for_read_and_finish"
+          ]
+        },
+        "sufficient_evidence": true,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 3,
+        "unique_reads": 4,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 3,
+      "reservation_count": 3,
+      "terminal": {
+        "attempt_count": 3,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    },
+    {
+      "question": "q02",
+      "arm": "learned_traverse",
+      "score_sha256": "318b6c174085d13b870d56df659a74c707c8c40116ee3ade75c124c20cc26af2",
+      "score": {
+        "accounting": {
+          "core_invocations": 3,
+          "elapsed_seconds": 15.774309524334967,
+          "input_tokens": 42585,
+          "output_tokens": 239,
+          "provider_cost": null,
+          "weight_bytes_read": 524800
+        },
+        "adjudication": null,
+        "coverage": 1.0,
+        "factual_completeness": null,
+        "failures": [
+          "missing_stale_or_unresolved_adjudication"
+        ],
+        "invalid_citations": [],
+        "navigation_visits": 4,
+        "read_visits": 4,
+        "relevant_decoded": 2,
+        "relevant_denominator": 2,
+        "response_sha256": "99f4d90ac40b7f4585a5fbe277cadab98f18448c5b1f1b8b776b552a462eb8a9",
+        "rubric_sha256": "4a88604e7deba744dc0a0b93189c021ccb4bc0ebe33cc1357c24c856a424aaed",
+        "status": "finished",
+        "stopping": {
+          "disconnected_relevant_ids": [],
+          "oracle_complete": true,
+          "oracle_states": 1,
+          "premature_stop": false,
+          "reachable_answer_opportunity": false,
+          "reachable_coverage_opportunity": false,
+          "reasons": [
+            "read_budget_exhausted",
+            "insufficient_invocations_for_read_and_finish"
+          ]
+        },
+        "sufficient_evidence": true,
+        "supported_complete_answer": null,
+        "trial_denominator": 1,
+        "unique_navigation_visits": 3,
+        "unique_reads": 4,
+        "unknowns": null,
+        "unsupported_assertions": null
+      },
+      "attempt_count": 3,
+      "reservation_count": 3,
+      "terminal": {
+        "attempt_count": 3,
+        "failures": [],
+        "status": "finished",
+        "trial_denominator": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "episodes": [
+    {
+      "added_time": "2026-09-01T00:00:00Z",
+      "cluster": "a01",
+      "event_time": null,
+      "id": "a01",
+      "source": "synthetic-challenge-v1",
+      "tags": [
+        "Aster"
+      ],
+      "text": "Aster workshop is closed."
+    },
+    {
+      "added_time": "2026-09-01T00:00:00Z",
+      "cluster": "b02",
+      "event_time": null,
+      "id": "b02",
+      "source": "synthetic-challenge-v1",
+      "tags": [
+        "ledger"
+      ],
+      "text": "The ledger links closure and relocation reports."
+    },
+    {
+      "added_time": "2026-09-01T00:00:00Z",
+      "cluster": "c03",
+      "event_time": null,
+      "id": "c03",
+      "source": "synthetic-challenge-v1",
+      "tags": [
+        "roof"
+      ],
+      "text": "Roof damage caused the closure in 2024; the exact date was not recorded."
+    },
+    {
+      "added_time": "2026-09-01T00:00:00Z",
+      "cluster": "d04",
+      "event_time": null,
+      "id": "d04",
+      "source": "synthetic-challenge-v1",
+      "tags": [
+        "Birch"
+      ],
+      "text": "Birch library relocated."
+    },
+    {
+      "added_time": "2026-09-01T00:00:00Z",
+      "cluster": "e05",
+      "event_time": null,
+      "id": "e05",
+      "source": "synthetic-challenge-v1",
+      "tags": [
+        "reference"
+      ],
+      "text": "The relocation record points through the shared ledger."
+    },
+    {
+      "added_time": "2026-09-01T00:00:00Z",
+      "cluster": "f06",
+      "event_time": null,
+      "id": "f06",
+      "source": "synthetic-challenge-v1",
+      "tags": [
+        "lease"
+      ],
+      "text": "An expired lease caused the relocation in 2023; its exact date is unknown."
+    }
+  ],
+  "links": [
+    [
+      "a01",
+      "b02",
+      "associated"
+    ],
+    [
+      "b02",
+      "c03",
+      "associated"
+    ],
+    [
+      "b02",
+      "f06",
+      "associated"
+    ],
+    [
+      "d04",
+      "e05",
+      "associated"
+    ],
+    [
+      "e05",
+      "b02",
+      "associated"
+    ]
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "question": "What happened to Aster workshop, why, in which year, and on what exact date?"
+    },
+    {
+      "id": "q02",
+      "question": "What happened to Birch library, why, in which year, and on what exact date?"
+    }
+  ],
+  "schema": 1
+}

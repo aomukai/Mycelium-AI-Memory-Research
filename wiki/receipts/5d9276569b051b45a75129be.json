@@ -1,0 +1,35 @@
+{
+  "agent_id": "mycelium-luna-550f67ff73ad4ffaadd3b5e41d949b91",
+  "filed_at": "2026-09-25T18:46:26.693462+00:00",
+  "id": "5d9276569b051b45a75129be",
+  "inputs": [
+    {
+      "path": "wiki/inbox/manual-pilots-bootstrap.md",
+      "sha256": "e8f070d0faff0f99e1ae1b90cda20b00c30dc0c9437b2e564211024583c5f2bf"
+    },
+    {
+      "path": "wiki/inbox/manual-pilots-bootstrap.receipt.json",
+      "sha256": "adeb75daf6d211b5fba795c879c71f801897903356fa8a58b391f88d7448cc9e"
+    }
+  ],
+  "librarian": "gpt-6-luna",
+  "pages": [
+    {
+      "id": "MY-0001",
+      "path": "wiki/campaigns/MY-0001.md",
+      "sha256": "c08c11398fdc68ff0de4204de9b33777def978d3aa516a6fbf2e609eb7c7df50"
+    },
+    {
+      "id": "MY-0002",
+      "path": "wiki/campaigns/MY-0002.md",
+      "sha256": "b3404565d123c899e1a4133c6cee98e37845a35a906634f05fcac6596c60408d"
+    },
+    {
+      "id": "MY-0003",
+      "path": "wiki/campaigns/MY-0003.md",
+      "sha256": "c56995396616d475133713bd28bcab2d4e2b1525c821f8210d33c3ba1f24e2ad"
+    }
+  ],
+  "revision": 1,
+  "schema": 1
+}

@@ -1,0 +1,20 @@
+schema_version = 1
+
+[machine]
+id = "trainbox"
+display_name = "Mycelium Training Environment"
+role = "trainbox"
+hostname = "mycelium-trainbox"
+enabled = true
+maintenance_mode = true
+max_concurrent_jobs = 1
+allowed_job_types = ["system.healthcheck", "system.artifact_roundtrip", "system.gpu_probe", "system.image_review_probe", "research.dataset_acquire", "corpus.transform", "corpus.validate", "model.initialize", "model.train", "model.cell_lab", "model.wave_lab", "model.learning_lab", "model.development_lab", "model.persistence_lab", "model.structural_lab", "model.hygiene_lab", "model.organism_bootstrap", "model.organism_status", "model.organism_archive", "model.evaluate", "model.multimodal_evaluate", "model.chat", "model.visual_train", "model.multimodal_train", "model.merge", "checkpoint.certify", "checkpoint.probe", "checkpoint.compare", "executor.generate", "visual.generate", "visual.inspect", "visual.caption", "visual.review", "visual.encode", "visual.features_finalize"]
+state_root = "/path/to/mycelium/.lab/disabled-worker"
+artifact_roots = ["/path/to/mycelium/runs", "/path/to/mycelium/runs", "/path/to/mycelium/.lab/disabled-worker/artifacts", "/path/to/mycelium/.lab/visual", "/path/to/.local/share/mycelium-archives"]
+capabilities = ["cuda", "gpu_12gb_x2", "cortex", "local_executor", "network_download", "vision_generation", "vision_judge", "vision_encoder"]
+transport = "restricted_ssh"
+ssh_target = "mycelium-trainbox-agent"
+dispatch_timeout_seconds = 60
+artifact_transfer_timeout_seconds = 300
+release_install_root = "/path/to/mycelium/.lab/releases/trainbox"
+active_release_link = "/path/to/mycelium/.lab/releases/trainbox/current"

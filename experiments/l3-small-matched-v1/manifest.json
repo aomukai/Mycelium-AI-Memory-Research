@@ -1,0 +1,49 @@
+{
+  "artifacts": {
+    "docs/audits/l3-runner-mechanical-results.json": "ba2d8e7130a6b795c6209d9bba3fb985dd232133c8a54f7cf8170cf67a48c153",
+    "experiments/l3-small-matched-v1/hidden-rubrics.json": "365a62fb9cd4ab3cd303f3dcb93856b32abfa4b1901aab8782dda8e99ceeb0a2",
+    "experiments/l3-small-matched-v1/public.json": "30501b852cee7a07873be9cd4202035b266bb4fd7630f4086d0765c792dc95b9",
+    "tests/test_l3_comparison.py": "5750e4a633540815d26f7ec5ca1637ecd65b3f5348feacdbda614c5eed2b1bed",
+    "tests/test_l3_runner.py": "88c3bf081f11933865778a4fcdeb876f52b1f0aa84da3fc3ed6548c715140aa8"
+  },
+  "environment": {
+    "host": "mycelium",
+    "interface": "luna-core-v1",
+    "model": "gpt-6-luna",
+    "model_snapshot": null,
+    "numpy": "2.5.1",
+    "provider_price": null,
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]"
+  },
+  "implementation_hashes": {
+    "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/l3_comparison.py": "b3c3471884fe0e798ff7a40c2e87cb0db7777b73aafe7e58ba7f305c3dd4f372",
+    "eval/l3_counted_trace.py": "871e9d29c41f818843e3848e044aecb9b511368f09dc4d146b69a70eb5fcf62b",
+    "eval/l3_coverage.py": "567f7ba0d2077976d7cdcc40811b8e4f3b4e74b26cbc2071236bdf1b9829eb8a",
+    "eval/l3_dispatch.py": "5e96d4dabdbd98b3d9cb6f8c4662107543da7283fe7f2f92806830eb45299321",
+    "eval/l3_initial_failure.py": "cd5b37f584fe9eaaa62ebcdea77c16505f1362f3544f2dc4e67bece1d59c4210",
+    "eval/l3_journal.py": "237fe785c0006efcf9abac29a2c9adb14ba0364948b4548c068b7f0302f94e68",
+    "eval/l3_journal_score.py": "1d072b2c2973270a054670f03f47527e95502da4053214be5d86d4e4944acc17",
+    "eval/l3_runner.py": "049e8fe6a7f418fa10a14048a182be1d3ce868c754351918ad0821013e3ef9f6",
+    "eval/l3_session.py": "4d41c7c4b971b5dbf924f6c451727b1992da5019081bf0e34b878987660e2fa4",
+    "eval/l3_trace.py": "a1576301c975dca27c9e7cdd906f115277dfc9291b9e44adb3a279e99c097385",
+    "mycelium/__init__.py": "0eeac223016743bcff95f92f5f0d62f6e01be4cab9ca0451d44bfaa100d64dea",
+    "mycelium/__main__.py": "37839cb3a45e135bda3efb8ee2e9924dfc4b7d0351239e8268938266609d6f42",
+    "mycelium/core.py": "ee5837b6282c8d98bf04075bac4be79e5caa7d9925348836ff678dc98ccab510",
+    "mycelium/demo.py": "0fd3109d101e14e21ddafc58a5ee3fd97fc102680f4276af48f8f1c72fbc9ed9",
+    "mycelium/dog_trial.py": "ca63aa1e7856963854b2834d7cb280473c3522884bef51df30176cb052e0fbd5",
+    "mycelium/local_core.py": "e04e583282677ad7429fc3b2b721f8d5ddaab34bdf2ef4294d3523925cbd69aa",
+    "mycelium/luna_core.py": "2d2850e848803457b4fbdef6a53d13451abb7fd75c1808399f973995880400c2",
+    "mycelium/memory.py": "1eea441fba4a3ab2f439f6805bd183d7dad27c95fb81c68b2a1d57b39651e76c",
+    "mycelium/recall_session.py": "1044e8d776a742f44f9c55b7fc0ab1eb3e3f3f09b304a6611c132b193c0739bb",
+    "mycelium/retrieval.py": "54684c228f061458a042840234369e060ded56f671afeece6ef437bc606f05d1",
+    "mycelium/store.py": "fe10b2bed08ac7a0fca1030b3ada39bf7d4673507da7d6a230a74c105684823c",
+    "training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "training/campaign_alignment.py": "37e4584c890427fc625816530300e1223c38a88a7296662dffb03c68c68cfbb2",
+    "training/experiment_service.py": "75d544a3dcd0ee003a92d11e8740a1be31ca31b3a1ae5cee69da739c29f81b12",
+    "training/lab_librarian.py": "6cb71dcae754ee932df1f8a06f0d46437a085385e46d958e5c2def9eb9a7c2ec",
+    "training/pipeline_control.py": "62f1e160dd1f5c02b1658c7862fc5dbd884cfeabd6b175a691994d3b764d3865",
+    "training/research_review.py": "76173d7f048407fcf2b230c586c5717c19b444048dd4c9d2614f8c68304fe33d",
+    "training/wiki_gate.py": "b896a836b24d63f4f3532c24beacd091187362e8e3d151989e94b17fc8786a06"
+  }
+}

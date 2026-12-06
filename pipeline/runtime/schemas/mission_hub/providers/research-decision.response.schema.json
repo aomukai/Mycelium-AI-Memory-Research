@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mycelium://mission-hub/providers/research-decision-response/v2",
+  "type": "object",
+  "required": ["action", "message", "rationale", "updated_todo", "operator_update"],
+  "properties": {
+    "action": {
+      "type": "object",
+      "required": ["image_learning", "boundary_recorder", "fixed_evaluation_manifest", "fixed_evaluation_sha256", "visual_representation", "kind", "operator_request", "advice_question", "dataset_acquisition", "experiment_title", "hypothesis", "dataset_id", "epochs", "max_records_per_epoch", "order_policy", "order_seed", "intervention_type", "control_experiment_id", "resume", "max_sessions", "max_events_per_session", "controls", "code_change_title", "code_change_hypothesis", "code_change_objective", "code_change_acceptance_criteria", "code_change_scopes", "campaign_report", "next_campaign_title", "next_campaign_goal"],
+      "properties": {
+        "kind": {"enum": ["wait", "inspect_state", "research", "request_operator", "ask_for_advice", "acquire_dataset", "launch_experiment", "modify_code", "conclude_campaign"]},
+        "operator_request": {"type": ["object", "null"], "required": ["question", "why_human", "context", "recommended_default"], "properties": {"question": {"type": "string", "minLength": 1, "maxLength": 12000}, "why_human": {"type": "string", "minLength": 1, "maxLength": 12000}, "context": {"type": "string", "minLength": 1, "maxLength": 12000}, "recommended_default": {"type": "string", "minLength": 1, "maxLength": 12000}}, "additionalProperties": false},
+        "advice_question": {"type": ["string", "null"], "minLength": 1, "maxLength": 4096},
+        "dataset_acquisition": {
+          "type": ["object", "null"],
+          "required": ["dataset_name", "source_url", "source_page_url", "license", "expected_sha256", "max_download_bytes", "dataset_format", "archive_format", "records_member", "modality", "objective", "text_field", "prompt_field", "completion_field", "image_field", "caption_field"],
+          "properties": {
+            "dataset_name": {"type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]*$"},
+            "source_url": {"type": "string", "minLength": 9, "maxLength": 8192, "pattern": "^https://"},
+            "source_page_url": {"type": ["string", "null"], "minLength": 9, "maxLength": 8192, "pattern": "^https://"},
+            "license": {"type": ["string", "null"], "minLength": 1, "maxLength": 256},
+            "expected_sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
+            "max_download_bytes": {"type": "integer", "minimum": 1, "maximum": 68719476736},
+            "dataset_format": {"enum": ["text", "jsonl", "json", "csv", "parquet"]},
+            "archive_format": {"enum": ["none", "gzip", "zip", "tar"]},
+            "records_member": {"type": ["string", "null"], "minLength": 1, "maxLength": 1024},
+            "modality": {"enum": ["text", "image_text"]},
+            "objective": {"enum": ["continuation", "reconstruction", "prompt_completion"]},
+            "text_field": {"type": ["string", "null"], "minLength": 1, "maxLength": 256},
+            "prompt_field": {"type": ["string", "null"], "minLength": 1, "maxLength": 256},
+            "completion_field": {"type": ["string", "null"], "minLength": 1, "maxLength": 256},
+            "image_field": {"type": ["string", "null"], "minLength": 1, "maxLength": 256},
+            "caption_field": {"type": ["string", "null"], "minLength": 1, "maxLength": 256}
+          },
+          "additionalProperties": false
+        },
+        "experiment_title": {"type": ["string", "null"], "minLength": 1, "maxLength": 160},
+        "hypothesis": {"type": ["string", "null"], "minLength": 1, "maxLength": 4096},
+        "dataset_id": {"type": ["string", "null"], "minLength": 1, "maxLength": 128},
+        "epochs": {"type": ["integer", "null"], "minimum": 1, "maximum": 100},
+        "max_records_per_epoch": {"type": ["integer", "null"], "minimum": 1, "maximum": 10000000},
+        "order_policy": {"type": ["string", "null"], "enum": [null, "declared", "shuffle_once", "reshuffle_each_epoch"]},
+        "order_seed": {"type": ["integer", "null"], "minimum": 0, "maximum": 2147483647},
+        "image_learning": {"type": ["boolean", "null"]},
+        "boundary_recorder": {"type": ["boolean", "null"]},
+        "fixed_evaluation_manifest": {"type": ["string", "null"], "minLength": 1, "maxLength": 4096},
+        "fixed_evaluation_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+        "visual_representation": {"type": ["string", "null"], "enum": [null, "learned_16", "lossless_pair_768_512"]},
+        "intervention_type": {"type": ["string", "null"], "enum": [null, "baseline", "add_training_data", "train_longer", "reorder_data", "optimizer", "mycelium_control", "architecture", "measurement", "multimodal"]},
+        "control_experiment_id": {"type": ["string", "null"], "pattern": "^experiment-[a-z0-9-]+$", "maxLength": 128},
+        "resume": {"type": ["boolean", "null"]},
+        "max_sessions": {"type": ["integer", "null"], "minimum": 1, "maximum": 31},
+        "max_events_per_session": {
+          "type": ["integer", "null"],
+          "enum": [null, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 210, 220, 230, 240, 250, 260, 270, 280, 290, 300, 310, 320, 330, 340, 350, 360, 370, 380, 390, 400, 410, 420, 430, 440, 450, 460, 470, 480, 490, 500, 510, 520, 530, 540, 550, 560, 570, 580, 590, 600, 610, 620, 630, 640, 650, 660, 670, 680, 690, 700, 710, 720, 730, 740, 750, 760, 770, 780, 790, 800, 810, 820, 830, 840, 850, 860, 870, 880, 890, 900, 910, 920, 930, 940, 950, 960, 970, 980, 990, 1000]
+        },
+        "controls": {
+          "type": ["object", "null"],
+          "required": ["seed", "learning_rate", "cell_learning_rate", "weight_decay", "seed_ingress_cells", "cell_rotary_pairs", "initial_route_energy", "branch_energy_floor", "max_waves", "max_total_activations", "max_degree", "max_fanout", "minimum_observations", "minimum_independent_lineages", "minimum_source_families", "minimum_residual_coherence", "shadow_training_steps", "shadow_learning_rate", "persistent_development", "development_task_minimum_improvement_fraction", "development_task_maximum_established_regression"],
+          "properties": {
+            "seed": {"type": "integer", "minimum": 0, "maximum": 2147483647},
+            "learning_rate": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.01},
+            "cell_learning_rate": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.1},
+            "weight_decay": {"type": "number", "minimum": 0, "maximum": 0.1},
+            "seed_ingress_cells": {"type": "integer", "minimum": 1, "maximum": 64},
+            "cell_rotary_pairs": {"type": "integer", "minimum": 1, "maximum": 32},
+            "initial_route_energy": {"type": "number", "exclusiveMinimum": 0, "maximum": 512},
+            "branch_energy_floor": {"type": "number", "exclusiveMinimum": 0, "maximum": 10},
+            "max_waves": {"type": "integer", "minimum": 1, "maximum": 128},
+            "max_total_activations": {"type": "integer", "minimum": 8, "maximum": 2048},
+            "max_degree": {"type": "integer", "minimum": 1, "maximum": 64},
+            "max_fanout": {"type": "integer", "minimum": 1, "maximum": 32},
+            "minimum_observations": {"type": "integer", "minimum": 2, "maximum": 64},
+            "minimum_independent_lineages": {"type": "integer", "minimum": 2, "maximum": 64},
+            "minimum_source_families": {"type": "integer", "minimum": 1, "maximum": 16},
+            "minimum_residual_coherence": {"type": "number", "minimum": 0, "maximum": 1},
+            "shadow_training_steps": {"type": "integer", "minimum": 1, "maximum": 512},
+            "persistent_development": {"type": "boolean"},
+            "development_task_minimum_improvement_fraction": {"type": ["number", "null"], "minimum": 0},
+            "development_task_maximum_established_regression": {"type": ["number", "null"], "minimum": 0},
+            "shadow_learning_rate": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.2}
+          },
+          "additionalProperties": false
+        },
+        "code_change_title": {"type": ["string", "null"], "minLength": 1, "maxLength": 160},
+        "code_change_hypothesis": {"type": ["string", "null"], "minLength": 1, "maxLength": 4096},
+        "code_change_objective": {"type": ["string", "null"], "minLength": 1, "maxLength": 8192},
+        "code_change_acceptance_criteria": {
+          "type": ["array", "null"],
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {"type": "string", "minLength": 1, "maxLength": 2048}
+        },
+        "code_change_scopes": {
+          "type": ["array", "null"],
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {"enum": ["organism", "training_runtime", "telemetry", "evaluation", "data_adapter", "research_system"]}
+        },
+        "campaign_report": {"type": ["string", "null"], "minLength": 1, "maxLength": 32768},
+        "next_campaign_title": {"type": ["string", "null"], "minLength": 1, "maxLength": 120},
+        "next_campaign_goal": {"type": ["string", "null"], "minLength": 1, "maxLength": 16384}
+      },
+      "additionalProperties": false
+    },
+    "operator_update": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "question",
+        "change",
+        "meaning",
+        "next_step",
+        "action_needed"
+      ],
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "change": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "next_step": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "action_needed": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "maxLength": 600
+        }
+      },
+      "additionalProperties": false
+    },
+    "message": {"type": "string", "minLength": 1, "maxLength": 16384},
+    "rationale": {"type": "string", "minLength": 1, "maxLength": 16384},
+    "updated_todo": {
+      "type": "object",
+      "required": ["focus", "current_hypothesis", "next_questions", "constraints"],
+      "properties": {
+        "focus": {"type": "string", "minLength": 1, "maxLength": 4096},
+        "current_hypothesis": {"type": "string", "minLength": 1, "maxLength": 4096},
+        "next_questions": {"type": "array", "maxItems": 12, "items": {"type": "string", "minLength": 1, "maxLength": 2048}},
+        "constraints": {"type": "array", "maxItems": 12, "items": {"type": "string", "minLength": 1, "maxLength": 2048}}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,140 @@
+{
+  "activation_id": "research-activation-1-23",
+  "kind": "filing verification, not new scientific execution",
+  "receipt": "wiki/receipts/18c193ae0cb80eb3c0bab475.json",
+  "receipt_sha256": "6ff0bd685154715bfa4363946501a0efffbea5926aeef955328b11705d77578c",
+  "librarian": "gpt-6-luna",
+  "agent_id": "mycelium-luna-33a54af8b95b4dc88f9a103d19ed81a1",
+  "filed_at": "2026-09-26T06:51:04.969581+00:00",
+  "verified_pages": [
+    {
+      "path": "wiki/campaigns/MY-0004.md",
+      "sha256": "7caebe0818a7b120dadbe7e05a6946f814d3bb96f22b503b9471f6bb0ba8f5f9"
+    }
+  ],
+  "original_score_artifacts": [
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-explicit_exhaustive/score.json",
+      "sha256": "bb955fcdd0fdb543259e7af2fb2a1274798e24a6b8a736f120d498ad3e0188c6",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-explicit_initial/score.json",
+      "sha256": "0d666693fadb3c6b609301076db6f99ece91d451db89fe0425ae02c62b110bb1",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-explicit_no_payload/score.json",
+      "sha256": "4b78d348ba6195956227aec7a7c475f35d4f56dc0c5270e0740efb442cff0562",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-explicit_traverse/score.json",
+      "sha256": "57a7c52c971dfa885390c06074c0d5a4c377255325e211b9c2467c3a1254727c",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-learned_initial/score.json",
+      "sha256": "49782325b089b25a3fb2a7fcdf5e4e79994948b97acc9c3f0619f7cabe5d8662",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-learned_no_payload/score.json",
+      "sha256": "46144fddfdbe85c1b3e6a17795f25d078b3147d9a5d0c68a58078b500928f394",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q01-learned_traverse/score.json",
+      "sha256": "bf49975619c4951f41302e5849d2b310130eed47727c520960abd564d616578e",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-explicit_exhaustive/score.json",
+      "sha256": "e4838494d2e4f7aa51db94e730fb77d23b3460b99b0cc5efb0347311d9e11336",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-explicit_initial/score.json",
+      "sha256": "32a70d28f12b008cd053c8c802cfe97b416d1936ef426b3120a39e9ece6338f4",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-explicit_no_payload/score.json",
+      "sha256": "3c785d73e7c83ba83b395f20f24b5abaee8ab22761fcde13585f907a12908e82",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-explicit_traverse/score.json",
+      "sha256": "b2fa4424568ec1e185b3e2581b73123237c0fee3ac0ef3930548ed6cfffff984",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-learned_initial/score.json",
+      "sha256": "129a1798feee2be279919f610507c7e97ad42c31a027e1be2bf3ac63d3e5cca1",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-learned_no_payload/score.json",
+      "sha256": "0f522e03dcc9124e8fcc641ef7bfd353f29898eb9c6877d117e9ad0bbce9196d",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    },
+    {
+      "path": "runs/006-l3-small-matched-v1/q02-learned_traverse/score.json",
+      "sha256": "5fd9e403a6439e4bbda3c23809ce80cd4f028a6fbf55e7ce5c304ac82a0f51c6",
+      "top_level_keys": [
+        "sha256",
+        "value"
+      ]
+    }
+  ],
+  "gate_status": {
+    "revision": 17,
+    "active": null,
+    "ready": []
+  },
+  "decision": "Requested smallest matched comparison has completed and is filed. Do not rerun. Retain descriptive coverage findings; semantic correctness, citation support and abstention require response/rubric-bound adjudication before claims.",
+  "deferred": [
+    "D11 equivalence",
+    "automatic recovery",
+    "score-revision tooling"
+  ]
+}

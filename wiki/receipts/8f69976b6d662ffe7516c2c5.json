@@ -1,0 +1,25 @@
+{
+  "agent_id": "mycelium-luna-ca62eefa061949489f3e9ec789ee1721",
+  "filed_at": "2026-09-26T07:27:01.974131+00:00",
+  "id": "8f69976b6d662ffe7516c2c5",
+  "inputs": [
+    {
+      "path": "wiki/inbox/MY-0006-result.md",
+      "sha256": "5194c1dcd1f35ccd9d53b6e0909e57555c189dc7a92c0071adbc2ba61422577c"
+    },
+    {
+      "path": "wiki/inbox/MY-0006-result.metadata.json",
+      "sha256": "c4018c8b16fc59f8e9d54e89a37fee1dec8fe3c67cb6a3785e77f5308f626ed6"
+    }
+  ],
+  "librarian": "gpt-6-luna",
+  "pages": [
+    {
+      "id": "MY-0006",
+      "path": "wiki/campaigns/MY-0006.md",
+      "sha256": "7a1ffde84d41a01713d611b3763d775019d255dea904afac08239d94797834bf"
+    }
+  ],
+  "revision": 29,
+  "schema": 1
+}

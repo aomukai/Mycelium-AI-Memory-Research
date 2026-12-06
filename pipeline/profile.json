@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "project": "personal-mycelium",
+  "root": "/path/to/mycelium",
+  "execution_host": "mycelium",
+  "selected": true,
+  "researcher": "gpt-6-astra",
+  "librarian": "gpt-6-luna",
+  "alignment_checker": "gpt-6-luna",
+  "frozen_core": "gpt-6-luna",
+  "cadence_seconds": 3600,
+  "source_settings_draft": "draft-2ff605d5152ffbc2",
+  "runtime": "/path/to/mycelium/pipeline/runtime",
+  "state_root": "/path/to/mycelium/.lab/mission-hub",
+  "no_automatic_start": true,
+  "control_host": "mycelium",
+  "migration_state": "trainbox-canonical"
+}

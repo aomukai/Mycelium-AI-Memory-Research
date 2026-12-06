@@ -1,0 +1,51 @@
+test_bridge_needs_two_reads_and_three_invocations (test_l3_coverage.CoverageTests.test_bridge_needs_two_reads_and_three_invocations) ... ok
+test_correct_guess_without_citations_and_extra_assertion (test_l3_coverage.CoverageTests.test_correct_guess_without_citations_and_extra_assertion) ... ok
+test_directed_graph_no_reverse_edge (test_l3_coverage.CoverageTests.test_directed_graph_no_reverse_edge) ... ok
+test_failures_retained_and_missing_judgments_unresolved (test_l3_coverage.CoverageTests.test_failures_retained_and_missing_judgments_unresolved) ... ok
+test_input_is_immutable_and_rubric_errors_fail_closed (test_l3_coverage.CoverageTests.test_input_is_immutable_and_rubric_errors_fail_closed) ... ok
+test_joint_support_is_not_union_of_individually_reachable_nodes (test_l3_coverage.CoverageTests.test_joint_support_is_not_union_of_individually_reachable_nodes) ... ok
+test_link_and_payload_ablations (test_l3_coverage.CoverageTests.test_link_and_payload_ablations) ... ok
+test_malformed_finish_and_ambiguous_adjudication (test_l3_coverage.CoverageTests.test_malformed_finish_and_ambiguous_adjudication) ... ok
+test_metadata_and_citations_do_not_decode (test_l3_coverage.CoverageTests.test_metadata_and_citations_do_not_decode) ... ok
+test_multi_hop_bridge_and_disconnected_target (test_l3_coverage.CoverageTests.test_multi_hop_bridge_and_disconnected_target) ... ok
+test_no_relevant_records (test_l3_coverage.CoverageTests.test_no_relevant_records) ... ok
+test_one_hop_read_and_invocation_boundaries (test_l3_coverage.CoverageTests.test_one_hop_read_and_invocation_boundaries) ... ok
+test_partial_year_and_alternative_support_with_duplicates (test_l3_coverage.CoverageTests.test_partial_year_and_alternative_support_with_duplicates) ... ok
+test_persisted_snapshot_fresh_process_equivalence (test_l3_coverage.CoverageTests.test_persisted_snapshot_fresh_process_equivalence) ... ok
+test_recording_date_does_not_support_event_date (test_l3_coverage.CoverageTests.test_recording_date_does_not_support_event_date) ... ok
+test_state_cap_does_not_report_false_negative (test_l3_coverage.CoverageTests.test_state_cap_does_not_report_false_negative) ... ok
+test_summary_preserves_failures_and_total_denominator (test_l3_coverage.CoverageTests.test_summary_preserves_failures_and_total_denominator) ... ok
+test_decode_failure_and_malformed_raw_output (test_l3_trace.TraceTests.test_decode_failure_and_malformed_raw_output) ... ok
+test_duplicate_attempt_retained_as_failure (test_l3_trace.TraceTests.test_duplicate_attempt_retained_as_failure) ... ok
+test_final_decision_budgets_and_directed_filter (test_l3_trace.TraceTests.test_final_decision_budgets_and_directed_filter) ... ok
+test_invocation_exhaustion_does_not_invent_decode (test_l3_trace.TraceTests.test_invocation_exhaustion_does_not_invent_decode) ... ok
+test_payload_and_link_ablations (test_l3_trace.TraceTests.test_payload_and_link_ablations) ... ok
+test_read_budget_boundary (test_l3_trace.TraceTests.test_read_budget_boundary) ... ok
+test_rejects_unrelated_session (test_l3_trace.TraceTests.test_rejects_unrelated_session) ... ok
+test_append_reopen_and_event_priority (test_memory.MemoryTests.test_append_reopen_and_event_priority) ... ok
+test_cycles_budget_and_ablations (test_memory.MemoryTests.test_cycles_budget_and_ablations) ... ok
+test_demo_records_checks_and_no_overwrite (test_memory.MemoryTests.test_demo_records_checks_and_no_overwrite) ... ok
+test_failure_does_not_mutate_existing_store (test_memory.MemoryTests.test_failure_does_not_mutate_existing_store) ... ok
+test_local_core_contract_and_read_only_evidence (test_memory.MemoryTests.test_local_core_contract_and_read_only_evidence) ... ok
+test_metadata_edit_and_relink_preserve_weights (test_memory.MemoryTests.test_metadata_edit_and_relink_preserve_weights) ... ok
+test_no_plaintext_payload_in_store (test_memory.MemoryTests.test_no_plaintext_payload_in_store) ... ok
+test_remote_core_rejected_before_network (test_memory.MemoryTests.test_remote_core_rejected_before_network) ... ok
+test_unicode_unknown_dates_and_reader (test_memory.MemoryTests.test_unicode_unknown_dates_and_reader) ... ok
+test_core_does_not_launch_while_staged (test_pipeline_staging.StagingTests.test_core_does_not_launch_while_staged) ... ok
+test_dispatch_preserves_isolated_core_inputs (test_pipeline_staging.StagingTests.test_dispatch_preserves_isolated_core_inputs) ... ok
+test_dispatch_rejects_outside_paths (test_pipeline_staging.StagingTests.test_dispatch_rejects_outside_paths) ... ok
+test_librarian_tick_does_not_launch_while_staged (test_pipeline_staging.StagingTests.test_librarian_tick_does_not_launch_while_staged) ... ok
+test_research_gets_current_compact_map (test_pipeline_staging.StagingTests.test_research_gets_current_compact_map) ... ok
+test_resume_with_paused_database_is_rejected (test_pipeline_staging.StagingTests.test_resume_with_paused_database_is_rejected) ... ok
+test_staged_gate_blocks_before_process_or_ledger (test_pipeline_staging.StagingTests.test_staged_gate_blocks_before_process_or_ledger) ... ok
+test_switch_refuses_running_source_without_system_calls (test_pipeline_staging.StagingTests.test_switch_refuses_running_source_without_system_calls) ... ok
+test_invalid_response_does_not_change_state (test_recall_session.RecallSessionTests.test_invalid_response_does_not_change_state) ... ok
+test_payload_ablation_and_budget (test_recall_session.RecallSessionTests.test_payload_ablation_and_budget) ... ok
+test_resumed_traversal_and_citations (test_recall_session.RecallSessionTests.test_resumed_traversal_and_citations) ... ok
+test_store_change_stops_resume (test_recall_session.RecallSessionTests.test_store_change_stops_resume) ... ok
+test_index_does_not_need_payload_and_payload_disable_abstains (test_retrieval.RetrievalTests.test_index_does_not_need_payload_and_payload_disable_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 3.024s
+
+OK

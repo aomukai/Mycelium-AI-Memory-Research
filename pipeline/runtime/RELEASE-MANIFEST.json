@@ -1,0 +1,1638 @@
+{
+  "schema_version": "mycelium_deployment_manifest_v1",
+  "machine_id": "mission-hub",
+  "role": "mission_hub",
+  "release_id": "release-76acfa1a6154-8f0b1e96a5fd",
+  "source_sha256": "76acfa1a61541f932f0bf775d493dd5b5d394e7cadff031844cadfcb52cfa313",
+  "environment_sha256": "8f0b1e96a5fdeb6e139afc9263d238aa4889bcf5016349ed0e0a469ccba479bb",
+  "config_snapshot_id": "cfg-f96325e5367a1112",
+  "source": {
+    "schema_version": "mycelium_source_manifest_v1",
+    "deployment_role_id": "mission-hub-release",
+    "role": "mission_hub",
+    "git_head": "6b19699ae46514379342b31a634afdc0c87732dd",
+    "git_branch": "codex/mycelium-runtime",
+    "git_status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "git_clean": true,
+    "config_bundle_sha256": "f96325e5367a111228af59e4ab7e8aee0b0cd702621d66651e0337299509997e",
+    "files": [
+      {
+        "path": "config/mission_hub/artifact_types.toml",
+        "byte_size": 7936,
+        "sha256": "605b8f8d974d0fb31f1d7ca1a0ccfc21298560ff1ef23ef83c77b49f98d26a3c"
+      },
+      {
+        "path": "config/mission_hub/base.toml",
+        "byte_size": 3579,
+        "sha256": "12048b57551af9c8167102b5ceb2cdb344cf2267cd45f8e6f5553ce2a9b89ad1"
+      },
+      {
+        "path": "config/mission_hub/budgets.toml",
+        "byte_size": 245,
+        "sha256": "7da00a41c2fb48d5f8e3df6a53e2a8963c0002a08250d6ca3609e6afad1d0e14"
+      },
+      {
+        "path": "config/mission_hub/campaign_material/README.md",
+        "byte_size": 482,
+        "sha256": "e599a4cef6660cacc45b5bd7f4b8b088a92d4e5ac15cd9f29898b8dd9eef6b11"
+      },
+      {
+        "path": "config/mission_hub/campaign_modes.toml",
+        "byte_size": 2306,
+        "sha256": "25a3a54522ccdc19f31904410915fd21acdf01f6f644d52b672db7213a3e87d5"
+      },
+      {
+        "path": "config/mission_hub/campaigns/campaign33-play-recovery-v1.json",
+        "byte_size": 6270,
+        "sha256": "52237ebe7353830ca773ff3c0c938e8708783ad374de02e583e22542ead74105"
+      },
+      {
+        "path": "config/mission_hub/campaigns/campaign34-gate-credit-v1.json",
+        "byte_size": 4738,
+        "sha256": "caaad3ba7ba0ebfdbb49b4138ef19593fb6d47811b5d83a3da0778c4a28db3ce"
+      },
+      {
+        "path": "config/mission_hub/campaigns/campaign35-multimodal-foundation-v1.json",
+        "byte_size": 5028,
+        "sha256": "1ebe6d731bf535962d18e35d8b2366e33e042873e984fa26c01818e5faeb3b34"
+      },
+      {
+        "path": "config/mission_hub/campaigns/campaign36c-sparse-cellular-organism-v1.json",
+        "byte_size": 7078,
+        "sha256": "2ce50f7042e1e34e9a770fb107c851a05403a27494aed373cec2cb75daefc6c7"
+      },
+      {
+        "path": "config/mission_hub/deployments.toml",
+        "byte_size": 1156,
+        "sha256": "0accba6b604b237af792f074d31f03ca7c377520d83a8cf725d993d314758035"
+      },
+      {
+        "path": "config/mission_hub/evaluation_suites/campaign33-heldout-acquisition-v1.json",
+        "byte_size": 9943,
+        "sha256": "289281a9a7ebaba5882ef5260970180e084c5b5a716065731c13a502c2ff5b88"
+      },
+      {
+        "path": "config/mission_hub/failure_codes.toml",
+        "byte_size": 4602,
+        "sha256": "bfc8c6d16d97e1f19a511c3f5c12b6f56404698f196d2ccca1cb751e53be0e88"
+      },
+      {
+        "path": "config/mission_hub/identity_policy.toml",
+        "byte_size": 3666,
+        "sha256": "77b3b6e721c723e94d80edcc6591d1d79165ba67fe788e4fd7fc2b0cfd675295"
+      },
+      {
+        "path": "config/mission_hub/jobs/campaign.decide.toml",
+        "byte_size": 851,
+        "sha256": "80b755939bbddfc9aa067ef7d7ea98c860c0ee14c545756e74f457b2d5a26ceb"
+      },
+      {
+        "path": "config/mission_hub/jobs/checkpoint.certify.toml",
+        "byte_size": 886,
+        "sha256": "844ecc34e7a6ae99d2b1d1a5dc80d48b94ce6a644a2dfb4e797e8fffa269f87a"
+      },
+      {
+        "path": "config/mission_hub/jobs/checkpoint.compare.toml",
+        "byte_size": 909,
+        "sha256": "3cbef46b223aeb05fbc7278b2cc697463cf3c94999abc3d49534f2e6cc9afc01"
+      },
+      {
+        "path": "config/mission_hub/jobs/checkpoint.probe.toml",
+        "byte_size": 809,
+        "sha256": "ff769b51fbd8a14604e1e482c5d3f3ff63f097a5309c5fe4bc208e587970bc3a"
+      },
+      {
+        "path": "config/mission_hub/jobs/checkpoint.publish.toml",
+        "byte_size": 806,
+        "sha256": "fde80abdfb00696d4278b885f7d09825bc4c8b1a50a4b8a78598ba19efc6fd31"
+      },
+      {
+        "path": "config/mission_hub/jobs/corpus.assemble_generated.toml",
+        "byte_size": 860,
+        "sha256": "f82fd870f63da4802f422f65597e92350a393ca1f6f470b7541f90b0aef6cc0f"
+      },
+      {
+        "path": "config/mission_hub/jobs/corpus.build.toml",
+        "byte_size": 783,
+        "sha256": "2f5b51d0d7a42ada4a8ae88d43efeea89446f78184a36bdab4a7e8437dd46e44"
+      },
+      {
+        "path": "config/mission_hub/jobs/corpus.transform.toml",
+        "byte_size": 756,
+        "sha256": "717ea7a5816244ae3eee53d8a88e3ae9c3d6f38dd860d61bb6e806e2a5e852b0"
+      },
+      {
+        "path": "config/mission_hub/jobs/corpus.validate.toml",
+        "byte_size": 766,
+        "sha256": "6c1efcdaa4cc600225bc450dfb0fcdce77add374db9ef6879f21c1548ea4d5d4"
+      },
+      {
+        "path": "config/mission_hub/jobs/executor.generate.toml",
+        "byte_size": 889,
+        "sha256": "3f15d98d33001ccc194f9e5410a379394261d299bdb1473c37fd68a508448333"
+      },
+      {
+        "path": "config/mission_hub/jobs/maintenance.retention_preview.toml",
+        "byte_size": 739,
+        "sha256": "3075b2d702263a842b28bcd54e4034dd7f449680b63ed01df4d5c9eeb2c56cac"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.cell_lab.toml",
+        "byte_size": 840,
+        "sha256": "6517961dc263988f958366dd7432c2d2981e6550360592d70b88bcd8feaca2de"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.chat.toml",
+        "byte_size": 821,
+        "sha256": "9e75a1f0721153982aeec09546afd0db1c4cdef496e1fd6a795c56534bbdbb69"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.development_lab.toml",
+        "byte_size": 866,
+        "sha256": "7a466089bebf9763ecbdafec8f059cee4190d8178a3d32cb556b52f50d18b06c"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.evaluate.toml",
+        "byte_size": 901,
+        "sha256": "ae302749620ef68b563ebc0324ce29a5039553364ffe206160a763d10c315edc"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.hygiene_lab.toml",
+        "byte_size": 854,
+        "sha256": "efd7aa0cafbb1a737dc21e0052cd40cf70cdab422246ee968dc9d871b8f84cdc"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.initialize.toml",
+        "byte_size": 858,
+        "sha256": "6536d5b1590cacf2f47df2ea83e4d08ff2e57e8d79451cbd1ae80af1559ab70e"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.learning_lab.toml",
+        "byte_size": 844,
+        "sha256": "32e382f86ea7511b9e05eb98fbe56c1cc1c04f03ad0f69af42d9a9fe0e5b8e30"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.merge.toml",
+        "byte_size": 845,
+        "sha256": "fca0a68d7a4ef85eadf798a4bb4612c5226158db1ec6182615d4be47cb69581d"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.multimodal_evaluate.toml",
+        "byte_size": 907,
+        "sha256": "ffbda584c7c5730a53c2b9e22d27f23650b5cfac7c1abdeaa72f5d9f616c9524"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.multimodal_train.toml",
+        "byte_size": 996,
+        "sha256": "afe9a46610da20540e434e6229debbd23f19d399fbb1ac241a1f7e540f390129"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.organism_archive.toml",
+        "byte_size": 863,
+        "sha256": "3eb7ef974d34971a370cf9b136685907201a93220948bbb7daf62d85db332568"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.organism_bootstrap.toml",
+        "byte_size": 1192,
+        "sha256": "2a46f32cf73ab1cb5c30fc2cd71f437ca016f8970a3b4656552641cc953f3ac5"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.organism_status.toml",
+        "byte_size": 793,
+        "sha256": "a92c79e8cc72c562a87aed8f4014867fc367664956e8816cc28a92d08c332419"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.persistence_lab.toml",
+        "byte_size": 865,
+        "sha256": "abe3ec3cf569ef316d9e1bc9d277b37bb0921af80a481962bf7bad6c564fa51c"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.structural_lab.toml",
+        "byte_size": 866,
+        "sha256": "6470ac980deede47b9741f9fafc6db1e3e07b8ce410c9ef25b71dcae4840df40"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.train.toml",
+        "byte_size": 987,
+        "sha256": "2185a2dc57a96e4c360c0b2d2b3e551916838a5e19523ee2bde76c489c8c9174"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.visual_train.toml",
+        "byte_size": 1005,
+        "sha256": "1daefc90d665ee10be87ed877f7ac08a09d0394bbc9f551163436000a9e06b97"
+      },
+      {
+        "path": "config/mission_hub/jobs/model.wave_lab.toml",
+        "byte_size": 813,
+        "sha256": "f3149ce118f013eafdb43120836be960ea8d0079b0f638670bda9af5536d9c10"
+      },
+      {
+        "path": "config/mission_hub/jobs/operations.respond.toml",
+        "byte_size": 886,
+        "sha256": "c0811f3e336fe9964abd154c7f27fb962d7828334fbd1c581b7b47ac5efafd05"
+      },
+      {
+        "path": "config/mission_hub/jobs/research.code_change.toml",
+        "byte_size": 949,
+        "sha256": "d8103d8870cfeda3e4cc7df174a80ae4393fdcaa6827f7f1d5064eb89b8b9ea6"
+      },
+      {
+        "path": "config/mission_hub/jobs/research.dataset_acquire.toml",
+        "byte_size": 835,
+        "sha256": "ed1290407c62006a2e46ef919adc3479443d1b9fcc8d86fffb91e3b8a9ef28ee"
+      },
+      {
+        "path": "config/mission_hub/jobs/research.decide.toml",
+        "byte_size": 895,
+        "sha256": "de2cd0992df65188736ef2a0fb45294c69d485fb49b8e8e5819d4bb120949126"
+      },
+      {
+        "path": "config/mission_hub/jobs/research.journal_update.toml",
+        "byte_size": 947,
+        "sha256": "140483badbc8c1a7b30d9620b10f7c95fff147a0a8062c8858da2c5882b819d8"
+      },
+      {
+        "path": "config/mission_hub/jobs/system.artifact_roundtrip.toml",
+        "byte_size": 843,
+        "sha256": "29f3c2f3b2056aa60cca34a1197d945df9afc2bd71fbccf224176ba80fce107b"
+      },
+      {
+        "path": "config/mission_hub/jobs/system.gpu_probe.toml",
+        "byte_size": 794,
+        "sha256": "8d5adae81e6c752f1eadd81f23d848908163520cd5fb85e9306dbcd3ffa77bb0"
+      },
+      {
+        "path": "config/mission_hub/jobs/system.healthcheck.toml",
+        "byte_size": 746,
+        "sha256": "f53abf0f76e23cca9fc9864b3b60c15a5e186b99e037cfbd22df0ea4fb0022ee"
+      },
+      {
+        "path": "config/mission_hub/jobs/system.image_review_probe.toml",
+        "byte_size": 880,
+        "sha256": "075a59454d41a6c7e796afadbf46bb9fb639e640a6fb136e9cb53972f90fa508"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.caption.toml",
+        "byte_size": 896,
+        "sha256": "75f3670e204c90669e1381cde8c95887da145c7d4b64c86d12b2b7e475f80918"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.decide.toml",
+        "byte_size": 884,
+        "sha256": "1bfb8881b2f16483d70a5691ed4bfdb63092ca3d0590f59a8a37e60f5c7f7518"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.encode.toml",
+        "byte_size": 810,
+        "sha256": "0018f18a1be503b5d7cc4a5f9f65cb2087a09f57bd285e8f1a3f28470b7bd2a5"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.experience_compile.toml",
+        "byte_size": 808,
+        "sha256": "8b9d1e83663e8c3210f64c60e94b8728d31b8e2b4bb4ec97fc22ee865c7d009e"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.features_finalize.toml",
+        "byte_size": 835,
+        "sha256": "581a1ce0a4e2ee6b3c3522efab5a735de2a96017a86b6779415d68e5e51634a9"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.generate.toml",
+        "byte_size": 856,
+        "sha256": "c4819907a811fe22f32e1eba9aedca5ff98e04c6b4de51a5dbe3e95f93e0dd9d"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.inspect.toml",
+        "byte_size": 896,
+        "sha256": "4ce058ddbb32e9cd4929863ded3008ec5c7b767298381c4438162ba6bbc1a1f5"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.pack_finalize.toml",
+        "byte_size": 774,
+        "sha256": "b4c5dcca95c2723709e86609a5a1134b8b05e5615f579336136072c459ae53a2"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.plan.toml",
+        "byte_size": 855,
+        "sha256": "72d92debdd59b41b4cf4217acb918dd5edb3d84c50e0f61e8025bc37ff585649"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.plan_exact.toml",
+        "byte_size": 810,
+        "sha256": "3f7c1174dcfda21af5963c97bb298659f167441c5c92a52a1ddaeb461e2ca8bf"
+      },
+      {
+        "path": "config/mission_hub/jobs/visual.review.toml",
+        "byte_size": 883,
+        "sha256": "e80525f96f99bb73ab458c5e890b5454435090c3a3f56ab9b7c06b0e6990e748"
+      },
+      {
+        "path": "config/mission_hub/legacy_sources.toml",
+        "byte_size": 2198,
+        "sha256": "8a27cbe099ce3d0dd2ca97486d9bbdf81eca3e322992af5dc43fc3eaa7151ca8"
+      },
+      {
+        "path": "config/mission_hub/machines/mission-hub.toml",
+        "byte_size": 1370,
+        "sha256": "7496c1ab018da3c729d550b4e60b5a906f504176818fb3f5f6cd3da145835b1d"
+      },
+      {
+        "path": "config/mission_hub/machines/trainbox.toml",
+        "byte_size": 1759,
+        "sha256": "dc1533faad4d7d0ae2c6b0afcf1186b699484c747197f1bb05b88a0678cfc130"
+      },
+      {
+        "path": "config/mission_hub/material_repairs/campaign33-identity-v1.json",
+        "byte_size": 6302,
+        "sha256": "c2807af4c08a9dcfacc3d9ad08ebd27e33680663c1427b9c67dd0ccbbc7bdee2"
+      },
+      {
+        "path": "config/mission_hub/migration.toml",
+        "byte_size": 379,
+        "sha256": "6d19b91bce602c6c0a300ea082c64e8b3227e8e60bf910d1f29b59619c0ff7ea"
+      },
+      {
+        "path": "config/mission_hub/models.toml",
+        "byte_size": 5827,
+        "sha256": "c64c2faaedb0cbe3120a09d698fadb75de9d6082b644ce2ac494bc0005995cd6"
+      },
+      {
+        "path": "config/mission_hub/ownership.toml",
+        "byte_size": 4253,
+        "sha256": "40149fdbffb75dbbd6880df6fc8653aca538e5a5bbe1632d47b8bb56651c92bf"
+      },
+      {
+        "path": "config/mission_hub/prompts/campaign-decision-v1.toml",
+        "byte_size": 2075,
+        "sha256": "d072b7ee5b78a8b7844875378d6ff8398f551ab914980243716bc48ef7f3718c"
+      },
+      {
+        "path": "config/mission_hub/prompts/executor-generate-v1.toml",
+        "byte_size": 3759,
+        "sha256": "228ffb311c052bb5b1c67e18a71c18175ec0ba241c5ae6066d03c157bed7c0c9"
+      },
+      {
+        "path": "config/mission_hub/prompts/none.toml",
+        "byte_size": 222,
+        "sha256": "700f1bfec603281da64f98cd447b506c8f1893bd82bae6522a21d923df65ae0f"
+      },
+      {
+        "path": "config/mission_hub/prompts/operations-response-v1.toml",
+        "byte_size": 1082,
+        "sha256": "99e73c59b0c83e3e77294c74201a46f4eb8e13605ccaefcb927fd792d03e8d45"
+      },
+      {
+        "path": "config/mission_hub/prompts/research-advice-v1.toml",
+        "byte_size": 1193,
+        "sha256": "63ffc08d32106a3986e0552a7b5fd0187f47ac029d84c849e62e1b33a67ed516"
+      },
+      {
+        "path": "config/mission_hub/prompts/research-decision-v1.toml",
+        "byte_size": 1633,
+        "sha256": "e234489c1c0c135bdb7bf25a851d3021f2e726c7da79e3bfb0f31ad25d1bf1db"
+      },
+      {
+        "path": "config/mission_hub/prompts/research-journal-librarian-v1.toml",
+        "byte_size": 1229,
+        "sha256": "519482f9bf6b4469226ea88aa289d137b6b722cf46e14c5c602c1416cc5653d7"
+      },
+      {
+        "path": "config/mission_hub/prompts/system-healthcheck-v1.toml",
+        "byte_size": 1101,
+        "sha256": "d8eeaedcab150617b268bb6a972b5fe8ee19ab9cfb18cd8e962f4d574a03f5e1"
+      },
+      {
+        "path": "config/mission_hub/prompts/visual-caption-v1.toml",
+        "byte_size": 632,
+        "sha256": "1314ad3a705cfc65fa79c73e21617804bf05b531735e8203ec7dc1c747494b37"
+      },
+      {
+        "path": "config/mission_hub/prompts/visual-decision-v1.toml",
+        "byte_size": 1006,
+        "sha256": "f47dfc89ce32fad192ad51fc1850214647c9446ef6ae274d5390057c84101c66"
+      },
+      {
+        "path": "config/mission_hub/prompts/visual-inspect-v1.toml",
+        "byte_size": 694,
+        "sha256": "edc81ce876d6eb7213b778f12dff01cb83ce3b8de58bd94fa4f3beae51c92adf"
+      },
+      {
+        "path": "config/mission_hub/prompts/visual-plan-v1.toml",
+        "byte_size": 766,
+        "sha256": "c885ab495b2e5678e49704582054522573481d99ffd6ba43af823105e12f0fc6"
+      },
+      {
+        "path": "config/mission_hub/prompts/visual-review-v1.toml",
+        "byte_size": 687,
+        "sha256": "ec240ec94511e57d518181351b735454896a726aac305160fab0b5c4d3ffdcc5"
+      },
+      {
+        "path": "config/mission_hub/providers.toml",
+        "byte_size": 1720,
+        "sha256": "2625921360422f80413a2b54a5e8f077f183c3f02efcbbc9969d54a82971aca6"
+      },
+      {
+        "path": "config/mission_hub/retention.toml",
+        "byte_size": 565,
+        "sha256": "c349360f0bf56d5b623194fa850c189825da71f529e103ec41747f93d61cd2e2"
+      },
+      {
+        "path": "config/mission_hub/retry_policies.toml",
+        "byte_size": 1273,
+        "sha256": "8ce6b05f6df853f4dcf9fc0783a4332ef0da026055952275cf020dc611adf4d8"
+      },
+      {
+        "path": "config/mission_hub/routes.toml",
+        "byte_size": 4340,
+        "sha256": "c1d61bb19e764f105622bf609fd26ab2dc507291931a6131475a2e976e8dda0a"
+      },
+      {
+        "path": "config/mission_hub/schedules.toml",
+        "byte_size": 514,
+        "sha256": "32095921f5f7706037275bfdb1c77a17032fc8a031e0c68e16f5f28423156fa0"
+      },
+      {
+        "path": "mission_hub/README.md",
+        "byte_size": 1888,
+        "sha256": "60adc8308d1ef6b6beb1332f7638f113a45295f9d09ecfa7613301b186b590f4"
+      },
+      {
+        "path": "mission_hub/__init__.py",
+        "byte_size": 232,
+        "sha256": "92d5187ec65f9e52501ca01d7c9500a125194610d63bd01c194beb158f7d6eef"
+      },
+      {
+        "path": "mission_hub/__main__.py",
+        "byte_size": 48,
+        "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+      },
+      {
+        "path": "mission_hub/agent.py",
+        "byte_size": 5742,
+        "sha256": "5ca32b53ac95824ef9dc03cbc3331a6b466c53ef91beed7605f0b60a6c33f43e"
+      },
+      {
+        "path": "mission_hub/agent_cli.py",
+        "byte_size": 20334,
+        "sha256": "b6647f715dd96a9794e74c67648f6fdb5cde43c39c9a403da5808eb7e90ef3dc"
+      },
+      {
+        "path": "mission_hub/agent_remote.py",
+        "byte_size": 1751,
+        "sha256": "dc2b45b7df7661f4bbe4e6d43c7052657bb3045a494efc5d04f1e3177775e4a0"
+      },
+      {
+        "path": "mission_hub/api.py",
+        "byte_size": 57415,
+        "sha256": "c2fdc0ce1d6f63d1390c55b74d1fb13f929475a27d13e52e6b64fde5a6aff01c"
+      },
+      {
+        "path": "mission_hub/artifacts.py",
+        "byte_size": 5748,
+        "sha256": "119be9fb1fbb18def07442f709ffd0033f583e7eae6031264c9abf3620451b78"
+      },
+      {
+        "path": "mission_hub/attest.py",
+        "byte_size": 5285,
+        "sha256": "a123cd71034a015d6632d9935282188ea8c94feb7e39859e74a1cfd649dfd867"
+      },
+      {
+        "path": "mission_hub/campaign35_workflow.py",
+        "byte_size": 34441,
+        "sha256": "5543e55358459cdab9066d5f179aaf208528a62e01003c9aeac23a7d6fc14f80"
+      },
+      {
+        "path": "mission_hub/campaign_contract.py",
+        "byte_size": 5922,
+        "sha256": "0123f2fb623dfc118bb72ab692f667bed1887fa400fc494fb6351a9bda1283dc"
+      },
+      {
+        "path": "mission_hub/chat_workflow.py",
+        "byte_size": 3924,
+        "sha256": "363ee8e8718ad2b6491140f5950f80b3e1370a89f3ce1ae44ddeb9b1ac2786a4"
+      },
+      {
+        "path": "mission_hub/cli.py",
+        "byte_size": 34122,
+        "sha256": "a6aa0a6f584698de9e85a3e88ae604672dccdbf3d87a86c27fa5c7d162ce826a"
+      },
+      {
+        "path": "mission_hub/config.py",
+        "byte_size": 50611,
+        "sha256": "52156bdcced629e16b76b46fdf7906dcaba2909c521985f44cb3575965d46cff"
+      },
+      {
+        "path": "mission_hub/configured_campaign.py",
+        "byte_size": 17298,
+        "sha256": "9b8dba7848cf9c1270e17cc382816a402c25f3a0c6dfd0468e20682a4c610aec"
+      },
+      {
+        "path": "mission_hub/configured_campaign35.py",
+        "byte_size": 35692,
+        "sha256": "0575cf28a3b2ca3482cfcb85ccad2eb3b11a845de0f650993f5fae31ceb135c6"
+      },
+      {
+        "path": "mission_hub/configured_gate_credit.py",
+        "byte_size": 8538,
+        "sha256": "804965f51206ad4bd22a06c0d3f40d25f0325883ebe3911fdd9e2469daaa9594"
+      },
+      {
+        "path": "mission_hub/cortex_workflow.py",
+        "byte_size": 19548,
+        "sha256": "db6fd7ea2c30147628107baff021fff4cdf5cdcc8801c58486b200e9008c60e7"
+      },
+      {
+        "path": "mission_hub/daemon.py",
+        "byte_size": 14830,
+        "sha256": "4cd885036d0a3cafc5fbd106338c82ce23dd40d56b8b53047e9693bb6e1a8422"
+      },
+      {
+        "path": "mission_hub/deployment.py",
+        "byte_size": 8773,
+        "sha256": "67508cc93e83ed306908ccd7d4b54288aa35b7f63e4ce2dcd1635a0404cc331e"
+      },
+      {
+        "path": "mission_hub/errors.py",
+        "byte_size": 1462,
+        "sha256": "42042348fb99df8ecc8f06a688443c7f72932a6c3f45733ce8bba504a6cf077b"
+      },
+      {
+        "path": "mission_hub/evidence.py",
+        "byte_size": 9082,
+        "sha256": "2ad14d732372c7c126f39d01abdfa05fd19412b72b5c7d7b48599d6478f9dce6"
+      },
+      {
+        "path": "mission_hub/failures.py",
+        "byte_size": 8299,
+        "sha256": "46ebbc336f5a93c0b1406c85544216f48539f42f77dc626f234812a1a4b81b29"
+      },
+      {
+        "path": "mission_hub/fixed_evaluation_contract.py",
+        "byte_size": 10420,
+        "sha256": "11084e362d27e9a9a5cf351ac2cf32a3a3a0b803e72932aa03f09c41dcd087e2"
+      },
+      {
+        "path": "mission_hub/gpu_lock.py",
+        "byte_size": 4317,
+        "sha256": "f70acd79c7a3f5e70a2621ca108231936beb1d0e235be403f6916fed824654e6"
+      },
+      {
+        "path": "mission_hub/handlers/__init__.py",
+        "byte_size": 44,
+        "sha256": "ab099dcc2fc9e112af5dbe2c4211157e4c97a7d790e63a46a14a4e216773f2b4"
+      },
+      {
+        "path": "mission_hub/handlers/base.py",
+        "byte_size": 194,
+        "sha256": "788f5b99b247c595e869da171e8978246d9388f62a11f01a170526a32f77a2b5"
+      },
+      {
+        "path": "mission_hub/handlers/campaign35.py",
+        "byte_size": 2946,
+        "sha256": "3850b68e912ffd03854f4c7e265c24e510a4ab652285c5fc4b89bde2a57abc26"
+      },
+      {
+        "path": "mission_hub/handlers/campaign36c.py",
+        "byte_size": 110218,
+        "sha256": "ac0c142529c8993df4c98ec7ef91813440f63bdb57bee3d5a234ef2b8acbbd46"
+      },
+      {
+        "path": "mission_hub/handlers/campaign_decision.py",
+        "byte_size": 10617,
+        "sha256": "522f7ae5fd1824c0087cb604de8dc43d22faf7d3739d92b38245470a59c80b85"
+      },
+      {
+        "path": "mission_hub/handlers/commissioning.py",
+        "byte_size": 8374,
+        "sha256": "cbe4ff849b0fcd4cb6d3fd58c2b1ca31051b0462cdd394733e1eb3b5ba621dea"
+      },
+      {
+        "path": "mission_hub/handlers/contracts.py",
+        "byte_size": 11957,
+        "sha256": "b5a76e5f171961234f36cd17dc296ffb5bce66dc21cfb3c8dccfb1895c1391c6"
+      },
+      {
+        "path": "mission_hub/handlers/cortex.py",
+        "byte_size": 28847,
+        "sha256": "ac8c4499b753d2a5e46ecff9ede885a4da011cbef8d4c3a4028c7c335b518d6e"
+      },
+      {
+        "path": "mission_hub/handlers/disabled.py",
+        "byte_size": 272,
+        "sha256": "184a30b806d603806939a2093490ff73c05415c2efd939b664b50f0f48a509d3"
+      },
+      {
+        "path": "mission_hub/handlers/generative.py",
+        "byte_size": 8229,
+        "sha256": "1d826ed21185714fec0c6b8b2d339f3e3a3497f9dc9961e7a0605ed0030a6664"
+      },
+      {
+        "path": "mission_hub/handlers/healthcheck.py",
+        "byte_size": 2648,
+        "sha256": "1b17a4d526449c9bc0e0532877b24b543d3e22a0ffc6f006e7ab23d05d9f4270"
+      },
+      {
+        "path": "mission_hub/handlers/image_review_probe.py",
+        "byte_size": 11195,
+        "sha256": "88fb8cc988dcff021293b962cf8b59db5bade6fa2c40995c3003e5f1b0b224aa"
+      },
+      {
+        "path": "mission_hub/handlers/multimodal_evaluate.py",
+        "byte_size": 3703,
+        "sha256": "5459f9557d796baf714008273117589e02e010d1850d033cb1cccb2221f95c55"
+      },
+      {
+        "path": "mission_hub/handlers/multimodal_train.py",
+        "byte_size": 6442,
+        "sha256": "9e96631c88e93afaf9689f33e399b344125f93f7e9416a6f27a8b977077cfa40"
+      },
+      {
+        "path": "mission_hub/handlers/operations.py",
+        "byte_size": 18754,
+        "sha256": "51f125c78903cf8c4828ed647e2f89f19c18fa43d9038817744f8bb511fc66aa"
+      },
+      {
+        "path": "mission_hub/handlers/research_code.py",
+        "byte_size": 39395,
+        "sha256": "3c22f26e5cded5b05f041511b0928934c9374e7d458a836085852dde3812a904"
+      },
+      {
+        "path": "mission_hub/handlers/research_data.py",
+        "byte_size": 9100,
+        "sha256": "60e545364d371bc71f74a153ee73d064549e1e7109d1ecce24dd56206de336f1"
+      },
+      {
+        "path": "mission_hub/handlers/research_decision.py",
+        "byte_size": 42261,
+        "sha256": "bbe7c8a622bc106d4040231e5b1569ce3899e485610ce3a5760b61342f2a5b9c"
+      },
+      {
+        "path": "mission_hub/handlers/research_journal.py",
+        "byte_size": 5909,
+        "sha256": "f0f491fe049107f6d85e381909cb0d56a8cb9cde5a2a6ec8355a8008ed915de7"
+      },
+      {
+        "path": "mission_hub/handlers/visual.py",
+        "byte_size": 35041,
+        "sha256": "e8df921b564849ed8573f026f807810c3752f6c4cdaeb5b5c185e8441ab4d719"
+      },
+      {
+        "path": "mission_hub/handlers/visual_provider.py",
+        "byte_size": 37103,
+        "sha256": "69e226ba6f2e9dcd42a99f5a9506ddc6075ec696455796f7f620b7277be8eea2"
+      },
+      {
+        "path": "mission_hub/handlers/visual_train.py",
+        "byte_size": 6790,
+        "sha256": "25a396f9a601e057bb34e5f90ec00c993a8ae437b77fc488d50879359e183e52"
+      },
+      {
+        "path": "mission_hub/jsonutil.py",
+        "byte_size": 689,
+        "sha256": "b882d2bc535f60dbd77db75697627a55acc2266ff5df7f215003e046cefe614d"
+      },
+      {
+        "path": "mission_hub/lab.py",
+        "byte_size": 55906,
+        "sha256": "9dc65c0082ec3c4a2eca22e41c5587075a16c1e8098dc13f697916d4aaf258ec"
+      },
+      {
+        "path": "mission_hub/lab_assets/favicon-unread.svg",
+        "byte_size": 1015,
+        "sha256": "a0dd6b0e755fe9e5ec215a720cec43ceb99840fc66ea5167ead4b0c696c7f3b0"
+      },
+      {
+        "path": "mission_hub/lab_assets/favicon.svg",
+        "byte_size": 956,
+        "sha256": "222b46676a9b995d48d610e1bf015ff43faaa2fe2cd27b7e31454917e5514556"
+      },
+      {
+        "path": "mission_hub/lab_assets/index.html",
+        "byte_size": 19359,
+        "sha256": "e4bcbf46915bfcc1ed5b7e39cc0e3af2fa7b94f63107a16f55e027720ac1037e"
+      },
+      {
+        "path": "mission_hub/lab_assets/lab.css",
+        "byte_size": 52594,
+        "sha256": "48b598b3aa7727761f7223f0e5fbf2fafcbd82fdb11112a1432a127b49c9bd18"
+      },
+      {
+        "path": "mission_hub/lab_assets/lab.js",
+        "byte_size": 107635,
+        "sha256": "70d9a96076b6fa06937b24d555f72da28e6e7038a47609feacd8ad253923dc14"
+      },
+      {
+        "path": "mission_hub/lab_assets/login.html",
+        "byte_size": 1493,
+        "sha256": "9a8d6500c3a716539a706138e3a62d0d4bf6be787e44544a5f7da4277fdc3f4a"
+      },
+      {
+        "path": "mission_hub/lab_assets/login.js",
+        "byte_size": 1811,
+        "sha256": "26546fa7f1d76481519471d2effa5eecb2d2ae1207396de1fbed7763b2c86847"
+      },
+      {
+        "path": "mission_hub/lab_assets/manifest.webmanifest",
+        "byte_size": 140,
+        "sha256": "56f66c2041977adc5a2eeeffb21202cfa8e91ea2ff927d29f8c3181371c18e99"
+      },
+      {
+        "path": "mission_hub/lab_assets/scan.css",
+        "byte_size": 4434,
+        "sha256": "e26b6ba556d032cf1a118c3b9afefb1bfab4231911fce0be8d78a29bbbec9de8"
+      },
+      {
+        "path": "mission_hub/lab_assets/scan.html",
+        "byte_size": 487,
+        "sha256": "2d4a0b8d05e4facfe5b27dedd6111488b895fa0d0ea7e3a6574202e997bbf1aa"
+      },
+      {
+        "path": "mission_hub/lab_assets/scan.js",
+        "byte_size": 14097,
+        "sha256": "c92a0c7a2cdcf7fe3ee95f5cdbd032aa08a91971f6c7cf8fb4e3123c46d17714"
+      },
+      {
+        "path": "mission_hub/lab_condition.py",
+        "byte_size": 5659,
+        "sha256": "8f1bafb8ea2a66459aea6abfc0574288560e42ebd13b160a9df569cf7268ad4d"
+      },
+      {
+        "path": "mission_hub/lesson_policy.py",
+        "byte_size": 5265,
+        "sha256": "e478ae085c40bbc04dcae6341e0556cd9e175d2a9f6da927e917eba47945c54b"
+      },
+      {
+        "path": "mission_hub/material_workflow.py",
+        "byte_size": 7132,
+        "sha256": "9f7210023a8225914f8678cb102128f0d2ea6fcb06ff55f6d3775a99440a3d12"
+      },
+      {
+        "path": "mission_hub/migration.py",
+        "byte_size": 3698,
+        "sha256": "940f08cd5536aad5b97c2fd0d2f24f341a193088716ea7085a7ae8a1be864a3f"
+      },
+      {
+        "path": "mission_hub/observatory.py",
+        "byte_size": 15784,
+        "sha256": "8ac5ad1ba64333d2301fa1286a24e0872ab5902c35c19c7004c5e2ed20c964f9"
+      },
+      {
+        "path": "mission_hub/operations_workflow.py",
+        "byte_size": 36981,
+        "sha256": "95a345bf4c9c6032beedfb63814d7137066a6e9d29e4f45d220f92123c66afd3"
+      },
+      {
+        "path": "mission_hub/operator_copy.py",
+        "byte_size": 12338,
+        "sha256": "00668ebb56e972626ad7bc45e5001e71bc8e624a7b5e8d65c3a16fc56d30ae28"
+      },
+      {
+        "path": "mission_hub/protocol.py",
+        "byte_size": 5518,
+        "sha256": "39bfa1f6543aaf1d07d596577324c7ecf042ed7511080c48e50832d63b0c5f90"
+      },
+      {
+        "path": "mission_hub/provider_guard.py",
+        "byte_size": 2843,
+        "sha256": "8cdf4212db4c6b0d8eb016813a2e31889cf79f1066992a2f7ef886370c40db32"
+      },
+      {
+        "path": "mission_hub/readiness.py",
+        "byte_size": 12697,
+        "sha256": "c789317f7bda493b6e8c9ada44e74619d9441231b8e538d00023ebf802769751"
+      },
+      {
+        "path": "mission_hub/recovery.py",
+        "byte_size": 110682,
+        "sha256": "a74259111b3f065af59bd23be3d0518f85225f0618fac8ca25299b21bbdcb294"
+      },
+      {
+        "path": "mission_hub/registry.py",
+        "byte_size": 1447,
+        "sha256": "05bd18412627d628c5419839647f4e0e7addb388a7fcdd27197171034a4d3a86"
+      },
+      {
+        "path": "mission_hub/release.py",
+        "byte_size": 2206,
+        "sha256": "8fd1972ac6e2d970eb879d71c4b21667fb97d4e102c63c8b6058f8918c729f4e"
+      },
+      {
+        "path": "mission_hub/repair_driver.py",
+        "byte_size": 37160,
+        "sha256": "339e2ecbde6b739b711a41b701a9aa839db1313bccc3d427c7e9bb7f1697667c"
+      },
+      {
+        "path": "mission_hub/research/README.md",
+        "byte_size": 7402,
+        "sha256": "c1186fa1971ebdaa3abdfa5c3026d2315dbf3fabdddcff0268cac65f091593b8"
+      },
+      {
+        "path": "mission_hub/research/campaign-design-catalogue.json",
+        "byte_size": 3899,
+        "sha256": "a334ac10a4002f60d4484a18ff5b04bd5c32f88808ba234db577e4f67775307f"
+      },
+      {
+        "path": "mission_hub/research/evaluation-methodology.json",
+        "byte_size": 6163,
+        "sha256": "fe3c54a4217e9523315fed3e558aec19733f2040d56e4b57001d5ba7315ef0f4"
+      },
+      {
+        "path": "mission_hub/research/examples/campaign-transition-example.json",
+        "byte_size": 2427,
+        "sha256": "ca41a4e2b607f571d8c27eb52acb074fd2af79eb7acf75781a3fe3b56efb1ec5"
+      },
+      {
+        "path": "mission_hub/research/examples/prerequisite-work-examples.json",
+        "byte_size": 7276,
+        "sha256": "c69aadcb305935ff62365ae48b6f464bd202b051fda4ea71cd30c8e608660162"
+      },
+      {
+        "path": "mission_hub/research/examples/sol-planning-decision-example.json",
+        "byte_size": 3168,
+        "sha256": "d705c103af8b2fe39d57fbe095d1497f55494fcdd854f0a6d508e549d3c83a51"
+      },
+      {
+        "path": "mission_hub/research/examples/source-maintenance-example.json",
+        "byte_size": 1754,
+        "sha256": "42e2e57e852c99f922ea455aacf400526cc2c824553486a3f394a3f71dc64b72"
+      },
+      {
+        "path": "mission_hub/research/examples/teacher-handoff-example.json",
+        "byte_size": 1591,
+        "sha256": "765a9c8e8b4f11666160251f663e8d2515dbd2f38d928678fa7ef2e0e60be3a6"
+      },
+      {
+        "path": "mission_hub/research/examples/visual-material-request-example.json",
+        "byte_size": 1295,
+        "sha256": "f3fcdb3cf0707d4411fb8320f390a5cb73a969bd91ce7f5cce0eb34e8a1072af"
+      },
+      {
+        "path": "mission_hub/research/information-maintenance-contract.json",
+        "byte_size": 5903,
+        "sha256": "ec8ab5b22d3beec4bce1767f7f1a97ea9884671b469faadaaf09f0315d39f25c"
+      },
+      {
+        "path": "mission_hub/research/intake/source-census.json",
+        "byte_size": 31234,
+        "sha256": "169593a9d9e6eeb1c18305935a53ed834889fb928eca6ae448e210be07a20542"
+      },
+      {
+        "path": "mission_hub/research/intake/source-triage.json",
+        "byte_size": 6308,
+        "sha256": "8dce999ff450a11e74a4b0e0393ece540e01f74554ebca071859cee0e2ce75cc"
+      },
+      {
+        "path": "mission_hub/research/intervention-catalogue.json",
+        "byte_size": 5373,
+        "sha256": "72f73f8887b730ddbca4a098d1d10756a17d4c96ce1c193a16c7dbc0d4f11366"
+      },
+      {
+        "path": "mission_hub/research/librarian-contract.json",
+        "byte_size": 3017,
+        "sha256": "8700d7f679ca5ec630dd7172bcad8a997a5d6d0dc8ed4ce3b4c47437d8d2b737"
+      },
+      {
+        "path": "mission_hub/research/luna-librarian-runbook.md",
+        "byte_size": 5762,
+        "sha256": "952410ed87e487601c451368ebcb1fe76640f6ac5bb516a76a2159b52f9bbc3e"
+      },
+      {
+        "path": "mission_hub/research/permanent-campaign-questions.json",
+        "byte_size": 2087,
+        "sha256": "aa3c35205dabd808485229d6c5d2217fd8acdd2d5a9eec066297ae2e3cb176e3"
+      },
+      {
+        "path": "mission_hub/research/policies/campaign35-material-gap-review-policy.json",
+        "byte_size": 1403,
+        "sha256": "ea166e239b8fd209998cc9d1a50491ef35cc94975df86774741ae4efaf56ff57"
+      },
+      {
+        "path": "mission_hub/research/question-dispositions.json",
+        "byte_size": 2083,
+        "sha256": "9443f518835fa474a8cea869acd7f85f21892801bd237b54b2775a38560987ea"
+      },
+      {
+        "path": "mission_hub/research/schemas/campaign-findings.schema.json",
+        "byte_size": 2897,
+        "sha256": "7f7ceac515da21e3ce5357b45a99182de3c517bb9fb5be7899ae1fe71cc0af96"
+      },
+      {
+        "path": "mission_hub/research/schemas/campaign-goals.schema.json",
+        "byte_size": 2866,
+        "sha256": "c13acdd078f34241a5eb2446e975b69a7e04fc5eb2c950a06aa85422e27e9f7b"
+      },
+      {
+        "path": "mission_hub/research/schemas/prerequisite-work.schema.json",
+        "byte_size": 4017,
+        "sha256": "4f57cc89c9e9fad3449285390bb16f3d8b851263c4299398bcb445fd8fb20682"
+      },
+      {
+        "path": "mission_hub/research/schemas/question-review.schema.json",
+        "byte_size": 2216,
+        "sha256": "8f7d3eae2a8a0d340edea185e19e4312280beb7448b837abf4a01cf0496fe722"
+      },
+      {
+        "path": "mission_hub/research/schemas/sol-planning-decision.schema.json",
+        "byte_size": 6724,
+        "sha256": "577b8949079f8efc2306e30705086a02ee5cfd97a14c36315f07e9b622f40947"
+      },
+      {
+        "path": "mission_hub/research/schemas/source-claim.schema.json",
+        "byte_size": 1834,
+        "sha256": "51eba502d5d6db85c8e26d5677d68cfeb8c49e7adf9fb82abcfb5a22c9b0e49e"
+      },
+      {
+        "path": "mission_hub/research/schemas/teacher-handoff.schema.json",
+        "byte_size": 4892,
+        "sha256": "b96a8d67a1cc2086147f114a29ed004d55cef1842e13600c72aca322774ac2b0"
+      },
+      {
+        "path": "mission_hub/research/schemas/visual-material-request.schema.json",
+        "byte_size": 2070,
+        "sha256": "be432f0e83c67912572dc8b81f90aefef56e6b66b3a1c5658ea79d3d3ff5e7b4"
+      },
+      {
+        "path": "mission_hub/research/sol-planning-checklist.json",
+        "byte_size": 4666,
+        "sha256": "917cc4083efe0dfb6e24819e27a04e4f359abc7f481713322798ffdf01df775a"
+      },
+      {
+        "path": "mission_hub/research/sol-planning-procedure.json",
+        "byte_size": 3522,
+        "sha256": "2b5af6760632701ef450f6a9a7f974fc6448e895e85c87a97fdbf6d512b9e525"
+      },
+      {
+        "path": "mission_hub/research/sol-research-runbook.md",
+        "byte_size": 6238,
+        "sha256": "33ce30ca8debd8762ccbb89bea066d1de72603e770965135b2e1a8fe8a3377cc"
+      },
+      {
+        "path": "mission_hub/research/source_inventory.py",
+        "byte_size": 4112,
+        "sha256": "d2cd9afb5b08398af5a8d22eecb2757f1c891bb7fddd6fc9296b45a011a8bcba"
+      },
+      {
+        "path": "mission_hub/research/sources.json",
+        "byte_size": 16172,
+        "sha256": "4b571a7a26f7a47bdd88e6107812fe994912726dbbcf2175de458dbd854a478f"
+      },
+      {
+        "path": "mission_hub/research/teaching-methodology.json",
+        "byte_size": 7514,
+        "sha256": "0ce1571cbc3f51fb860e9cf33f7072d47da48bcdb59837922eb8c48636707865"
+      },
+      {
+        "path": "mission_hub/research/templates/campaign_findings.md",
+        "byte_size": 1023,
+        "sha256": "fe06546ca8c5bb782ccab47c8db5546ed2ef80df7aaac35a405edfdfe1fe02fa"
+      },
+      {
+        "path": "mission_hub/research/templates/campaign_goals.md",
+        "byte_size": 1120,
+        "sha256": "9abc0ac13b38242c3a76ff2fe121e5b99e48be0b0a01f10fe7ff8befa8fe761a"
+      },
+      {
+        "path": "mission_hub/research/visual-material-tool.json",
+        "byte_size": 6954,
+        "sha256": "954b1173c35f253215c05e860d389379bdb96eabeeec68076b04569650e05bde"
+      },
+      {
+        "path": "mission_hub/research/wiki-schema.json",
+        "byte_size": 1675,
+        "sha256": "9e5d16c74c69bb4e8a0832ad69c6c273f559d833b88cf06b538693ddbcc8c2e6"
+      },
+      {
+        "path": "mission_hub/research_brief.py",
+        "byte_size": 4253,
+        "sha256": "e5a7c349ba69918672b10ef33ece5d56e61f93562e9c61964988cf1e8de40ac0"
+      },
+      {
+        "path": "mission_hub/research_conversation.py",
+        "byte_size": 1039,
+        "sha256": "362f6a0f5b27f0bca3b6118e08effe12ffa3b2096b76e082e3e98546accda8b5"
+      },
+      {
+        "path": "mission_hub/research_journal.py",
+        "byte_size": 17587,
+        "sha256": "f5a8d64b3b4839799241a50d58bcc499a6bfee36d909fcbe8247e0f29dcf6378"
+      },
+      {
+        "path": "mission_hub/research_lab.py",
+        "byte_size": 91663,
+        "sha256": "d67cbbbb2072825525346782b48abf00aa5a8cf9a8d7452ef421d36b673abc8a"
+      },
+      {
+        "path": "mission_hub/research_wiki.py",
+        "byte_size": 19377,
+        "sha256": "0314aedad066ec87f27eefec2150dde0ad208816fc1b357f44160ce2739927ff"
+      },
+      {
+        "path": "mission_hub/retention.py",
+        "byte_size": 20178,
+        "sha256": "2aa30782f736e62958342160743f89782747b30b213ade17b3f4834da13216f6"
+      },
+      {
+        "path": "mission_hub/runtime_settings.py",
+        "byte_size": 15017,
+        "sha256": "79d7e5f93051f763ca24eece12dadb1faec66ac43433431594cc01c7f9c3c04c"
+      },
+      {
+        "path": "mission_hub/scheduler.py",
+        "byte_size": 1555,
+        "sha256": "84a2bb06f7b01287476d949032f3baa745283f4f366d0d37373aa52f0cde799f"
+      },
+      {
+        "path": "mission_hub/schema.py",
+        "byte_size": 6267,
+        "sha256": "d59c2091b753c8d9604e720d8f3d572df0088d1378cc009b6a16a56d925778bc"
+      },
+      {
+        "path": "mission_hub/service.py",
+        "byte_size": 31857,
+        "sha256": "48525567b32f62c7d70c5f545de14f84e98135f6ed1413c90eca9992f9c517fd"
+      },
+      {
+        "path": "mission_hub/skills/select-images-for-curriculum/SKILL.md",
+        "byte_size": 6332,
+        "sha256": "2be3c415098be06648009d1931b327bd99add99cd52ac26f2a2110c666039c05"
+      },
+      {
+        "path": "mission_hub/skills/select-images-for-curriculum/agents/openai.yaml",
+        "byte_size": 285,
+        "sha256": "9066dda75906319578c004e66b6da133855ba9d2fdcacc688d80b8aeb9549aca"
+      },
+      {
+        "path": "mission_hub/skills/select-images-for-curriculum/references/commands-and-artifacts.md",
+        "byte_size": 7682,
+        "sha256": "5bbd198f3c8d8e41de12b08ca478a0245156dd412d0b8d7738d4b53e3e2d3d61"
+      },
+      {
+        "path": "mission_hub/skills/select-images-for-curriculum/references/controller-contract.md",
+        "byte_size": 3172,
+        "sha256": "6da42cab07f8a3cb0c676e37f84e8ecd1c5882b072a54f6e3b2d53c339da58df"
+      },
+      {
+        "path": "mission_hub/skills/select-images-for-curriculum/references/decision-policy.md",
+        "byte_size": 9367,
+        "sha256": "4d93ade2f2528a51241d45b2be274364e5cd3f0603bdf276ad888948f313c291"
+      },
+      {
+        "path": "mission_hub/skills/select-images-for-curriculum/scripts/run_campaign35_loop.py",
+        "byte_size": 219,
+        "sha256": "7089c4e0a8605e50376dfedffb16f884b972135258b095bfe6eaf9563c64e4fe"
+      },
+      {
+        "path": "mission_hub/store.py",
+        "byte_size": 326287,
+        "sha256": "f5015790c7297fdebe6ebb33a8fafa226f6e7b2df69345fe5ad2603777fb1275"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-image-loop.service",
+        "byte_size": 603,
+        "sha256": "a00d0eb2726c013d1abad3a2b9161bc76789462acb5699e5b47c9fab26747586"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-luna-usability@.service",
+        "byte_size": 576,
+        "sha256": "590e6b6eac41d80e2c10d1a8055670aa104b2cd3aadef23c63bd259274ddd4c4"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-luna-watermark@.service",
+        "byte_size": 506,
+        "sha256": "7d4daba9d6e8e847c53d070248e42119bc341637760b6d409e368dd839fb4e21"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-luna-word-fit@.service",
+        "byte_size": 472,
+        "sha256": "49e07f2111a858385eb72c451d4cadf0c10572bd8ccd9b531428b3b3f4fe13e8"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r2-luna-usability@.service",
+        "byte_size": 629,
+        "sha256": "76e9d69ac8a1da895d452b7f7e255878312a2b5687dce0a3a91a81e582ed889c"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r2-luna-watermark@.service",
+        "byte_size": 556,
+        "sha256": "70e3bf0ccc446342943a48e1ea55586b4912047a7a6938fb0fa72ff4cf184118"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r2-luna-word-fit@.service",
+        "byte_size": 547,
+        "sha256": "d086aca669021cb6c0d2caf9355dfd76daf15b63a625fd03b195db7c1b0fc554"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r2-sol-word-fit@.service",
+        "byte_size": 622,
+        "sha256": "5270ee6587fb155b0e7df302f5d7e72bff71f1457a3f81762e880479cb1d303e"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r2-word-review-gpu0.service",
+        "byte_size": 761,
+        "sha256": "fd233cd0511f280b5013b6566ca2f7dc1406c9b0aff5f6da74be04ce9ecf7f9d"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r2-word-review-gpu1.service",
+        "byte_size": 761,
+        "sha256": "0e12cbf39cbeee70d67b22e8f0f55b7834d671e0ba4f6c2590b0e6e86f4d6e37"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-r3-download.service",
+        "byte_size": 414,
+        "sha256": "c1820e98707e500c9e8c924c642b44c642fe06b65089b6ad808d2e31d960505e"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-sol-word-fit@.service",
+        "byte_size": 541,
+        "sha256": "73f2e731cee6e8c46d161ef9b9ee03d6b53764a1b9e65b7faa3e93623d8edad4"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-word-review-gpu0.service",
+        "byte_size": 735,
+        "sha256": "ceed326d46cdddd6f8f64aa1350df9e4158441ddebc1a56032b2c131024e5f1d"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-campaign35-word-review-gpu1.service",
+        "byte_size": 735,
+        "sha256": "27292d45c0389c1167897c013501dc470a5be2a8a45d2b70b62479a63a4ec8a7"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-conceptual-captions-index.service",
+        "byte_size": 549,
+        "sha256": "4b6175b4e28585642b032e25861e48b7a5d619a0eacefb321ae387dceaddcfcb"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-huggingface-dataset-catalog.service",
+        "byte_size": 452,
+        "sha256": "8f4d8686371b046a148e9e593960bfb0d9b50c203d4bf6c91d38923ee275e314"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-image-review-api.service",
+        "byte_size": 544,
+        "sha256": "226d670acb55fe572145dc8eca57e92a66b03ea7d4269321bda9902505adfead"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-image-review-worker-gpu0.service",
+        "byte_size": 687,
+        "sha256": "9ce88bca26e4dbf6f508c4e4e851260c37734449fc98791e25cd1769f8cce14f"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-image-review-worker-gpu1.service",
+        "byte_size": 684,
+        "sha256": "c8149dd89a7d03c3d3f1d65c64d2258528f143a5c37f0e2b01b7b9f0da974eba"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-image-review-worker-luna-usability.service",
+        "byte_size": 317,
+        "sha256": "cd1b8014758c547a2ddce54c57e37ce5d7f9d29526119d116f873acbf4d32bcf"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-image-review-worker-luna-watermark.service",
+        "byte_size": 348,
+        "sha256": "f849c99b2cd7e64b446a24754595cb6458d83930bb6cedeaa318d3a56f474ca7"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-mission-hub-api.service",
+        "byte_size": 566,
+        "sha256": "8eecec030489044aae07141975d2768c55ccceab241cabd9677823a586d1f048"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-mission-hub-daemon.service",
+        "byte_size": 523,
+        "sha256": "7b71167195f9c450eac4f53b775558d842e9a7b58260c6442f73702ca57eb134"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-pixmo-cap-index.service",
+        "byte_size": 514,
+        "sha256": "e2da0cd7b7f70f90b64f335aebf9e0d29de17f554006731c134067c7fb9d6379"
+      },
+      {
+        "path": "mission_hub/systemd/mycelium-trainbox-image-review-api.service",
+        "byte_size": 332,
+        "sha256": "5218ffef3319febc6cfea9994e9643f232b9aaabcb61b5fea6b7c03bb2a8e7b8"
+      },
+      {
+        "path": "mission_hub/training_order.py",
+        "byte_size": 2647,
+        "sha256": "ce81e791aff99e4e189608ea1810e0eb7be0175e6ea3173855af3c2cd4a62858"
+      },
+      {
+        "path": "mission_hub/transport.py",
+        "byte_size": 18189,
+        "sha256": "9b303d4e9c15ec02fc4206e35f2322e898c4eb9c7d25517cd5ab6b58de369521"
+      },
+      {
+        "path": "mission_hub/visual_workflow.py",
+        "byte_size": 38786,
+        "sha256": "14bf1fe22924381496f917110ef07a75cbef4167fa0285213087543e11a92b83"
+      },
+      {
+        "path": "mission_hub/wiki/campaigns.md",
+        "byte_size": 2208,
+        "sha256": "1d13845dc7e42e480c2f230b26e7f2657ea4d6f6e3ba541a803a5cf2c2a3c8bd"
+      },
+      {
+        "path": "mission_hub/wiki/campaigns/campaign_0035_findings.md",
+        "byte_size": 15936,
+        "sha256": "99eb9ff087d23dc350ea50a01eba77a51582c57fede5c8ddfac148e0224dcfd6"
+      },
+      {
+        "path": "mission_hub/wiki/cell_design_changes_20260906.md",
+        "byte_size": 11348,
+        "sha256": "7322462e98a2f30365fa6c4c402090d8ebea5b509d464b6279d51845e0a6d1af"
+      },
+      {
+        "path": "mission_hub/wiki/evaluation.md",
+        "byte_size": 10788,
+        "sha256": "76a238b3c7602485dc0730bc54220145d704b97fef660e7cf4ad8ce666892137"
+      },
+      {
+        "path": "mission_hub/wiki/findings.md",
+        "byte_size": 5788,
+        "sha256": "f825ad0aeec5b17145f5f0e37311dbf0b052710cd6aabeacfbc1363eeb9d728a"
+      },
+      {
+        "path": "mission_hub/wiki/index.md",
+        "byte_size": 2255,
+        "sha256": "1a323211442879fa54496cc608cb78753cd770f70ab6ae6f65358783584534a4"
+      },
+      {
+        "path": "mission_hub/wiki/log.md",
+        "byte_size": 17148,
+        "sha256": "8e581a859f3d3efa0ff5155a7bc7ff72659c623fba98eef8bc86844a74ea835d"
+      },
+      {
+        "path": "mission_hub/wiki/materials.md",
+        "byte_size": 455,
+        "sha256": "bd25a143007f57c9a36259bd3208fbfced4d6928d446c4c96e5afd655a92e334"
+      },
+      {
+        "path": "mission_hub/wiki/methods.md",
+        "byte_size": 19457,
+        "sha256": "a94dfd663e53b8b8165f0fcfa295bf591fdedbf4f1ff33a214e0fe31ca304df1"
+      },
+      {
+        "path": "mission_hub/wiki/overview.md",
+        "byte_size": 4024,
+        "sha256": "cabacc26b52fc95436bcbddaa57f33d22aefb64245ead569a55618d01559e14e"
+      },
+      {
+        "path": "mission_hub/wiki/questions.md",
+        "byte_size": 14634,
+        "sha256": "27ccf668946d1ca79cfde04c3ed7390942d6580ebd017ded392361bbf7b4f915"
+      },
+      {
+        "path": "mission_hub/wiki/teaching.md",
+        "byte_size": 21214,
+        "sha256": "ae67932613c14bc71f04e9f1a464de3450503709a3302da75e8c13117824afd9"
+      },
+      {
+        "path": "mission_hub/wiki/tools.md",
+        "byte_size": 2725,
+        "sha256": "de540518e2e9bbcb43f6218d19c59620b1ddee350d89e68d544246ea53692a05"
+      },
+      {
+        "path": "mission_hub/workflow_wake.py",
+        "byte_size": 8904,
+        "sha256": "7d80f2e978a50cb7969777d6135e9de823ffb6155224eba1cb609839ea19544a"
+      },
+      {
+        "path": "schemas/mission_hub/emergency/sol-advisory.schema.json",
+        "byte_size": 584,
+        "sha256": "5bde4891e6344da5a36fe553d7fe9377a9d15cd32c5f8ac04ea8d78ed7e893f4"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/campaign.decide.input.schema.json",
+        "byte_size": 692,
+        "sha256": "98218d3ace872f4b5e5bd02fc240b65b4e052e73395f34354c76b3e96a669fb7"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/campaign.decide.output.schema.json",
+        "byte_size": 687,
+        "sha256": "5dc3bcdd72f8df45b4f715b6f47623f9239441292b6269d789007e103c7606e4"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/checkpoint.certify.input.schema.json",
+        "byte_size": 566,
+        "sha256": "5783e801928f8955ba9b2df6b4942793d6eddf4d2f1d5be857f9e75fd5f96c6f"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/checkpoint.certify.output.schema.json",
+        "byte_size": 1375,
+        "sha256": "8664f64a6b9f688c9bfdb9cc45754cb7fd434bc0cec86024ac52e901042ba2f9"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/checkpoint.compare.input.schema.json",
+        "byte_size": 586,
+        "sha256": "f8c277d6c109ef7fd3b5dcfa08d727ec8ef8cbfae57ab173f56411a10881e09c"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/checkpoint.probe.input.schema.json",
+        "byte_size": 542,
+        "sha256": "7c84d9e1e66f110ef2ae77b21f9d1f5c1bbdd7e84d4636e39d3deab8cabcfa54"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/corpus.assemble_generated.input.schema.json",
+        "byte_size": 669,
+        "sha256": "07cc52531c0c79cedcd75a1dd8dd91facb2c2b6143358e71a8ecbeb2d31ea132"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/corpus.build.input.schema.json",
+        "byte_size": 637,
+        "sha256": "d790c627a65060201230af302b526b11fa13f99fffb69bea1d0b619cce5a8b73"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/corpus.build.output.schema.json",
+        "byte_size": 1485,
+        "sha256": "be2cd75a41f499b75b05f5c28f48c5c983d09841477a0d06f43f7016783c82a3"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/corpus.validate.input.schema.json",
+        "byte_size": 994,
+        "sha256": "bd7b5bf4c139ae9bf9a9b767bf98c251e26dd16252e5233759a6da5f1dee8178"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/executor.generate.input.schema.json",
+        "byte_size": 760,
+        "sha256": "8c38b586b6f2047371bef6b13de2942867b9d56f8f5b7da45e9b4acece6a7bb3"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/executor.generate.output.schema.json",
+        "byte_size": 628,
+        "sha256": "dbc57b6e79554adbbc22e16557c3603e4589f41078996155bf0b7984cbb12b46"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/generic.input.schema.json",
+        "byte_size": 174,
+        "sha256": "e6115ebc4a550bea92ad61e5d22ab00dcff10c11acb1aa838859bd816594009c"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/generic.output.schema.json",
+        "byte_size": 455,
+        "sha256": "213e2c4c837f58e81c09a3255150d4215f71d6c2d4a644ef52a21750e9fcdf3c"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.cell_lab.input.schema.json",
+        "byte_size": 2367,
+        "sha256": "f385583a43f274e1941eaf742c5ec011d3c8e0fd830b59fcc47e2a8e016d4b1f"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.chat.input.schema.json",
+        "byte_size": 1442,
+        "sha256": "d61337bca0e4ab9b3a1b5a9f7c5ed83bdc66cde057c2a218d2e2472b31371bdc"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.development_lab.input.schema.json",
+        "byte_size": 1622,
+        "sha256": "18d1cc6766b51b2e26a00d044d8fe747677946aa91a149bf4adc462e49b0e140"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.evaluate.input.schema.json",
+        "byte_size": 3376,
+        "sha256": "56ac90766d2c49210d7512a2179ca329230eb4933d52b7028cc2faef32e4f3d5"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.hygiene_lab.input.schema.json",
+        "byte_size": 1670,
+        "sha256": "e90c44ddc286dfaf2499960adb2d25986db7b030095e28a343ab3e67509aa185"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.initialize.input.schema.json",
+        "byte_size": 251,
+        "sha256": "66bfe619badebad7bae4c61c60408a5e601029aecf92610e72226e9e387e5ea3"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.learning_lab.input.schema.json",
+        "byte_size": 1699,
+        "sha256": "ed8690110c8cadfb7fdc1d2c0d1167fc5eef63444fc5e713e886d994e5ad1c67"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.merge.input.schema.json",
+        "byte_size": 432,
+        "sha256": "9c01bf76d2c0547ef1c96964f6e1d3803f952c148f03bf4736b250a4b1e63016"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.multimodal_evaluate.input.schema.json",
+        "byte_size": 895,
+        "sha256": "d74fba14aa95269714bff095449ac1ab98c25f252350178d89f6a79d00035021"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.multimodal_train.input.schema.json",
+        "byte_size": 3242,
+        "sha256": "9162fca2d0ad97dfa98c3381befa28e8041c47a131a16f157763783c58c56138"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.organism_archive.input.schema.json",
+        "byte_size": 831,
+        "sha256": "f8a916fcfc0e19ae2fe1c64b3d7a818382f44c096eec5f4d7305fd4df0b51a71"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.organism_bootstrap.input.schema.json",
+        "byte_size": 5037,
+        "sha256": "f282188b9f951fc709ce164184b9f0e2c19ed244bbcdebae2312305d42438efb"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.organism_status.input.schema.json",
+        "byte_size": 715,
+        "sha256": "c83a5041880f0e42b0a13e614bfad51dae048ee0609f00d2704dddcbb670f1ef"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.persistence_lab.input.schema.json",
+        "byte_size": 1495,
+        "sha256": "e019d849f7813824dd26c2867a5087b49a83e0a9073c3ab1d48cfaf571db22c5"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.structural_lab.input.schema.json",
+        "byte_size": 1486,
+        "sha256": "59451695b2965bfeb543522b17951402da5b9efa180a765f9e43a070e22e9346"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.train.input.schema.json",
+        "byte_size": 3363,
+        "sha256": "bce5dfae78574c67845028b4471f8e9e779be07cb87610baeafb3c3f863f660d"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.visual_train.input.schema.json",
+        "byte_size": 2928,
+        "sha256": "d69b05c5c7b8f76847ec5e492d7cb03fcb6235cfef57befa3f2119e7b8ea5e8a"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/model.wave_lab.input.schema.json",
+        "byte_size": 1536,
+        "sha256": "f2a167cdd8da03e47351d8e08b4ff241bcce51d402d8900aedb7d7fd78172d9d"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/operations.respond.input.schema.json",
+        "byte_size": 1123,
+        "sha256": "4b3866230fa3f2917326e71dd0ac7830173ebda2755b7b02336687e209f94d57"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/operations.respond.output.schema.json",
+        "byte_size": 1539,
+        "sha256": "af8595e8e1473d405ecc506588f82309af99536c879b6fbcc21529a1c6f1f128"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/research.code_change.input.schema.json",
+        "byte_size": 1561,
+        "sha256": "5ba51a950b6a8e9fa35c89ce1f2ac72e8bd2ebe36138900d932b35638296d8ae"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/research.dataset_acquire.input.schema.json",
+        "byte_size": 1896,
+        "sha256": "4d23c868952713324650aa782fd01a7f144366f505b96cbf52da0886d4385af3"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/research.decide.input.schema.json",
+        "byte_size": 5641,
+        "sha256": "ec717a69bb4d9393f922e0a016f30576a39d29e2cb9b08e723334e0b0ccd8217"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/research.decide.output.schema.json",
+        "byte_size": 636,
+        "sha256": "7bc6d978e25da8418b45be88cfe2653547ee96b114b205751d5e60f804c898d0"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/research.journal_update.input.schema.json",
+        "byte_size": 1703,
+        "sha256": "2c23bafeecba65ddf27f2b3c0c0dab576b1889b1befbd4eef9d783db195254e2"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.artifact_roundtrip.input.schema.json",
+        "byte_size": 330,
+        "sha256": "5b923d85e03a481d16ad5812315f6523c3f089e680f88b15347f21699d3e8220"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.artifact_roundtrip.output.schema.json",
+        "byte_size": 1249,
+        "sha256": "f9c2ddf74f32cf68f64e80b71988c9b3703d1e5b12c0f086ab63d8ac95a2ead7"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.gpu_probe.input.schema.json",
+        "byte_size": 782,
+        "sha256": "5e8a6689f6e7387d334dcbd0ac0da76d235594da810d2806a12cd82997f5c09d"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.gpu_probe.output.schema.json",
+        "byte_size": 1246,
+        "sha256": "b603e62351edf68a508ce69e8662c7c191a98b326fdb959beb139d2cf93265b7"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.healthcheck.input.schema.json",
+        "byte_size": 333,
+        "sha256": "c26305e42928924cffc950b6da8c28e9a5532fbb8d0979b92d09ec90eb41cf7d"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.healthcheck.output.schema.json",
+        "byte_size": 710,
+        "sha256": "59c2d4934915897e0df5875f7745e7f36b11c7745f918202d937676b0835c25b"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/system.image_review_probe.input.schema.json",
+        "byte_size": 2120,
+        "sha256": "dd20849d23eb1098f15db54e0c92bb5e7fd8705391fbbf1f5c43a598df695366"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/visual-stage.input.schema.json",
+        "byte_size": 586,
+        "sha256": "8335aba53054d6bf65a67768596f40bd9d730594342d8cf5cdcedd38eff3c70e"
+      },
+      {
+        "path": "schemas/mission_hub/jobs/visual-stage.output.schema.json",
+        "byte_size": 643,
+        "sha256": "23c359859418bcc181927a8cf9efa00108b95dc11c7f83a93896e415c71cdc8d"
+      },
+      {
+        "path": "schemas/mission_hub/protocol/job-envelope.schema.json",
+        "byte_size": 1144,
+        "sha256": "522d011b6f25e56e7df95f54b92ea9e373c0b26b5e077128efd5d70217a619bd"
+      },
+      {
+        "path": "schemas/mission_hub/providers/campaign-decision.response.schema.json",
+        "byte_size": 1657,
+        "sha256": "211c828d5fd1686f751ffdcf424e178c623b44f53a8bf2997ebf8fd388cd2cf6"
+      },
+      {
+        "path": "schemas/mission_hub/providers/operations-response.schema.json",
+        "byte_size": 1437,
+        "sha256": "385b4aa604c72d8aa16f310b11dd082a863105fdab9505f9e3367fb143a473d0"
+      },
+      {
+        "path": "schemas/mission_hub/providers/research-advice.response.schema.json",
+        "byte_size": 304,
+        "sha256": "dda6574e9eadeb612950681d4b28c0228c0d1130520a14eb7e9037b5868ae6b6"
+      },
+      {
+        "path": "schemas/mission_hub/providers/research-decision.response.schema.json",
+        "byte_size": 11089,
+        "sha256": "f094d35ae410a8d8903eef5e793b044289f12a60ecc0e86f4b0ac7a3979f5d45"
+      },
+      {
+        "path": "schemas/mission_hub/providers/research-journal-enrichment.response.schema.json",
+        "byte_size": 597,
+        "sha256": "a2590d676a806427e35e6db09833d5877e7982aa09e89dd26be1a950446ea952"
+      },
+      {
+        "path": "schemas/mission_hub/providers/visual-caption.response.schema.json",
+        "byte_size": 585,
+        "sha256": "59972e9d421131ddb9f466705d94f472af51faf0c0da77e0f5a58ecc68660c9b"
+      },
+      {
+        "path": "schemas/mission_hub/providers/visual-decision.response.schema.json",
+        "byte_size": 576,
+        "sha256": "41185fdbc51db93f4c548831f5f69089dc3107c01d6a65a5f49ac3779331b305"
+      },
+      {
+        "path": "schemas/mission_hub/providers/visual-inspection.response.schema.json",
+        "byte_size": 1312,
+        "sha256": "eb71fde41bea57fb02e6c191cfcdb8d46363b2f4f1f917252ba0f541f6b9bec0"
+      },
+      {
+        "path": "schemas/mission_hub/providers/visual-plan.response.schema.json",
+        "byte_size": 1431,
+        "sha256": "2052cd084ec9cd0499214dafdd7d831ea054c3e7eedb3118dce86b070aed0775"
+      },
+      {
+        "path": "schemas/mission_hub/providers/visual-review.response.schema.json",
+        "byte_size": 661,
+        "sha256": "a1d976bacc469f490c399f06b37086ce79814a74700cf212badb69264bd2414b"
+      },
+      {
+        "path": "schemas/mission_hub/workflows/cortex-workflow.schema.json",
+        "byte_size": 5745,
+        "sha256": "6c8360080baf88809246539b15f83d63a1c6d490edbcea2d811f3ae3fc6b4c99"
+      },
+      {
+        "path": "schemas/mission_hub/workflows/material-workflow.schema.json",
+        "byte_size": 1521,
+        "sha256": "555ef0a132e9c362b6fee15c7ddff55be72223139dd5f479df71836b935d218b"
+      },
+      {
+        "path": "schemas/mission_hub/workflows/visual-workflow.schema.json",
+        "byte_size": 777,
+        "sha256": "0771a94f6dd13540ded28b99fe5633940922b2a0e92e57c9a82a36c88ad9f023"
+      }
+    ],
+    "source_sha256": "76acfa1a61541f932f0bf775d493dd5b5d394e7cadff031844cadfcb52cfa313"
+  },
+  "environment": {
+    "schema_version": "mycelium_environment_attestation_v2",
+    "hostname": "mycelium",
+    "python_executable": "/usr/bin/python3",
+    "python_executable_resolved": "/usr/bin/python3.12",
+    "python_executable_sha256": "e1efa562c2cc2e35521a5c9c9b9939921001ff8ca9708a13ef15ace68cc2ccd7",
+    "python_version": "3.12.3",
+    "implementation": "CPython",
+    "platform": "Linux-7.0.11-76070011-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": null,
+      "transformers": null,
+      "jsonschema": "4.10.3",
+      "safetensors": null
+    },
+    "python_site_paths": [],
+    "auxiliary_python_executables": [],
+    "required_model_paths": [],
+    "declared_python_executable": "/usr/bin/python3"
+  },
+  "installed_root": "/path/to/mycelium/pipeline/runtime"
+}
