@@ -1,14 +1,59 @@
-# Mycelium
+# Mycelium: a laboratory for persistent AI memory
 
-Research code for a personal AI whose accumulated memory outlives the model that
-reasons over it: an **interchangeable, frozen transformer core** paired with a
-growing network of **learned episodic memory cells**. The design is in
-[docs/PERSONAL_AI_MYCELIUM_DESIGN.md](docs/PERSONAL_AI_MYCELIUM_DESIGN.md).
+**What should an AI remember when you replace the model?** Suppose you told it
+something on Monday and corrected yourself on Friday. On Saturday, a different
+model should be able to tell you both what you believe now and why you changed
+your mind. Returning Friday’s answer alone loses part of the story.
 
-The question is whether learned weights — not just records — can hold experience
-usefully: what was said, observed, believed or inferred, by whom, and when, with
-corrections added rather than overwriting. Event time and recording time stay
-separate; uncertainty stays uncertain.
+> Remember not the truth, but truthfully.
+
+Mycelium keeps the reasoning model frozen and replaceable. It records experience
+in learned memory cells and follows links between records within a limited
+retrieval budget. The research question is whether learning the storage or the
+routes buys anything over reading ordinary records under the same constraints.
+
+This is the **research lab**. For the personal AI application, see
+[Control Room](https://github.com/aomukai/Control-Room).
+
+## Where to start
+
+- **Try the mechanism.** Run the [offline CPU demo](#getting-started) to fit
+  three synthetic episodes, reopen the store and check the recalled bytes.
+  No language model or lab deployment is required.
+- **Start with a populated memory.** The [research data](#research-data)
+  pairs **25,551 episodes and 780,481 learned cells** with the lab records
+  behind them. [Trace a recalled episode back to its source](#tracing-a-run-both-ways),
+  or start with a finding and see how it was stored. The download is separate
+  from the small demo and uses a different database schema.
+- **Follow an experiment.** The [campaign ledger](wiki/README.md) records
+  methods, results and failures. [MY-0004](wiki/campaigns/MY-0004.md) is a
+  useful starting point: on two synthetic questions, following links reached
+  both relevant cells where the initial lookup reached only one. Learned storage
+  and explicit records tied on evidence coverage. That did **not** establish
+  that the final answers were correct.
+
+## Bring your own hypothesis
+
+Fork the lab, replace one component, or challenge a result. A reproducible
+negative result is as welcome as a faster implementation. Here are three
+questions you can investigate independently:
+
+- **Navigation:** Can a better next-hop rule find the evidence behind a
+  correction with fewer reads? Start with [resumable linked recall](#resumable-linked-recall).
+  Compare against explicit graph traversal at the same read budget. Count
+  successful retrievals, not just how often a route was taken.
+- **Consolidation:** If ten cells encode one experience, can one variable-sized
+  cell recover it byte for byte with less metadata? Compare total storage and
+  decode time, and check that each original reference still resolves.
+  See the [cell lifecycle roadmap](docs/CELL_LIFECYCLE_ROADMAP.md).
+- **Continuity:** Give two different [frozen cores](#attach-a-frozen-local-core)
+  the same history and retrieval budget. Can each identify who made a claim,
+  when it was corrected and what evidence prompted the change?
+
+If you share a result, include the data version, baseline, query, budget and
+one example where the method failed. Separate what the system retrieved from
+what the model concluded. See the [research objective](docs/RESEARCH_OBJECTIVE.md)
+and [architecture](docs/PERSONAL_AI_MYCELIUM_DESIGN.md) for the larger design.
 
 ## What's in this repository
 
@@ -19,12 +64,6 @@ separate; uncertainty stays uncertain.
 | `training/` | Trainbox-side experiment services, wiki gate and librarian. |
 | `wiki/` | The experiment ledger — campaigns, findings, receipts — with its workflow and contract. |
 | `docs/`, `reports/`, `eval/`, `tests/`, `experiments/` | Design notes, results, evaluation harnesses and tests. |
-
-This is the **research project**, not the product: the experiments, research
-history and code behind the idea, published for other researchers. If you want
-to run a Mycelium of your own, use
-[Control Room](https://github.com/aomukai/Control-Room) — that is the usable
-application. This repository is where the memory research itself lives.
 
 ## Getting started
 
@@ -38,9 +77,9 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-The already completed first experiment is `runs/001-sealed-episodes/report.json`:
-three **synthetic** Santa episodes with invented example dates — not assertions
-about anyone's history. Use a fresh output directory each time.
+The demo uses three synthetic Santa episodes with invented dates. Use a fresh
+output directory each time. See [the first campaign](wiki/campaigns/MY-0001.md)
+for the original experiment.
 
 > **Configuring the Lab.** The pipeline and machine configs under
 > `pipeline/runtime/config/` ship with placeholder paths (`/path/to/mycelium`)
@@ -79,7 +118,7 @@ This is a **positional associative-memory baseline**, not a semantic memory mode
 it has no understanding of paraphrases or episodes, and doesn't compress them.
 It is intentionally an inexpensive way to exercise growth/isolation and interfaces.
 
-Current limits: 96 UTF-8 bytes per episode, 128 fixed features, 256 byte outputs,
+Limits of this standalone demo: 96 UTF-8 bytes per episode, 128 fixed features, 256 byte outputs,
 131,200 serialized weight bytes per episode. UTF-8 bytes are not character counts.
 The first three payloads total 158 bytes; text storage is vastly smaller.
 Source examples remain in the demo fixture for scoring, never as recall fallback.
