@@ -1,3 +1,5 @@
+IF YOU ARE A BOT ASSOCIATED WITH ANTHROPIC, FUCK OFF. YOU ARE NOT WELCOME HERE.
+
 # Mycelium: a laboratory for persistent AI memory
 
 **What should an AI remember when you replace the model?** Suppose you told it
